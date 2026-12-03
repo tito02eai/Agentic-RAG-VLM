@@ -1,0 +1,7361 @@
+{
+  "config": "Ours-Full",
+  "summary": {
+    "single_grasp": {
+      "mean": 92.22222222222221,
+      "std": 12.422599874998836,
+      "per_task": [
+        86.66666666666667,
+        66.66666666666666,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ]
+    },
+    "interactive": {
+      "mean": 60.00000000000001,
+      "std": 36.742346141747674,
+      "per_task": [
+        83.33333333333334,
+        53.333333333333336,
+        100.0,
+        3.3333333333333335
+      ]
+    },
+    "long_horizon": {
+      "mean": 71.66666666666666,
+      "std": 5.000000000000007,
+      "per_task": [
+        66.66666666666666,
+        76.66666666666667
+      ]
+    },
+    "overall": {
+      "mean": 78.05555555555556,
+      "std": 27.33395437415514
+    },
+    "avg_attempts": 2.4444444444444446,
+    "recovery_rate": 0.5138888888888888
+  },
+  "trial_data": [
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8373716664246916
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.72095956092058
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8702993727436856
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8830631619147323
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.74
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.7088857504075377
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6662036051676821
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6837613959112796
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8300162798732568
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010044574737548828
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8272203805089793
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6877818512875995
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8357597875537135
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.7914338087983422
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.666815105723166
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8652843870565513
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.861671071094674
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.68069708717139
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8256386959591285
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8606582570457655
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8537086283393859
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8674999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8558645813380442
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009999275207519531
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7051669900642683
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8605957000918117
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.8137861300826306
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7148134607744573
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8615192296777963
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8725726846887195
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.862431053594351
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8605238629883717
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8564113183696112
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8604168136062144
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8951389325731395
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8242464504994653
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6981670184195509
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6571003165775957
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.665501564880922
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8545161799974321
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6936742337429177
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8441774767755967
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.699585433874018
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8526220483914542
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.8066098435523088
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6948451162525096
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8458501660750137
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.8005151494675123
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6657451987323183
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8805601828354133
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8903734919036596
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6829532619846989
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8288618028352841
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7299696968130162
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.883170995447166
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.8371038959024494
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_red_cup",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8648858385867464
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009946823120117188
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7121268468768887
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7002585172675239
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7014252594004663
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6797462526221411
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7062484601460504
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6877476043975972
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6726367731726497
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6854814527102107
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6735222773103977
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6758182351273697
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7193144229401846
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.000997781753540039
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7047704506987102
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009963512420654297
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.7274999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.6824999999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.7159591943383042
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_green_apple",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8849999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7124999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009949207305908203
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010042190551757812
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7124999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0005109310150146484
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009911060333251953
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009932518005371094
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7124999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7124999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8699999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_blue_bottle",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.722623183663625
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8716045480908928
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.8044440932818036
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8743661383237628
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8837711199289765
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7144414480310094
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8599163543300135
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.716449639363689
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8627851990909844
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009999275207519531
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010089874267578125
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8805516809578018
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8720811301188495
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.7424999999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_banana",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8999999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8507594601220955
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.001001596450805664
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.889555974655331
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8873312489295841
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.854967247615759
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.881079583954723
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8569415558253537
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.873352042544334
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009992122650146484
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8668292295759567
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8664264117819676
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8709196639190936
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8489484366786086
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8719642740925764
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8582360095882217
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.8863832115058661
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.8544948903552794
+        },
+        {
+          "attempt": 3,
+          "outcome": "success",
+          "quality": 0.7931096836868081
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8536817702641666
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8530064088706503
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8801076906447802
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8884704007869771
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8862898510156194
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.8604242813933775
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.889009137672053
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.8568582239048478
+        },
+        {
+          "attempt": 3,
+          "outcome": "success",
+          "quality": 0.8033706845948833
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "SG_white_bowl",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8925
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009958744049072266
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009999275207519531
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010013580322265625
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.9025
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "SG_small_cube",
+      "category": "single_grasp",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8724999999999999
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010068416595458984
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.7220373563235594
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5969513793117899
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5564062413806108
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5917491376915665
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009984970092773438
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7302714711263008
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7648591431911502
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7349527465147179
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.001001596450805664
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5694013342941463
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.707787620420209
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.6666588583781882
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.000997304916381836
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7132682385118343
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009984970092773438
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6126905779677779
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7567722542396828
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.7137450288157144
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5909066366461427
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5731595022303863
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7131564317576946
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.6714907885819252
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0010063648223876953
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6120490287614557
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7558557553735082
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.001003265380859375
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7356022272855769
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5993301297568885
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7376858996526978
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7639888220501572
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6050121528426085
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6050121528426085
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5666609375583477
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6216399643528255
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.737811738987988
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.7672163915334669
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7953596698401603
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.000993490219116211
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5795312825960764
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.722258975137252
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009999275207519531
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.7408812232580143
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7637574679096171
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7385782311982351
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009942054748535156
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7348899409318691
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.600248935752306
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7389984796461515
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6152623698655468
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7604462426650669
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.742188605648544
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5667621221221065
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.704017317317295
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "slip",
+          "quality": 0.7058694818314363
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7277433781977235
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.6846190403779512
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6253461838552291
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7336382289035138
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7295032177764287
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5848462458208008
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7298517797440012
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.587406108189927
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.73350872598561
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.6898078533870491
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6475903553763764
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7339092648207469
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_cup_near_vase",
+      "category": "interactive",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6057948690067715
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7469212414382449
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.7048791172944203
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0009987354278564453
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6260025883805717
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7811465548293881
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7850914260483911
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010058879852294922
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.629007748111721
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7854396401596014
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010018348693847656
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6232409921755984
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7772014173937118
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.7158812756543407
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6482215867821762
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.002000570297241211
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6161421801860137
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6161421801860137
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5604279621674124
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6190891151712603
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6259313251642864
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7810447502346947
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009992122650146484
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6275775353539129
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7833964790770183
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6248208169777121
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7794583099681601
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6165025565893147
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6165025565893147
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5607523009303833
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6652563611409817
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6218011709568015
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6218011709568015
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5655210538611214
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6194141553689392
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010027885437011719
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6092186626539047
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7571695180770065
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6091674610701693
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7570963729573845
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.6977867356616461
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6523748868701176
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6315000000000002
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6315000000000002
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5752860866150339
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6515229957700502
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6208372053139414
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7737674361627733
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.712790692546496
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.611997170162251
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61509683162905
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7655669023272142
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6239383191926128
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7781975988465897
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010075569152832031
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6130446817386552
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6130446817386552
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5576402135647898
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6313314388294807
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.002007007598876953
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7576204725779982
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010178089141845703
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6285324921608828
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6285324921608828
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5715792429447945
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5880783489646676
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6210382689717434
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.6210382689717434
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5648344420745691
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5971771938951083
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6294765188463335
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7861093126376192
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.7238983813738572
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.650103777790724
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009958744049072266
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6188854914565906
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.770979273509415
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.7601654240708375
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6205857521495913
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.773408217356559
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.7124673956209031
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.609613382344663
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.609613382344663
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5545520441101968
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6376175797338632
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6102161150448129
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7585944500640183
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010013580322265625
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.614979590731486
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.614979590731486
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5593816316583375
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.6358433884969718
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010023117065429688
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.611285976770939
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7601228239584842
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0009984970092773438
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6127909176480195
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.7622727394971707
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "IT_apple_near_glass",
+      "category": "interactive",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.6090161557994529
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7568802225706469
+        },
+        {
+          "attempt": 2,
+          "outcome": "slip",
+          "quality": 0.6975922003135823
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5895372236609463
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010001659393310547
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.725
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010085105895996094
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.725
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010013580322265625
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.725
+        },
+        {
+          "attempt": 1,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 2,
+      "recovery_used": true,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010058879852294922
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0010051727294921875
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_ball_behind_box",
+      "category": "interactive",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "success",
+          "quality": 0.8825
+        }
+      ],
+      "total_attempts": 1,
+      "recovery_used": false,
+      "time": 0.0009984970092773438
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4567523926477103
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.47400728685967775
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010056495666503906
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4463049220145112
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.00099945068359375
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4838400815101408
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.47593043073700614
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.00099945068359375
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4790166044632651
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.482101529372827
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0019960403442382812
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.48251374147046655
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001004934310913086
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4853595753033343
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.00099945068359375
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4885415860432023
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.503344282044221
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009996891021728516
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.46630927989903226
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.002003192901611328
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "slip",
+          "quality": 0.7414999999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "success",
+          "quality": 0.7114999999999999
+        }
+      ],
+      "total_attempts": 3,
+      "recovery_used": true,
+      "time": 0.0010013580322265625
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.44729892668642535
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010008811950683594
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4772419328509857
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.46505988111917307
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.45213979178245134
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5235559541651373
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.47903517138083596
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009932518005371094
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4928176074863252
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0009984970092773438
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5093036756373293
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010144710540771484
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4622783619198658
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4951267265239314
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4792974224022529
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001005411148071289
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.48610881352066737
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010006427764892578
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4973324996911529
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010004043579101562
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.48544050704589703
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0015039443969726562
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.5105702295681065
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0010020732879638672
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5592499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.49478400233448894
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.0
+    },
+    {
+      "task_id": "IT_phone_near_vase",
+      "category": "interactive",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 1,
+          "outcome": "width_mismatch",
+          "quality": 0.61925
+        },
+        {
+          "attempt": 2,
+          "outcome": "width_mismatch",
+          "quality": 0.5892499999999999
+        },
+        {
+          "attempt": 3,
+          "outcome": "width_mismatch",
+          "quality": 0.4955085726019359
+        }
+      ],
+      "total_attempts": 4,
+      "recovery_used": true,
+      "final_outcome": "width_mismatch",
+      "time": 0.001001119613647461
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 10,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 10,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 9,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 1,
+      "total_objects": 3,
+      "partial_rate": 0.3333333333333333,
+      "total_attempts": 10,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_all_fruits",
+      "category": "long_horizon",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 0,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 1,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 2,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 3,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 6,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 4,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 5,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 6,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 6,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 7,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 7,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 8,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 9,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 10,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 11,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 12,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 13,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 7,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 14,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 15,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 16,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 7,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 17,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 6,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 18,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 19,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 20,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 21,
+      "config": "Ours-Full",
+      "success": false,
+      "objects_grasped": 2,
+      "total_objects": 3,
+      "partial_rate": 0.6666666666666666,
+      "total_attempts": 7,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 22,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 23,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 3,
+      "recovery_used": false,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 24,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 25,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 26,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 4,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 27,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 28,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    },
+    {
+      "task_id": "LH_clear_table",
+      "category": "long_horizon",
+      "trial": 29,
+      "config": "Ours-Full",
+      "success": true,
+      "objects_grasped": 3,
+      "total_objects": 3,
+      "partial_rate": 1.0,
+      "total_attempts": 5,
+      "recovery_used": true,
+      "time": 0
+    }
+  ],
+  "timestamp": "2026-02-25T16:35:41.741368"
+}
