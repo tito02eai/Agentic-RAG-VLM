@@ -1,0 +1,107 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===========================
+# Model weights (too large for GitHub)
+# ===========================
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# ===========================
+# Data & databases
+# ===========================
+robot_grasp_rag/data/chroma_db/
+robot_grasp_rag/data/grasp_images/
+
+# ===========================
+# IDE & OS
+# ===========================
+.vscode/
+.idea/
+.history/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Conda / Virtual environments
+# ===========================
+.conda/
+.venv/
+venv/
+env/
+
+# ===========================
+# LaTeX build artifacts
+# ===========================
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.pdf
+paper/%OUTDIR%/
+
+# ===========================
+# Temp / generated files
+# ===========================
+_tex_history.txt
+prompt.md
+*.mp4
+results/iros2026/video_frames/
+results/iros2026/videos/
+
+# ===========================
+# Qwen3-VL upstream code (not part of this project)
+# ===========================
+cookbooks/
+evaluation/
+docker/
+qwen-vl-finetune/
+qwen-vl-utils/
+ieeeconf/
+reference_paper/
+web_demo_mm.py
+requirements_web_demo.txt
+
+# ===========================
+# Experiment logs (optional - exclude if too large)
+# ===========================
+# results/iros2026/*.json
+# results/iros2026/ablation_results.json
+# results/iros2026/all_results_*.json
+# results/iros2026/ood_results.json
+# results/iros2026/recovery_effectiveness.json
+# results/iros2026/retrieval_results.json
+# results/iros2026/scene_graph_results.json
+# results/iros2026/sota_results.json
+# results/iros2026/statistical_results.json
+
+# ===========================
+# Python virtual environments (add common names)
+# ===========================
+.venv/
+venv/
+env/
+ENV/
+.conda/

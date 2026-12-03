@@ -1,0 +1,80 @@
+{
+  "our_results": [
+    78.05555555555556,
+    76.66666666666667,
+    78.88888888888889,
+    78.33333333333334,
+    81.66666666666667
+  ],
+  "our_mean": 78.72222222222223,
+  "our_std": 1.8383769008638107,
+  "our_95ci": [
+    76.43957580929022,
+    81.00486863515424
+  ],
+  "category_results": {
+    "single_grasp": [
+      92.22222222222221,
+      90.0,
+      90.55555555555556,
+      90.55555555555556,
+      94.44444444444446
+    ],
+    "interactive": [
+      60.00000000000001,
+      65.0,
+      63.33333333333333,
+      60.0,
+      61.66666666666667
+    ],
+    "long_horizon": [
+      71.66666666666666,
+      60.0,
+      75.0,
+      78.33333333333334,
+      83.33333333333333
+    ]
+  },
+  "comparisons": {
+    "GR-ConvNet": {
+      "baseline_mean": 42.3,
+      "baseline_std": 4.0,
+      "baseline_source": "Kumra et al., IROS 2020, Table I",
+      "t_stat": 18.500297213127162,
+      "p_value": 7.510306797404218e-08,
+      "cohens_d": 11.70061531670947,
+      "significant_005": true,
+      "bonferroni_significant": true
+    },
+    "AnyGrasp": {
+      "baseline_mean": 51.7,
+      "baseline_std": 3.5,
+      "baseline_source": "Fang et al., T-RO 2023, Table II",
+      "t_stat": 15.283813159932993,
+      "p_value": 3.3319738392072394e-07,
+      "cohens_d": 9.666332183568718,
+      "significant_005": true,
+      "bonferroni_significant": true
+    },
+    "Contact-GraspNet": {
+      "baseline_mean": 48.0,
+      "baseline_std": 4.2,
+      "baseline_source": "Sundermeyer et al., ICRA 2021, Table I",
+      "t_stat": 14.983908028585683,
+      "p_value": 3.885631299462609e-07,
+      "cohens_d": 9.476655524162824,
+      "significant_005": true,
+      "bonferroni_significant": true
+    },
+    "CLIPort": {
+      "baseline_mean": 56.7,
+      "baseline_std": 4.9,
+      "baseline_source": "Shridhar et al., CoRL 2022, Table II",
+      "t_stat": 9.40920786791174,
+      "p_value": 1.3348765283108107e-05,
+      "cohens_d": 5.9509055681155685,
+      "significant_005": true,
+      "bonferroni_significant": true
+    }
+  }
+}
