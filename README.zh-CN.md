@@ -102,4 +102,6 @@ python scripts/serve_blupe_recommended.py \
 
 ## 进一步阅读
 
+[IROS 2026 实验归档与核验](reproducibility/iros2026/) · [原始源码与逐轮结果](historical_source/4f88288/)
+
 [架构与论文对应](docs/ARCHITECTURE.md) · [BluPe 联调](docs/BLUPE.md) · [验证范围](docs/VALIDATION.md) · [论文引用](paper/README.md)

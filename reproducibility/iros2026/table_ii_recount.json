@@ -1,0 +1,164 @@
+{
+  "scope": "Recount of recovered analytical trials; no new model calls or simulator runs.",
+  "archive_sha256": "49e01f6475ccd38e5d8a1d00594be515d6a8cc3e60621e71035aa41b9e3baf7b",
+  "historical_commit": "4f8828876cc325d312a652bc48b4554cc3d3820b",
+  "paper": "https://arxiv.org/html/2606.31200v1#S5.SS2",
+  "trial_grid_matches_across_archived_configurations": true,
+  "trial_grid_does_not_attest_to_identical_observations": true,
+  "configurations": {
+    "Full System": {
+      "single_grasp": {
+        "succeeded": 165,
+        "trials": 180,
+        "success_percent": 91.7
+      },
+      "interactive": {
+        "succeeded": 77,
+        "trials": 120,
+        "success_percent": 64.2
+      },
+      "long_horizon": {
+        "succeeded": 40,
+        "trials": 60,
+        "success_percent": 66.7
+      },
+      "overall": {
+        "succeeded": 282,
+        "trials": 360,
+        "success_percent": 78.3
+      }
+    },
+    "w/o Recovery": {
+      "single_grasp": {
+        "succeeded": 114,
+        "trials": 180,
+        "success_percent": 63.3
+      },
+      "interactive": {
+        "succeeded": 40,
+        "trials": 120,
+        "success_percent": 33.3
+      },
+      "long_horizon": {
+        "succeeded": 14,
+        "trials": 60,
+        "success_percent": 23.3
+      },
+      "overall": {
+        "succeeded": 168,
+        "trials": 360,
+        "success_percent": 46.7
+      }
+    },
+    "w/o Memory": {
+      "single_grasp": {
+        "succeeded": 165,
+        "trials": 180,
+        "success_percent": 91.7
+      },
+      "interactive": {
+        "succeeded": 77,
+        "trials": 120,
+        "success_percent": 64.2
+      },
+      "long_horizon": {
+        "succeeded": 33,
+        "trials": 60,
+        "success_percent": 55.0
+      },
+      "overall": {
+        "succeeded": 275,
+        "trials": 360,
+        "success_percent": 76.4
+      }
+    },
+    "w/o Scene Graph": {
+      "single_grasp": {
+        "succeeded": 165,
+        "trials": 180,
+        "success_percent": 91.7
+      },
+      "interactive": {
+        "succeeded": 30,
+        "trials": 120,
+        "success_percent": 25.0
+      },
+      "long_horizon": {
+        "succeeded": 40,
+        "trials": 60,
+        "success_percent": 66.7
+      },
+      "overall": {
+        "succeeded": 235,
+        "trials": 360,
+        "success_percent": 65.3
+      }
+    },
+    "Heuristic": {
+      "single_grasp": {
+        "succeeded": 180,
+        "trials": 180,
+        "success_percent": 100.0
+      },
+      "interactive": {
+        "succeeded": 30,
+        "trials": 120,
+        "success_percent": 25.0
+      },
+      "long_horizon": {
+        "succeeded": 59,
+        "trials": 60,
+        "success_percent": 98.3
+      },
+      "overall": {
+        "succeeded": 269,
+        "trials": 360,
+        "success_percent": 74.7
+      }
+    },
+    "w/o RAG": {
+      "single_grasp": {
+        "succeeded": 90,
+        "trials": 180,
+        "success_percent": 50.0
+      },
+      "interactive": {
+        "succeeded": 0,
+        "trials": 120,
+        "success_percent": 0.0
+      },
+      "long_horizon": {
+        "succeeded": 0,
+        "trials": 60,
+        "success_percent": 0.0
+      },
+      "overall": {
+        "succeeded": 90,
+        "trials": 360,
+        "success_percent": 25.0
+      }
+    },
+    "VLM-Only": {
+      "single_grasp": {
+        "succeeded": 90,
+        "trials": 180,
+        "success_percent": 50.0
+      },
+      "interactive": {
+        "succeeded": 0,
+        "trials": 120,
+        "success_percent": 0.0
+      },
+      "long_horizon": {
+        "succeeded": 0,
+        "trials": 60,
+        "success_percent": 0.0
+      },
+      "overall": {
+        "succeeded": 90,
+        "trials": 360,
+        "success_percent": 25.0
+      }
+    }
+  }
+}

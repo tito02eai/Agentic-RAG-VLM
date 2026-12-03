@@ -124,6 +124,7 @@ Private site files, collaboration records and generated outputs use the ignored 
 - [BluPe integration](docs/BLUPE.md) — read-only monitoring, measured configuration and first hardware setup.
 - [Validation](docs/VALIDATION.md) — exact evidence, task outcomes and limits.
 - [Reproduction and assets](docs/REPRODUCTION.md) — versions, knowledge provenance and optional historical assets.
+- [IROS 2026 experiment archive and verification](reproducibility/iros2026/) — historical source, result checks and separate reconstruction entry points.
 - [Paper and citation](paper/README.md) — manuscript files and BibTeX.
 
 Code is distributed under [Apache-2.0](LICENSE). Robot assets retain their [upstream license](assets/yam_mjlab/LICENSE). Publication rights and model-weight licenses are described in the relevant guides.

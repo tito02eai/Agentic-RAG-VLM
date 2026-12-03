@@ -1,0 +1,40 @@
+# IROS 2026 实验归档与核验
+
+This directory accompanies the Agentic RAG-VLM paper. It provides read-only verification of the recovered analytical results and separate entry points for future model-backed reconstruction.
+
+本文档对应 [Agentic RAG-VLM 论文](https://arxiv.org/html/2606.31200v1)。历史提交 `4f8828876cc325d312a652bc48b4554cc3d3820b` 的[源码与逐轮结果](../../historical_source/4f88288/)按照已恢复的版本保存。本目录整理如何核对这些材料，以及论文描述与已恢复实现之间的差异。
+
+## 历史结果核验
+
+| 材料 | 支持的结论 |
+| --- | --- |
+| [表 II 逐轮原件](../../historical_source/4f88288/results/iros2026/ablation_results.json)与[重算报告](table_ii_recount.json) | 从每组 360 条记录重算 7 组对照。各组分项和总体成功率与论文表 II 一致。完整系统成功 282/360。 |
+| [五次重复统计](../../historical_source/4f88288/results/iros2026/statistical_results.json) | 归档中的完整系统五次运行均值为 78.7%，样本标准差为 1.8 个百分点。 |
+| [表 IV 检索原件](../../historical_source/4f88288/results/iros2026/retrieval_results.json)与[核验报告](table_iv_retrieval_check.json) | 用历史生成器和种子 42 从 28 种物体模板导出 116 条解析经验。经验记录包含物体属性、可供性、抓取参数、模拟成功标签和合成向量。用归档查询生成逻辑重算后，所有字段均与历史检索 JSON 一致。 |
+
+在仓库根目录执行下列命令。先核对历史源文件的 SHA-256，再将结果写入新的本地路径。表 IV 核验沿用历史生成器，核验环境为 NumPy 1.26.4。两条命令均无需模型服务或 GPU。
+
+~~~bash
+python reproducibility/iros2026/verify_historical_table.py historical_source/4f88288/results/iros2026/ablation_results.json --output table_ii_readback.json
+python reproducibility/iros2026/verify_historical_retrieval.py --output local/iros2026_retrieval_check
+~~~
+
+## 论文与已恢复版本的差异
+
+- **表 II 的模型基线。** 归档中名为 VLM-Only 的组成功 90/360。已恢复的[执行分支](../../historical_source/4f88288/run_full_experiments.py#L1417)使用固定抓取参数。论文 §V-A 描述 Qwen3-VL-8B，目前归档缺少能与该表逐轮关联的模型响应及原始观测。90/360 对应归档的固定参数基线。
+- **表 IV 的视觉特征。** 历史检索脚本使用种子控制的 64 维合成视觉向量和 128 维合成文本向量。论文 §III-A 描述 CLIP ViT-L/14 视觉编码，目前缺少该批 116 条经验及 12 个查询的对应原始 RGB。
+- **任务与初态。** [论文协议](paper_protocol.json)标注手机的邻近物体、侧向抓取任务和长程任务在论文与归档版本之间的差异。归档可逐组核对任务编号与试次。历史代码利用 Python `hash(task_id)` 派生试次种子，逐轮结果未单独保存派生种子或完整初态。
+
+## 后续独立复现入口
+
+[论文协议](paper_protocol.json)记录 Franka Panda 解析仿真设定、12 个任务、7 组对照、重试预算、检索超参数及评分权重。复现入口复用仓库现有模型接口，使用新文件记录输入和输出。
+
+| 脚本 | 输入 | 输出 |
+| --- | --- | --- |
+| [CLIP 检索](run_clip_retrieval.py) | 上述历史验证脚本导出的 `experience_bank_seed42.json`、对应 116 条记录的 RGB 清单、12 张独立查询图、完整 CLIP ViT-L/14 权重 | 新图像输入上的检索指标和排名 |
+| [Qwen3-VL-8B 调用](run_qwen_only.py) | 论文任务的配准 RGB-D 清单、本地兼容模型接口 | 观测哈希、模型回复和动作建议。解析评分和多轮任务执行尚未接入这个入口。 |
+
+两份入口均支持 `--help` 和 `--check-inputs`。CLIP 图像清单包含 `reference_images` 和 `queries`，参考图提供 `exp_id`、`rgb`、`sha256`、`superclass` 和 `origin`，查询另需 `id`、`category`、`affordance_type`、`material`、`fragility` 和 `region`。Qwen 清单是包含 `task_id`、`trial_id`、`origin`、`rgb`、`depth` 的 JSON 数组，`depth` 为同尺寸配准的深度可视化。两份清单中的文件路径相对清单目录，`origin` 可填 `archived`、`new_render` 或 `new_capture`。
+
+本目录发布了历史结果核验和代码入口。新的真实 CLIP 与 Qwen 评估仍待准备输入和运行，后续结果应使用独立的实验记录和表格。
+
