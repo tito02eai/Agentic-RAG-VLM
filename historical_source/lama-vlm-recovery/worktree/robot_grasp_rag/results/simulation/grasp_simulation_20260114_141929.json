@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-01-14T14:19:29.274033",
+  "summary": {
+    "baseline": {
+      "success_rate": 0.3111111111111111,
+      "success_count": 14,
+      "total_trials": 45,
+      "category_stats": {
+        "cup": 0.2222222222222222,
+        "tool": 0.8333333333333334,
+        "fruit": 0.16666666666666666,
+        "electronics": 0.0,
+        "container": 0.0,
+        "bottle": 0.5,
+        "stationery": 0.3333333333333333,
+        "cleaning": 0.6666666666666666,
+        "food_package": 0.0
+      },
+      "failure_reasons": {
+        "fail_width": 13,
+        "fail_slip": 8,
+        "fail_collision": 1,
+        "fail_position": 9
+      }
+    },
+    "random_fewshot": {
+      "success_rate": 0.5111111111111111,
+      "success_count": 23,
+      "total_trials": 45,
+      "category_stats": {
+        "cup": 0.3333333333333333,
+        "tool": 1.0,
+        "fruit": 0.3333333333333333,
+        "electronics": 0.6666666666666666,
+        "container": 0.3333333333333333,
+        "bottle": 0.3333333333333333,
+        "stationery": 0.6666666666666666,
+        "cleaning": 0.3333333333333333,
+        "food_package": 0.6666666666666666
+      },
+      "failure_reasons": {
+        "fail_width": 16,
+        "fail_slip": 3,
+        "fail_unreachable": 1,
+        "fail_collision": 1,
+        "fail_position": 1
+      }
+    },
+    "rag_fewshot": {
+      "success_rate": 0.6,
+      "success_count": 27,
+      "total_trials": 45,
+      "category_stats": {
+        "cup": 0.2222222222222222,
+        "tool": 1.0,
+        "fruit": 0.8333333333333334,
+        "electronics": 0.5,
+        "container": 0.0,
+        "bottle": 1.0,
+        "stationery": 0.0,
+        "cleaning": 0.6666666666666666,
+        "food_package": 1.0
+      },
+      "failure_reasons": {
+        "fail_width": 13,
+        "fail_slip": 1,
+        "fail_position": 3,
+        "fail_unreachable": 1
+      }
+    }
+  }
+}

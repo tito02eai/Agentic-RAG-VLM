@@ -1,0 +1,16 @@
+
+\begin{table}[t]
+\centering
+\caption{VLM Quantization Efficiency}
+\label{tab:efficiency}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Metric} & \textbf{FP16} & \textbf{INT4 Quantized} & \textbf{Improvement} \\
+\midrule
+Inference Speed & 87.4 t/s & 155.5 t/s & \textbf{1.78$\times$} \\
+GPU Memory & 16.8 GB & 6.7 GB & \textbf{-60\%} \\
+End-to-End Latency & $\sim$3s & $<$2s & \textbf{Real-time} \\
+Output Quality & Good & Good & Lossless \\
+\bottomrule
+\end{tabular}
+\end{table}

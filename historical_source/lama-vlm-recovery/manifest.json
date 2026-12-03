@@ -1,0 +1,3508 @@
+{
+  "source_archive": "LAMA-VLM.zip",
+  "published_to": "Agentic-RAG-VLM",
+  "entries": [
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "libero_experiment_final.log",
+      "sha256": "8b308d1eb5e3fdd76c17fe69d2085eb9bc4437957c925916cada7eb9c7db8d6b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/libero_experiment_final.log",
+      "published_sha256": "b7e9f1f0b9601d885bda68e71eba904e998ef31bb30ea9e40d6bde71cb5b5397",
+      "redacted": true,
+      "bytes": 309189
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "libero_experiment.log",
+      "sha256": "832485fb60caed5f1f2c71964df6ab210f580f3b11fa4735f7ebc9fd1f1ef088",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/libero_experiment.log",
+      "published_sha256": "038a648cdbff04a834adf63cd91b60ea9f49e39564bb045ff6d931af1d03d05e",
+      "redacted": true,
+      "bytes": 95224
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".gitignore",
+      "sha256": "541426a2a4ffda0a1b926803acfa3f75bcee165f8f6a1d56c117c030de5a19f5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/.gitignore",
+      "published_sha256": "541426a2a4ffda0a1b926803acfa3f75bcee165f8f6a1d56c117c030de5a19f5",
+      "redacted": false,
+      "bytes": 267
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "README.md",
+      "sha256": "636774dfa2f0f997adbcf9015d853f0d6692d32d2f924de137896b6bc465830d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/README.md",
+      "published_sha256": "9acc0691a2d4357092c8cf2287f1f9335cd3646ba2908b3eb094478186d564a1",
+      "redacted": true,
+      "bytes": 10369
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "test_rs.py",
+      "sha256": "9416f078bf8bea431c0e159cded086e0d4cc2e8ad88a6828d2c85adb3f40be6d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/test_rs.py",
+      "published_sha256": "9416f078bf8bea431c0e159cded086e0d4cc2e8ad88a6828d2c85adb3f40be6d",
+      "redacted": false,
+      "bytes": 148
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "get_coords.py",
+      "sha256": "2acb3deda49496bab90cb88ed05fd0307badb199e1010b0c88334d516e5bd249",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/get_coords.py",
+      "published_sha256": "2acb3deda49496bab90cb88ed05fd0307badb199e1010b0c88334d516e5bd249",
+      "redacted": false,
+      "bytes": 377
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "test_gripper.py",
+      "sha256": "7d4779d76685ac15d4b0f1d2a1e4a062a54263c7cab6530820323b27ba29e0c2",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/test_gripper.py",
+      "published_sha256": "7d4779d76685ac15d4b0f1d2a1e4a062a54263c7cab6530820323b27ba29e0c2",
+      "redacted": false,
+      "bytes": 206
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "get_z.py",
+      "sha256": "db697188ef23418a372c1abe26e7838ee81b46f4bb0342b7eb0c22508591f30d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/get_z.py",
+      "published_sha256": "db697188ef23418a372c1abe26e7838ee81b46f4bb0342b7eb0c22508591f30d",
+      "redacted": false,
+      "bytes": 275
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "patch_yaw.py",
+      "sha256": "e70a95b8a57a560b333c13630937e2b066f63d19c09add114d6eae9d526da9ae",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/patch_yaw.py",
+      "published_sha256": "e70a95b8a57a560b333c13630937e2b066f63d19c09add114d6eae9d526da9ae",
+      "redacted": false,
+      "bytes": 1438
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results.txt",
+      "sha256": "156479731c15848fe07f9ad13f790a86483fa65802225de0e0811223a2d8ed97",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results.txt",
+      "published_sha256": "156479731c15848fe07f9ad13f790a86483fa65802225de0e0811223a2d8ed97",
+      "redacted": false,
+      "bytes": 838
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results_ablation.txt",
+      "sha256": "246ed924687f03cd507a0bcaf9857f4ae34fcef99e6403d6fa167281007c277a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results_ablation.txt",
+      "published_sha256": "246ed924687f03cd507a0bcaf9857f4ae34fcef99e6403d6fa167281007c277a",
+      "redacted": false,
+      "bytes": 1204
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results_real.txt",
+      "sha256": "d3447d8c3783d0ba3ef2eeec33cd19aa02735a41bee2f8bf39025c6b9ff60d52",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results_real.txt",
+      "published_sha256": "dbaf51b55f2e05edf8c6f2387e2af09f316e1f7839d6bafa4f93bcdd2f5e71db",
+      "redacted": true,
+      "bytes": 781
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "README_VLA_Agent.md",
+      "sha256": "70f8fc4e15d0bc5ca832a63df24a8f8020e728fd0591eedb229a1ae2872593b5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/README_VLA_Agent.md",
+      "published_sha256": "70f8fc4e15d0bc5ca832a63df24a8f8020e728fd0591eedb229a1ae2872593b5",
+      "redacted": false,
+      "bytes": 6377
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/agentic_grasp_20260302204811.py",
+      "sha256": "c56525c75962aec84f6f3da03678070e7fbb0585e37c9df83222e8bcd4517772",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/agentic_grasp_20260302204811.py",
+      "published_sha256": "c56525c75962aec84f6f3da03678070e7fbb0585e37c9df83222e8bcd4517772",
+      "redacted": false,
+      "bytes": 20278
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/agentic_grasp_20260302204837.py",
+      "sha256": "c56525c75962aec84f6f3da03678070e7fbb0585e37c9df83222e8bcd4517772",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/agentic_grasp_20260302204837.py",
+      "published_sha256": "c56525c75962aec84f6f3da03678070e7fbb0585e37c9df83222e8bcd4517772",
+      "redacted": false,
+      "bytes": 20278
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/agentic_grasp_20260302205320.py",
+      "sha256": "c7aeb590de63d5e0562841521122a288253142c3300a8837f209676dc6065d5a",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/agentic_grasp_20260302205320.py",
+      "published_sha256": "c7aeb590de63d5e0562841521122a288253142c3300a8837f209676dc6065d5a",
+      "redacted": false,
+      "bytes": 20295
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/agentic_grasp_20260302205427.py",
+      "sha256": "c7aeb590de63d5e0562841521122a288253142c3300a8837f209676dc6065d5a",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/agentic_grasp_20260302205427.py",
+      "published_sha256": "c7aeb590de63d5e0562841521122a288253142c3300a8837f209676dc6065d5a",
+      "redacted": false,
+      "bytes": 20295
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/experience_learner_20260302204811.py",
+      "sha256": "bd0b42fd6ddac6e198cc7464bffa9093ccdcf10344a7c5151bb253603dcfc9fd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/experience_learner_20260302204811.py",
+      "published_sha256": "bd0b42fd6ddac6e198cc7464bffa9093ccdcf10344a7c5151bb253603dcfc9fd",
+      "redacted": false,
+      "bytes": 28008
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/experience_learner_20260302204837.py",
+      "sha256": "bd0b42fd6ddac6e198cc7464bffa9093ccdcf10344a7c5151bb253603dcfc9fd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/experience_learner_20260302204837.py",
+      "published_sha256": "bd0b42fd6ddac6e198cc7464bffa9093ccdcf10344a7c5151bb253603dcfc9fd",
+      "redacted": false,
+      "bytes": 28008
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/experience_learner_20260302205320.py",
+      "sha256": "0d2014fcdd786f3080027fde618993b9a99090eb9a9b9d6ae497c6d5b3cdd8dd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/experience_learner_20260302205320.py",
+      "published_sha256": "0d2014fcdd786f3080027fde618993b9a99090eb9a9b9d6ae497c6d5b3cdd8dd",
+      "redacted": false,
+      "bytes": 28038
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/experience_learner_20260302205427.py",
+      "sha256": "0d2014fcdd786f3080027fde618993b9a99090eb9a9b9d6ae497c6d5b3cdd8dd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/experience_learner_20260302205427.py",
+      "published_sha256": "0d2014fcdd786f3080027fde618993b9a99090eb9a9b9d6ae497c6d5b3cdd8dd",
+      "redacted": false,
+      "bytes": 28038
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302205320.py",
+      "sha256": "039cde14cc455c5c51dc514dfb9aeb3258e23cd7fcc9a4cc0f517cce3c72a91b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302205320.py",
+      "published_sha256": "73c8bad35cf9c23222352b1bcbee830dd2ef0fb58a5ccc315a3b4f50f04b8883",
+      "redacted": true,
+      "bytes": 12419
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302205427.py",
+      "sha256": "039cde14cc455c5c51dc514dfb9aeb3258e23cd7fcc9a4cc0f517cce3c72a91b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302205427.py",
+      "published_sha256": "73c8bad35cf9c23222352b1bcbee830dd2ef0fb58a5ccc315a3b4f50f04b8883",
+      "redacted": true,
+      "bytes": 12419
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302210610.py",
+      "sha256": "d8cf126a033b8f35d288fa12bf6bd68ea14080510a5b913de205b54e59933d8b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302210610.py",
+      "published_sha256": "3c2529435a234d6b4ba486e47ca12647940f137fe635a64730d7bebe34a541ca",
+      "redacted": true,
+      "bytes": 41
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302210612.py",
+      "sha256": "039cde14cc455c5c51dc514dfb9aeb3258e23cd7fcc9a4cc0f517cce3c72a91b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302210612.py",
+      "published_sha256": "73c8bad35cf9c23222352b1bcbee830dd2ef0fb58a5ccc315a3b4f50f04b8883",
+      "redacted": true,
+      "bytes": 12419
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302210635.py",
+      "sha256": "dd8e40c5727798e95dc6491542d5b69d922fe43bcd670a843c08196ca04204dd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302210635.py",
+      "published_sha256": "26a70ef952d9067f39c133222b9a786c89ee7dd43d5b994f2bfd1e0dbed35412",
+      "redacted": true,
+      "bytes": 12337
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/grasp_agent_20260302210644.py",
+      "sha256": "dd8e40c5727798e95dc6491542d5b69d922fe43bcd670a843c08196ca04204dd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/grasp_agent_20260302210644.py",
+      "published_sha256": "26a70ef952d9067f39c133222b9a786c89ee7dd43d5b994f2bfd1e0dbed35412",
+      "redacted": true,
+      "bytes": 12337
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/prompts_20260302192730.py",
+      "sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/prompts_20260302192730.py",
+      "published_sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "redacted": false,
+      "bytes": 9369
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/prompts_20260302192742.py",
+      "sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/prompts_20260302192742.py",
+      "published_sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "redacted": false,
+      "bytes": 9369
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302184921.py",
+      "sha256": "a3134ee6d547adb3d738107296cca64f535c76bf829e9884b2b7f55d907d84d8",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302184921.py",
+      "published_sha256": "a3134ee6d547adb3d738107296cca64f535c76bf829e9884b2b7f55d907d84d8",
+      "redacted": false,
+      "bytes": 19839
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302184925.py",
+      "sha256": "a3134ee6d547adb3d738107296cca64f535c76bf829e9884b2b7f55d907d84d8",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302184925.py",
+      "published_sha256": "a3134ee6d547adb3d738107296cca64f535c76bf829e9884b2b7f55d907d84d8",
+      "redacted": false,
+      "bytes": 19839
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302185227.py",
+      "sha256": "06d8aebe35c1784376db28c1900b206a1bef29251ead14da445055b353954f2e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302185227.py",
+      "published_sha256": "06d8aebe35c1784376db28c1900b206a1bef29251ead14da445055b353954f2e",
+      "redacted": false,
+      "bytes": 19851
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302185256.py",
+      "sha256": "06d8aebe35c1784376db28c1900b206a1bef29251ead14da445055b353954f2e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302185256.py",
+      "published_sha256": "06d8aebe35c1784376db28c1900b206a1bef29251ead14da445055b353954f2e",
+      "redacted": false,
+      "bytes": 19851
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302185311.py",
+      "sha256": "c46e52d9dfe1c813abf184396ef0dab467c91d3261efa448280136feed244d14",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302185311.py",
+      "published_sha256": "c46e52d9dfe1c813abf184396ef0dab467c91d3261efa448280136feed244d14",
+      "redacted": false,
+      "bytes": 19825
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302185313.py",
+      "sha256": "c46e52d9dfe1c813abf184396ef0dab467c91d3261efa448280136feed244d14",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302185313.py",
+      "published_sha256": "c46e52d9dfe1c813abf184396ef0dab467c91d3261efa448280136feed244d14",
+      "redacted": false,
+      "bytes": 19825
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302205320.py",
+      "sha256": "6cf126f7f7a9fbfff745d78c90b66998ba88de8be4db54c61da1382176574f87",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302205320.py",
+      "published_sha256": "6cf126f7f7a9fbfff745d78c90b66998ba88de8be4db54c61da1382176574f87",
+      "redacted": false,
+      "bytes": 21022
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/react_engine_20260302205427.py",
+      "sha256": "6cf126f7f7a9fbfff745d78c90b66998ba88de8be4db54c61da1382176574f87",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/react_engine_20260302205427.py",
+      "published_sha256": "6cf126f7f7a9fbfff745d78c90b66998ba88de8be4db54c61da1382176574f87",
+      "redacted": false,
+      "bytes": 21022
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/retry_strategy_20260302205320.py",
+      "sha256": "6c9ca414292e310e009328770ee1cabd6c75b1828265a3ab3c70a567d2624d1c",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/retry_strategy_20260302205320.py",
+      "published_sha256": "6c9ca414292e310e009328770ee1cabd6c75b1828265a3ab3c70a567d2624d1c",
+      "redacted": false,
+      "bytes": 20334
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/agent/retry_strategy_20260302205427.py",
+      "sha256": "6c9ca414292e310e009328770ee1cabd6c75b1828265a3ab3c70a567d2624d1c",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/agent/retry_strategy_20260302205427.py",
+      "published_sha256": "6c9ca414292e310e009328770ee1cabd6c75b1828265a3ab3c70a567d2624d1c",
+      "redacted": false,
+      "bytes": 20334
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/config/config_20260302175943.yaml",
+      "sha256": "aff9752012d86391ee0ebc456cec5b3b90916f111facd5fe327a9762895cd479",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/config/config_20260302175943.yaml",
+      "published_sha256": "a02691b519a4120dccaed58e1666a4ed72a0fd246f1f401055ffc4c6c0c6fd42",
+      "redacted": true,
+      "bytes": 1637
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/config/config_20260302192046.yaml",
+      "sha256": "aff9752012d86391ee0ebc456cec5b3b90916f111facd5fe327a9762895cd479",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/config/config_20260302192046.yaml",
+      "published_sha256": "a02691b519a4120dccaed58e1666a4ed72a0fd246f1f401055ffc4c6c0c6fd42",
+      "redacted": true,
+      "bytes": 1637
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/config/config_20260302210635.yaml",
+      "sha256": "e0f649e5933840700a6d54cb5167dec11177ff40d9d75d1f79bd33f7865541d7",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/config/config_20260302210635.yaml",
+      "published_sha256": "20a248cd5a225a76c164269b3d6edad1949690af151d336c7a79c0b82b27c4a3",
+      "redacted": true,
+      "bytes": 1596
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/config/config_20260302210644.yaml",
+      "sha256": "e0f649e5933840700a6d54cb5167dec11177ff40d9d75d1f79bd33f7865541d7",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/config/config_20260302210644.yaml",
+      "published_sha256": "20a248cd5a225a76c164269b3d6edad1949690af151d336c7a79c0b82b27c4a3",
+      "redacted": true,
+      "bytes": 1596
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/affordance_rag_20260302205320.py",
+      "sha256": "2a63366b919560bf2d58e33d106e8c0c677888ae0da9d9a4199d42826d8bc366",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/affordance_rag_20260302205320.py",
+      "published_sha256": "410be1bc7b4292b2133a188a62197a782f5acb8afaee8d83ca5152707a9b2e32",
+      "redacted": true,
+      "bytes": 31312
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/affordance_rag_20260302205427.py",
+      "sha256": "2a63366b919560bf2d58e33d106e8c0c677888ae0da9d9a4199d42826d8bc366",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/affordance_rag_20260302205427.py",
+      "published_sha256": "410be1bc7b4292b2133a188a62197a782f5acb8afaee8d83ca5152707a9b2e32",
+      "redacted": true,
+      "bytes": 31312
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/agentic_grasp_pipeline_20260302204811.py",
+      "sha256": "7b65c0a0074d70c56270db936783ee2764759f0f1e1e03dd05e401708d8b4cef",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/agentic_grasp_pipeline_20260302204811.py",
+      "published_sha256": "7b65c0a0074d70c56270db936783ee2764759f0f1e1e03dd05e401708d8b4cef",
+      "redacted": false,
+      "bytes": 31491
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/agentic_grasp_pipeline_20260302204837.py",
+      "sha256": "7b65c0a0074d70c56270db936783ee2764759f0f1e1e03dd05e401708d8b4cef",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/agentic_grasp_pipeline_20260302204837.py",
+      "published_sha256": "7b65c0a0074d70c56270db936783ee2764759f0f1e1e03dd05e401708d8b4cef",
+      "redacted": false,
+      "bytes": 31491
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/context_builder_20260302184921.py",
+      "sha256": "f7440ff5423dae6d4f7f48fef87fd9a54612520ca3f9c5380c7916e9ea7dc64e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/context_builder_20260302184921.py",
+      "published_sha256": "f7440ff5423dae6d4f7f48fef87fd9a54612520ca3f9c5380c7916e9ea7dc64e",
+      "redacted": false,
+      "bytes": 7867
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/context_builder_20260302184925.py",
+      "sha256": "f7440ff5423dae6d4f7f48fef87fd9a54612520ca3f9c5380c7916e9ea7dc64e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/context_builder_20260302184925.py",
+      "published_sha256": "f7440ff5423dae6d4f7f48fef87fd9a54612520ca3f9c5380c7916e9ea7dc64e",
+      "redacted": false,
+      "bytes": 7867
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/context_builder_20260302205320.py",
+      "sha256": "3195f97aca108324ba88becfa6789344941e74821af39b97e43882adcb26eacf",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/context_builder_20260302205320.py",
+      "published_sha256": "3195f97aca108324ba88becfa6789344941e74821af39b97e43882adcb26eacf",
+      "redacted": false,
+      "bytes": 8131
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/context_builder_20260302205427.py",
+      "sha256": "3195f97aca108324ba88becfa6789344941e74821af39b97e43882adcb26eacf",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/context_builder_20260302205427.py",
+      "published_sha256": "3195f97aca108324ba88becfa6789344941e74821af39b97e43882adcb26eacf",
+      "redacted": false,
+      "bytes": 8131
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/scene_graph_rag_20260302205320.py",
+      "sha256": "5f30016e33aac817aca0d493a48a2d8fabff08c0b9e4437c42f1d125d6671501",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/scene_graph_rag_20260302205320.py",
+      "published_sha256": "5f30016e33aac817aca0d493a48a2d8fabff08c0b9e4437c42f1d125d6671501",
+      "redacted": false,
+      "bytes": 21317
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/scene_graph_rag_20260302205427.py",
+      "sha256": "5f30016e33aac817aca0d493a48a2d8fabff08c0b9e4437c42f1d125d6671501",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/scene_graph_rag_20260302205427.py",
+      "published_sha256": "5f30016e33aac817aca0d493a48a2d8fabff08c0b9e4437c42f1d125d6671501",
+      "redacted": false,
+      "bytes": 21317
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/unified_agentic_rag_20260302184921.py",
+      "sha256": "8f2af80cf3efb2c15f9c8212af15be4d0e7c4d1ea08ee76c728802c96c8454fb",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/unified_agentic_rag_20260302184921.py",
+      "published_sha256": "8f2af80cf3efb2c15f9c8212af15be4d0e7c4d1ea08ee76c728802c96c8454fb",
+      "redacted": false,
+      "bytes": 15149
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/unified_agentic_rag_20260302184925.py",
+      "sha256": "8f2af80cf3efb2c15f9c8212af15be4d0e7c4d1ea08ee76c728802c96c8454fb",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/unified_agentic_rag_20260302184925.py",
+      "published_sha256": "8f2af80cf3efb2c15f9c8212af15be4d0e7c4d1ea08ee76c728802c96c8454fb",
+      "redacted": false,
+      "bytes": 15149
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/unified_agentic_rag_20260302204811.py",
+      "sha256": "3cb0b01e882949da16192bb6f1dea670654c1f181f432b4e49dad864c988b641",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/unified_agentic_rag_20260302204811.py",
+      "published_sha256": "3cb0b01e882949da16192bb6f1dea670654c1f181f432b4e49dad864c988b641",
+      "redacted": false,
+      "bytes": 15324
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/unified_agentic_rag_20260302204837.py",
+      "sha256": "3cb0b01e882949da16192bb6f1dea670654c1f181f432b4e49dad864c988b641",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/unified_agentic_rag_20260302204837.py",
+      "published_sha256": "3cb0b01e882949da16192bb6f1dea670654c1f181f432b4e49dad864c988b641",
+      "redacted": false,
+      "bytes": 15324
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/vlm_engine_20260302205320.py",
+      "sha256": "bd9ffdac6d26592984e830df93074e61c61028c4c58fdcfee12bf9ce9a98045e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/vlm_engine_20260302205320.py",
+      "published_sha256": "196ea6381fef3a6913f7f8a7f62ec4a6707f0eb6747718a1843fb58692350784",
+      "redacted": true,
+      "bytes": 7961
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/vlm_engine_20260302205427.py",
+      "sha256": "bd9ffdac6d26592984e830df93074e61c61028c4c58fdcfee12bf9ce9a98045e",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/vlm_engine_20260302205427.py",
+      "published_sha256": "196ea6381fef3a6913f7f8a7f62ec4a6707f0eb6747718a1843fb58692350784",
+      "redacted": true,
+      "bytes": 7961
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/vlm_engine_20260302210635.py",
+      "sha256": "edf5e91cccea9563978296ffd27b6040ea3c208917510ce950b49ec02b7d8d95",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/vlm_engine_20260302210635.py",
+      "published_sha256": "edf5e91cccea9563978296ffd27b6040ea3c208917510ce950b49ec02b7d8d95",
+      "redacted": false,
+      "bytes": 7920
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/core/vlm_engine_20260302210644.py",
+      "sha256": "edf5e91cccea9563978296ffd27b6040ea3c208917510ce950b49ec02b7d8d95",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/core/vlm_engine_20260302210644.py",
+      "published_sha256": "edf5e91cccea9563978296ffd27b6040ea3c208917510ce950b49ec02b7d8d95",
+      "redacted": false,
+      "bytes": 7920
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302204811.py",
+      "sha256": "5c7c7b1c6e4b70b44ef2c08a7ca42ff7f0ba6930e13e493b2aa0fea3b07eb675",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302204811.py",
+      "published_sha256": "41969a60a0a86653b6e9744855e1b6aeb9f53f9ce1faa4e3883f14e9f39f4845",
+      "redacted": true,
+      "bytes": 13604
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302204837.py",
+      "sha256": "5c7c7b1c6e4b70b44ef2c08a7ca42ff7f0ba6930e13e493b2aa0fea3b07eb675",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302204837.py",
+      "published_sha256": "41969a60a0a86653b6e9744855e1b6aeb9f53f9ce1faa4e3883f14e9f39f4845",
+      "redacted": true,
+      "bytes": 13604
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302205320.py",
+      "sha256": "e073a835a8a38198ecc0d0b41d2ad15c5a8c969a5ae6ef9b0d20286b171b3d01",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302205320.py",
+      "published_sha256": "1f68966a213bb1c39b7eb6e32d22aa1a3d6db3a240f0f4fc6cc308b3e79b2105",
+      "redacted": true,
+      "bytes": 13633
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302205427.py",
+      "sha256": "e073a835a8a38198ecc0d0b41d2ad15c5a8c969a5ae6ef9b0d20286b171b3d01",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302205427.py",
+      "published_sha256": "1f68966a213bb1c39b7eb6e32d22aa1a3d6db3a240f0f4fc6cc308b3e79b2105",
+      "redacted": true,
+      "bytes": 13633
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302210635.py",
+      "sha256": "2129d998cc0615037cd872e19e8940888203dc79667edcddcd77c39b91812d0b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302210635.py",
+      "published_sha256": "b760bd31ee9d7d8149151a320dbbfdaf1ee838b397bcff34a2a9f34edae1c484",
+      "redacted": true,
+      "bytes": 13551
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/benchmark_20260302210644.py",
+      "sha256": "2129d998cc0615037cd872e19e8940888203dc79667edcddcd77c39b91812d0b",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/benchmark_20260302210644.py",
+      "published_sha256": "b760bd31ee9d7d8149151a320dbbfdaf1ee838b397bcff34a2a9f34edae1c484",
+      "redacted": true,
+      "bytes": 13551
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/demo_grasp_20260302205320.py",
+      "sha256": "7f926123179344ab0afcc055fd9bfc27f576650f5894a554876b4ead6d9cd1f3",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/demo_grasp_20260302205320.py",
+      "published_sha256": "40b6c3cf13ad0869ce0a599acf97081e75d8fe2d96cd2a7daa69449ef064ad31",
+      "redacted": true,
+      "bytes": 7360
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/demo_grasp_20260302205427.py",
+      "sha256": "7f926123179344ab0afcc055fd9bfc27f576650f5894a554876b4ead6d9cd1f3",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/demo_grasp_20260302205427.py",
+      "published_sha256": "40b6c3cf13ad0869ce0a599acf97081e75d8fe2d96cd2a7daa69449ef064ad31",
+      "redacted": true,
+      "bytes": 7360
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/demo_grasp_20260302210635.py",
+      "sha256": "976f6aef8aec6f1f4123c3a8be1f0c222592804a69da9283a7b79e06c82cb7bd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/demo_grasp_20260302210635.py",
+      "published_sha256": "976f6aef8aec6f1f4123c3a8be1f0c222592804a69da9283a7b79e06c82cb7bd",
+      "redacted": false,
+      "bytes": 7278
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/scripts/demo_grasp_20260302210644.py",
+      "sha256": "976f6aef8aec6f1f4123c3a8be1f0c222592804a69da9283a7b79e06c82cb7bd",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/scripts/demo_grasp_20260302210644.py",
+      "published_sha256": "976f6aef8aec6f1f4123c3a8be1f0c222592804a69da9283a7b79e06c82cb7bd",
+      "redacted": false,
+      "bytes": 7278
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/README_20260223003314.md",
+      "sha256": "aac465ba37813dac8172606d107fcb9b48643bfb2cd83eb81ff4f1349e8ff2a9",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/README_20260223003314.md",
+      "published_sha256": "09ac1e226d3473c129be7e7a179f3efa9a96d58fc1ef2d68511ed7a49c92ab9e",
+      "redacted": true,
+      "bytes": 14172
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/README_20260228170140.md",
+      "sha256": "d60b640082ca8f6107cfd5c8ba02e5ae7a554b5e74de464bdc3d8d86c989725c",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/README_20260228170140.md",
+      "published_sha256": "39f16cb9173f23c030717dda86f87e5a59d573db49c284f30d43230208cb562c",
+      "redacted": true,
+      "bytes": 14601
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/README_20260302173041.md",
+      "sha256": "a6cebf9941e533e3eb12c074da263294335e23ce36424b82f633ca68a8911ab1",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/README_20260302173041.md",
+      "published_sha256": "a6cebf9941e533e3eb12c074da263294335e23ce36424b82f633ca68a8911ab1",
+      "redacted": false,
+      "bytes": 2247
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/README_20260302173300.md",
+      "sha256": "a6cebf9941e533e3eb12c074da263294335e23ce36424b82f633ca68a8911ab1",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/README_20260302173300.md",
+      "published_sha256": "a6cebf9941e533e3eb12c074da263294335e23ce36424b82f633ca68a8911ab1",
+      "redacted": false,
+      "bytes": 2247
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".history/robot_grasp_rag/README_20260302191728.md",
+      "sha256": "88216040dd2a3be0f6f7fe45909a740a3d2a825f9bff7a852e1662f9405f7d7c",
+      "published_path": "historical_source/lama-vlm-recovery/editor_history/robot_grasp_rag/README_20260302191728.md",
+      "published_sha256": "88216040dd2a3be0f6f7fe45909a740a3d2a825f9bff7a852e1662f9405f7d7c",
+      "redacted": false,
+      "bytes": 2333
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/LICENSE",
+      "published_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "redacted": false,
+      "bytes": 11357
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/agent/prompts.py",
+      "sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/agent/prompts.py",
+      "published_sha256": "3ab8e8d234aa02214a35172a461d5c7ddd849ee9649a5dbaf495819484b91833",
+      "redacted": false,
+      "bytes": 9369
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/agent/__init__.py",
+      "sha256": "aee1fc28cef5cdc1257ce26251d87ce61dab61400e08eff469c72821f7f344ba",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/agent/__init__.py",
+      "published_sha256": "aee1fc28cef5cdc1257ce26251d87ce61dab61400e08eff469c72821f7f344ba",
+      "redacted": false,
+      "bytes": 154
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/agent/qwen_vision_agent.py",
+      "sha256": "d515f1e7c5ed60342cca10c04efdfc20dabf7e0bdd9f9fd45cf94637646fb2d8",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/agent/qwen_vision_agent.py",
+      "published_sha256": "c99ba0ec409778371f4405f5fb9690669d38a3d90dc904a8374fdb6a2b480570",
+      "redacted": true,
+      "bytes": 6132
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/agent/optimized_multi_agent.py",
+      "sha256": "6d84d52776d84fc3c4264a1df394f9307584ebb1492fed2b1f2ac2e7eaae4866",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/agent/optimized_multi_agent.py",
+      "published_sha256": "6d84d52776d84fc3c4264a1df394f9307584ebb1492fed2b1f2ac2e7eaae4866",
+      "redacted": false,
+      "bytes": 28467
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/config/config.yaml",
+      "sha256": "e0f649e5933840700a6d54cb5167dec11177ff40d9d75d1f79bd33f7865541d7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/config/config.yaml",
+      "published_sha256": "20a248cd5a225a76c164269b3d6edad1949690af151d336c7a79c0b82b27c4a3",
+      "redacted": true,
+      "bytes": 1596
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/core/__init__.py",
+      "sha256": "3654213138b5e4d5ecc35249260485e4cea45b524e4ad15c9aa19a766057e944",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/core/__init__.py",
+      "published_sha256": "3654213138b5e4d5ecc35249260485e4cea45b524e4ad15c9aa19a766057e944",
+      "redacted": false,
+      "bytes": 183
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/core/memory_and_context.py",
+      "sha256": "7811f47010f1916070bc6165257b59af543b18c0dde6f3e7ca02f76d83c6049c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/core/memory_and_context.py",
+      "published_sha256": "7811f47010f1916070bc6165257b59af543b18c0dde6f3e7ca02f76d83c6049c",
+      "redacted": false,
+      "bytes": 8474
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/core/graph_rag.py",
+      "sha256": "61b02ea1f781b8549f7d12cf35373a3eaa9554ff92a779c92fd15a8bc96d5130",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/core/graph_rag.py",
+      "published_sha256": "61b02ea1f781b8549f7d12cf35373a3eaa9554ff92a779c92fd15a8bc96d5130",
+      "redacted": false,
+      "bytes": 4159
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/data_level0.bin",
+      "sha256": "41b1d6558680207762d59e507f9dcba0cb9fbbd4c23c79e14025206d3742e17f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/data_level0.bin",
+      "published_sha256": "41b1d6558680207762d59e507f9dcba0cb9fbbd4c23c79e14025206d3742e17f",
+      "redacted": false,
+      "bytes": 423600
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/header.bin",
+      "sha256": "bf12d4486518c7addf488cb4854526902c78e91951990e1e2f4e055cec814e5d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/header.bin",
+      "published_sha256": "bf12d4486518c7addf488cb4854526902c78e91951990e1e2f4e055cec814e5d",
+      "redacted": false,
+      "bytes": 100
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/length.bin",
+      "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/length.bin",
+      "published_sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5",
+      "redacted": false,
+      "bytes": 400
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/link_lists.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/5af337cc-f27a-40fb-9766-015fe083a159/link_lists.bin",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted": false,
+      "bytes": 0
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/data_level0.bin",
+      "sha256": "41b1d6558680207762d59e507f9dcba0cb9fbbd4c23c79e14025206d3742e17f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/data_level0.bin",
+      "published_sha256": "41b1d6558680207762d59e507f9dcba0cb9fbbd4c23c79e14025206d3742e17f",
+      "redacted": false,
+      "bytes": 423600
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/header.bin",
+      "sha256": "bf12d4486518c7addf488cb4854526902c78e91951990e1e2f4e055cec814e5d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/header.bin",
+      "published_sha256": "bf12d4486518c7addf488cb4854526902c78e91951990e1e2f4e055cec814e5d",
+      "redacted": false,
+      "bytes": 100
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/length.bin",
+      "sha256": "89b2d351442428e71a4aae997804ff809edbf2353c12795f1e9201edcc2a54d4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/length.bin",
+      "published_sha256": "89b2d351442428e71a4aae997804ff809edbf2353c12795f1e9201edcc2a54d4",
+      "redacted": false,
+      "bytes": 400
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/link_lists.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/7f69ce4e-5725-4c1a-9f01-9c45c0804432/link_lists.bin",
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted": false,
+      "bytes": 0
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/chroma_db/chroma.sqlite3",
+      "sha256": "6a254ac190e87e0b8d6acdaa9c140a4b3f222a17831b66e82a54f60c99169308",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/chroma_db/chroma.sqlite3",
+      "published_sha256": "6a254ac190e87e0b8d6acdaa9c140a4b3f222a17831b66e82a54f60c99169308",
+      "redacted": false,
+      "bytes": 3571712
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0000.jpg",
+      "sha256": "0509c4a1bcfeefc9c59f6e8cff49255bba503362c51c7f3ff6fdb20ddbb42c86",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0000.jpg",
+      "published_sha256": "0509c4a1bcfeefc9c59f6e8cff49255bba503362c51c7f3ff6fdb20ddbb42c86",
+      "redacted": false,
+      "bytes": 7322
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0001.jpg",
+      "sha256": "763793b4a1a9853a1010c61a13f5c28d70a268b0347615a91ef74b997d524efe",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0001.jpg",
+      "published_sha256": "763793b4a1a9853a1010c61a13f5c28d70a268b0347615a91ef74b997d524efe",
+      "redacted": false,
+      "bytes": 7212
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0002.jpg",
+      "sha256": "216452041a8536ae8ca84a6f882aeb2de0c8ab7b805e8892c672423f611e7b16",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0002.jpg",
+      "published_sha256": "216452041a8536ae8ca84a6f882aeb2de0c8ab7b805e8892c672423f611e7b16",
+      "redacted": false,
+      "bytes": 7238
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0003.jpg",
+      "sha256": "83b215a9ad903662ab283ea7997058c4c5029f238ac860da95f12bc0dc4cd91e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0003.jpg",
+      "published_sha256": "83b215a9ad903662ab283ea7997058c4c5029f238ac860da95f12bc0dc4cd91e",
+      "redacted": false,
+      "bytes": 6700
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0004.jpg",
+      "sha256": "8725f083efa2a620fe6b5a9e375230b359b0ef90b79b395a65af08f3853a910c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0004.jpg",
+      "published_sha256": "8725f083efa2a620fe6b5a9e375230b359b0ef90b79b395a65af08f3853a910c",
+      "redacted": false,
+      "bytes": 6639
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0005.jpg",
+      "sha256": "5b73eaf71704c0557d07026b62f35ec398424d085a502c74862c3b3e6d36dfa1",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0005.jpg",
+      "published_sha256": "5b73eaf71704c0557d07026b62f35ec398424d085a502c74862c3b3e6d36dfa1",
+      "redacted": false,
+      "bytes": 6443
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0006.jpg",
+      "sha256": "ba3e84bcf3c579111f8aec9989fffc37482a5784aee7e28128ca616f70cdadeb",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0006.jpg",
+      "published_sha256": "ba3e84bcf3c579111f8aec9989fffc37482a5784aee7e28128ca616f70cdadeb",
+      "redacted": false,
+      "bytes": 6631
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0007.jpg",
+      "sha256": "93e2b9a1515aa662403ae0e213becc1ac396ac8643b27abef0c4a2cbbc48c212",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0007.jpg",
+      "published_sha256": "93e2b9a1515aa662403ae0e213becc1ac396ac8643b27abef0c4a2cbbc48c212",
+      "redacted": false,
+      "bytes": 6503
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0008.jpg",
+      "sha256": "d3871be801200ad9d7ed7e3c5710e8cf8fa392ee5e108c38097999fdee6be7c5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0008.jpg",
+      "published_sha256": "d3871be801200ad9d7ed7e3c5710e8cf8fa392ee5e108c38097999fdee6be7c5",
+      "redacted": false,
+      "bytes": 7209
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0009.jpg",
+      "sha256": "a24d98110ba0b77725ef581e0bb3bd22f658b3b227e03bff015afd3dd8625e55",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0009.jpg",
+      "published_sha256": "a24d98110ba0b77725ef581e0bb3bd22f658b3b227e03bff015afd3dd8625e55",
+      "redacted": false,
+      "bytes": 7285
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0010.jpg",
+      "sha256": "8dfe1343e83000dc8f1116dfb2a9726c1d8169987ca88623ed3e761bd8703535",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0010.jpg",
+      "published_sha256": "8dfe1343e83000dc8f1116dfb2a9726c1d8169987ca88623ed3e761bd8703535",
+      "redacted": false,
+      "bytes": 6366
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/grasp_images/exp_20260113_0011.jpg",
+      "sha256": "607ae8ceee30509becbb2157f63b6f8b4c5e4d8a5a2b4a7fd6989b6595133c3b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0011.jpg",
+      "published_sha256": "607ae8ceee30509becbb2157f63b6f8b4c5e4d8a5a2b4a7fd6989b6595133c3b",
+      "redacted": false,
+      "bytes": 6396
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/knowledge_base_meta.json",
+      "sha256": "793f16494627f8cce79ff637a0e5ff5b46a5b2d8d7866a31746630a86685cda1",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/knowledge_base_meta.json",
+      "published_sha256": "793f16494627f8cce79ff637a0e5ff5b46a5b2d8d7866a31746630a86685cda1",
+      "redacted": false,
+      "bytes": 429
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/data/test_image.png",
+      "sha256": "0bbc293d7136b1b66ab3e445dc8f7d1938e2642c50041fce2fe257396e96183b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/test_image.png",
+      "published_sha256": "0bbc293d7136b1b66ab3e445dc8f7d1938e2642c50041fce2fe257396e96183b",
+      "redacted": false,
+      "bytes": 149256
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/grasp_memory.py",
+      "sha256": "f8886ca9506ef2fc3be7ed91ed04adfe7b91bb84e7918890bdfa183b42ed9b3a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/grasp_memory.py",
+      "published_sha256": "a39b445fd178e10dac500f1f1c41a5190dad1428082728d5749184b5b15b29c2",
+      "redacted": true,
+      "bytes": 10321
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/schema.py",
+      "sha256": "1f2c860285f6b4196fd9bb20a583565734bc3538db82856f76651ed733a7a729",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/schema.py",
+      "published_sha256": "1f2c860285f6b4196fd9bb20a583565734bc3538db82856f76651ed733a7a729",
+      "redacted": false,
+      "bytes": 7381
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/vector_store.py",
+      "sha256": "c8d00e7f31c102bcd955b41ebcaabd139500a3aa7f8f3563ce8053eb977c99bb",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/vector_store.py",
+      "published_sha256": "0a43036b66468e720da8b12401e1df896dc389426a5e7051e1ca970af3c9ceff",
+      "redacted": true,
+      "bytes": 9625
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/__init__.py",
+      "sha256": "9db470cdb03c353f9b16b09585307d3e2f08413073dadfb502038c99376ba020",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/__init__.py",
+      "published_sha256": "9db470cdb03c353f9b16b09585307d3e2f08413073dadfb502038c99376ba020",
+      "redacted": false,
+      "bytes": 339
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/chroma.sqlite3",
+      "sha256": "70a501a35212049541a374cea3967568b36a581eecc5e3baa87f6005f43801cd",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/chroma.sqlite3",
+      "published_sha256": "70a501a35212049541a374cea3967568b36a581eecc5e3baa87f6005f43801cd",
+      "redacted": false,
+      "bytes": 2248704
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/header.bin",
+      "sha256": "127a25ce209e06ecdc5612e490eaf0cf4a8c3be448e3b0c223b5bc4283c70086",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/header.bin",
+      "published_sha256": "127a25ce209e06ecdc5612e490eaf0cf4a8c3be448e3b0c223b5bc4283c70086",
+      "redacted": false,
+      "bytes": 100
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/data_level0.bin",
+      "sha256": "6062249e6f2bd7ddf0399f5dfc1471e9d39ff29751451078d324d596c118e406",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/data_level0.bin",
+      "published_sha256": "6062249e6f2bd7ddf0399f5dfc1471e9d39ff29751451078d324d596c118e406",
+      "redacted": false,
+      "bytes": 167600
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/length.bin",
+      "sha256": "ccf8fae7cf8b98ce72cf7bd51174f77c494ca7a59c290cd24afd22c3584ff586",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/length.bin",
+      "published_sha256": "ccf8fae7cf8b98ce72cf7bd51174f77c494ca7a59c290cd24afd22c3584ff586",
+      "redacted": false,
+      "bytes": 400
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/link_lists.bin",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/link_lists.bin",
+      "published_sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+      "redacted": false,
+      "bytes": 40
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/index_metadata.pickle",
+      "sha256": "49a969a0b0232a56266a60d0aea4ba341b18630d5f37f056d040207a2c23561d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/knowledge_base/memory_store/5a6be25f-3bf5-4c29-9623-d53b3bdeee95/index_metadata.pickle",
+      "published_sha256": "49a969a0b0232a56266a60d0aea4ba341b18630d5f37f056d040207a2c23561d",
+      "redacted": false,
+      "bytes": 488
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/ablation/ablation_20260114_140637.json",
+      "sha256": "9f2f0b1271882ac7a570cab5ce012cf587f131c7f6b14a880d511edfc823da5b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/ablation/ablation_20260114_140637.json",
+      "published_sha256": "43d49c891143abeb14f30faa7d9d3c783680abc550e46b5ed6a5319e62e9d5f5",
+      "redacted": true,
+      "bytes": 11854
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/agentic/agentic_ablation_20260114_144136.json",
+      "sha256": "60381901bd3bfc7807627d0d245d733b83ae898d4ef1c3c0a1a45cf91ba8f39b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/agentic/agentic_ablation_20260114_144136.json",
+      "published_sha256": "60381901bd3bfc7807627d0d245d733b83ae898d4ef1c3c0a1a45cf91ba8f39b",
+      "redacted": false,
+      "bytes": 904
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/agentic/agentic_ablation_20260114_144324.json",
+      "sha256": "d06fe665eeb10392d87d6a5e0f8e4315d56121b3693d42462b436920f8194640",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/agentic/agentic_ablation_20260114_144324.json",
+      "published_sha256": "d06fe665eeb10392d87d6a5e0f8e4315d56121b3693d42462b436920f8194640",
+      "redacted": false,
+      "bytes": 897
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/agentic/agentic_ablation_20260114_144420.json",
+      "sha256": "46752e29b9578773c01104c826274269c2235887ec0ee4c42a500e22d7555c87",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/agentic/agentic_ablation_20260114_144420.json",
+      "published_sha256": "46752e29b9578773c01104c826274269c2235887ec0ee4c42a500e22d7555c87",
+      "redacted": false,
+      "bytes": 910
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/comparison/rag_comparison_20260114_140922.json",
+      "sha256": "0d89f10e613c216f38bcf842080b5efa245a4bfbc70d064d4a909ebeae8267e4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/comparison/rag_comparison_20260114_140922.json",
+      "published_sha256": "7a0c2c2204c135ce77a2b25beaa49cca64cb8d98b3179f89b7c50e546bcbdf48",
+      "redacted": true,
+      "bytes": 18320
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/latex/table1_sota.tex",
+      "sha256": "9a36f97e2607a9572709de6b647d43edfc16c448d44ffdd1a3423827409abdfd",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/latex/table1_sota.tex",
+      "published_sha256": "9a36f97e2607a9572709de6b647d43edfc16c448d44ffdd1a3423827409abdfd",
+      "redacted": false,
+      "bytes": 670
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/latex/table2_ablation.tex",
+      "sha256": "6b07582b7abd3ac01e403ad87d4950560007699438452111c94e3e37f6cad679",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/latex/table2_ablation.tex",
+      "published_sha256": "6b07582b7abd3ac01e403ad87d4950560007699438452111c94e3e37f6cad679",
+      "redacted": false,
+      "bytes": 514
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/latex/table3_ood.tex",
+      "sha256": "53fcb7dc5e44aa3e193b3e5be8b33d3dd908f6a080e7c93c9b481345082ff08d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/latex/table3_ood.tex",
+      "published_sha256": "53fcb7dc5e44aa3e193b3e5be8b33d3dd908f6a080e7c93c9b481345082ff08d",
+      "redacted": false,
+      "bytes": 531
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/latex/table4_efficiency.tex",
+      "sha256": "bbc68dda010ff797018dacb109e7a09d5b0273985371cff4db3cb073dc2cba73",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/latex/table4_efficiency.tex",
+      "published_sha256": "bbc68dda010ff797018dacb109e7a09d5b0273985371cff4db3cb073dc2cba73",
+      "redacted": false,
+      "bytes": 473
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig1_sota_comparison.pdf",
+      "sha256": "562d75866b9ee54e14e5df2c26c78670be445c5a7ed970fd08077d27c5a3a775",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig1_sota_comparison.pdf",
+      "published_sha256": "562d75866b9ee54e14e5df2c26c78670be445c5a7ed970fd08077d27c5a3a775",
+      "redacted": false,
+      "bytes": 20166
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig1_sota_comparison.png",
+      "sha256": "1270b685a6c71ac334b30de61227c62d9ea9ef871dc6b09317116bf21b1c3d78",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig1_sota_comparison.png",
+      "published_sha256": "1270b685a6c71ac334b30de61227c62d9ea9ef871dc6b09317116bf21b1c3d78",
+      "redacted": false,
+      "bytes": 166378
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig2_ablation_study.pdf",
+      "sha256": "05ef19e8f18745cfeef96cc54eb600ea161b82fe8cb4f07354fac0e3817ae22d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig2_ablation_study.pdf",
+      "published_sha256": "05ef19e8f18745cfeef96cc54eb600ea161b82fe8cb4f07354fac0e3817ae22d",
+      "redacted": false,
+      "bytes": 17710
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig2_ablation_study.png",
+      "sha256": "f54b8fb7fe111e4696d4827f8bd94bf8f01e14b48b8421aeb7c481830c4dda4e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig2_ablation_study.png",
+      "published_sha256": "f54b8fb7fe111e4696d4827f8bd94bf8f01e14b48b8421aeb7c481830c4dda4e",
+      "redacted": false,
+      "bytes": 112553
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig3_ood_generalization.pdf",
+      "sha256": "eefed67f73c7e4ee7d974444fa0df988cadf11ffd725ae99306cd9a105361012",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig3_ood_generalization.pdf",
+      "published_sha256": "eefed67f73c7e4ee7d974444fa0df988cadf11ffd725ae99306cd9a105361012",
+      "redacted": false,
+      "bytes": 17052
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig3_ood_generalization.png",
+      "sha256": "1deffbb48b67c4afa2e679264909b514a8b46e9e5cf5d7f56b87d1c3f4236120",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig3_ood_generalization.png",
+      "published_sha256": "1deffbb48b67c4afa2e679264909b514a8b46e9e5cf5d7f56b87d1c3f4236120",
+      "redacted": false,
+      "bytes": 102615
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig4_latency_breakdown.pdf",
+      "sha256": "beb1f21d1131c06d1315f68c75d3f63f28dfdab58b09b0b2e06c11dc2f77bcb6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig4_latency_breakdown.pdf",
+      "published_sha256": "beb1f21d1131c06d1315f68c75d3f63f28dfdab58b09b0b2e06c11dc2f77bcb6",
+      "redacted": false,
+      "bytes": 17160
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig4_latency_breakdown.png",
+      "sha256": "b741edeb5f3a6d577b785df8295ca361d7df4fea1eb54eb2090c51156ecb973a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig4_latency_breakdown.png",
+      "published_sha256": "b741edeb5f3a6d577b785df8295ca361d7df4fea1eb54eb2090c51156ecb973a",
+      "redacted": false,
+      "bytes": 190404
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig5_rag_scalability.pdf",
+      "sha256": "cb5a4d57bda6d9fcf38fd7057eeced6f17e40375b5d98d44499cca6b11a09a14",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig5_rag_scalability.pdf",
+      "published_sha256": "cb5a4d57bda6d9fcf38fd7057eeced6f17e40375b5d98d44499cca6b11a09a14",
+      "redacted": false,
+      "bytes": 23122
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig5_rag_scalability.png",
+      "sha256": "d354ac7020d3822087a61790615282ceb439b1e0418969d9eb6b65f9ae3cb07a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig5_rag_scalability.png",
+      "published_sha256": "d354ac7020d3822087a61790615282ceb439b1e0418969d9eb6b65f9ae3cb07a",
+      "redacted": false,
+      "bytes": 275432
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig6_robustness_heatmap.pdf",
+      "sha256": "876bc7d83cdecb7e076ca0b87f5564db998a49ca286f9bd9bad35dc62ca3c217",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig6_robustness_heatmap.pdf",
+      "published_sha256": "876bc7d83cdecb7e076ca0b87f5564db998a49ca286f9bd9bad35dc62ca3c217",
+      "redacted": false,
+      "bytes": 44449
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig6_robustness_heatmap.png",
+      "sha256": "9d31e3dc3071ad2ebbaa31e13d4f0bad790e19acf3c6d2453670760d72b53e20",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig6_robustness_heatmap.png",
+      "published_sha256": "9d31e3dc3071ad2ebbaa31e13d4f0bad790e19acf3c6d2453670760d72b53e20",
+      "redacted": false,
+      "bytes": 269721
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig7_system_architecture.pdf",
+      "sha256": "d7ed2fbe076ad1cb1380add66c6475e932e1c05f284ee5340e761ddcd0715223",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig7_system_architecture.pdf",
+      "published_sha256": "d7ed2fbe076ad1cb1380add66c6475e932e1c05f284ee5340e761ddcd0715223",
+      "redacted": false,
+      "bytes": 18332
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/figures/fig7_system_architecture.png",
+      "sha256": "c69715e9ee6af8cacc03d8ea060874cce354f179e79aeda6455c002cf1f1ca8f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/figures/fig7_system_architecture.png",
+      "published_sha256": "c69715e9ee6af8cacc03d8ea060874cce354f179e79aeda6455c002cf1f1ca8f",
+      "redacted": false,
+      "bytes": 229970
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/simulation/grasp_simulation_20260114_141929.json",
+      "sha256": "aa64e8499235f9410e260634d953c6784b276e717ba6139784b43594f878ae6b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/simulation/grasp_simulation_20260114_141929.json",
+      "published_sha256": "aa64e8499235f9410e260634d953c6784b276e717ba6139784b43594f878ae6b",
+      "redacted": false,
+      "bytes": 1882
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/ablation_results.json",
+      "sha256": "1afdb0b16a44d164462cd7fbf7333b8cb97ea03060e3717cd9af26430cae053c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/ablation_results.json",
+      "published_sha256": "1afdb0b16a44d164462cd7fbf7333b8cb97ea03060e3717cd9af26430cae053c",
+      "redacted": false,
+      "bytes": 1037
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/ablation_significance.json",
+      "sha256": "4e1ebb937268776414c6345461e7dfa8b9b1b7637715f4815e8d7722e0af9724",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/ablation_significance.json",
+      "published_sha256": "4e1ebb937268776414c6345461e7dfa8b9b1b7637715f4815e8d7722e0af9724",
+      "redacted": false,
+      "bytes": 465
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/benchmark_results.json",
+      "sha256": "bba2ad0787add19b2d0ab775003de3197161d9bcd78c3f388dcfde2bda0d4c6f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/benchmark_results.json",
+      "published_sha256": "bba2ad0787add19b2d0ab775003de3197161d9bcd78c3f388dcfde2bda0d4c6f",
+      "redacted": false,
+      "bytes": 1589
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/comprehensive_robustness.json",
+      "sha256": "a24983f7a7b80d5e4083ac58a62c580eedff80984df647fe1bbf39f55ffba418",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/comprehensive_robustness.json",
+      "published_sha256": "a24983f7a7b80d5e4083ac58a62c580eedff80984df647fe1bbf39f55ffba418",
+      "redacted": false,
+      "bytes": 4168
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/full_agentic_ablation_20260122_151028.json",
+      "sha256": "644765b273c07cffa98231f008bbb89528533d5902582010b55d4d4b64730bad",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/full_agentic_ablation_20260122_151028.json",
+      "published_sha256": "644765b273c07cffa98231f008bbb89528533d5902582010b55d4d4b64730bad",
+      "redacted": false,
+      "bytes": 575
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/full_agentic_ablation_20260122_151223.json",
+      "sha256": "8c0780bc223315bcfa4ce2d9662930e353c6a4d97204ce507b4fc6bbaa1ddc91",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/full_agentic_ablation_20260122_151223.json",
+      "published_sha256": "8c0780bc223315bcfa4ce2d9662930e353c6a4d97204ce507b4fc6bbaa1ddc91",
+      "redacted": false,
+      "bytes": 576
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/full_agentic_ablation_20260122_151345.json",
+      "sha256": "caf84b8192fb7fe9bd19c2e6c6b2943415565c8379d3ceabfd6d8415bdde93db",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/full_agentic_ablation_20260122_151345.json",
+      "published_sha256": "caf84b8192fb7fe9bd19c2e6c6b2943415565c8379d3ceabfd6d8415bdde93db",
+      "redacted": false,
+      "bytes": 576
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/haa_rag_ablation_20260122_150228.json",
+      "sha256": "d4cef37ec87ef1789a59aca2c7403cdc437e31602884184e7e6b6acb545aedd0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/haa_rag_ablation_20260122_150228.json",
+      "published_sha256": "d4cef37ec87ef1789a59aca2c7403cdc437e31602884184e7e6b6acb545aedd0",
+      "redacted": false,
+      "bytes": 780
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/integrated_benchmark_Edge_Deployment.json",
+      "sha256": "0a0550c39b1ffa6d5fbaa0af40bcfaaf5e7e7d2214dfedcfe8793993a6753933",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/integrated_benchmark_Edge_Deployment.json",
+      "published_sha256": "0a0550c39b1ffa6d5fbaa0af40bcfaaf5e7e7d2214dfedcfe8793993a6753933",
+      "redacted": false,
+      "bytes": 5005
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/integrated_benchmark_FP16_Baseline.json",
+      "sha256": "dc22dee2d297575557e9cbde65894b2224b59c4954db5437f1d52db2c98308be",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/integrated_benchmark_FP16_Baseline.json",
+      "published_sha256": "dc22dee2d297575557e9cbde65894b2224b59c4954db5437f1d52db2c98308be",
+      "redacted": false,
+      "bytes": 4992
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/integrated_benchmark_VLM_Aware_Hybrid.json",
+      "sha256": "956018e557720e474ca824dd62e07da951f768020a6c8815c954c85fe08a3e68",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/integrated_benchmark_VLM_Aware_Hybrid.json",
+      "published_sha256": "956018e557720e474ca824dd62e07da951f768020a6c8815c954c85fe08a3e68",
+      "redacted": false,
+      "bytes": 5002
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/integrated_benchmark_VLM_Aware_Optimal.json",
+      "sha256": "8e2bfc27d657b730379cca9530d3b024c56dedfd264e51eba7554e6430052a72",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/integrated_benchmark_VLM_Aware_Optimal.json",
+      "published_sha256": "8e2bfc27d657b730379cca9530d3b024c56dedfd264e51eba7554e6430052a72",
+      "redacted": false,
+      "bytes": 5031
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/latency_breakdown.json",
+      "sha256": "a02f37ea9b7619f2193aecd94badb284b6a26f92eedd036ceaee0098db27adad",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/latency_breakdown.json",
+      "published_sha256": "a02f37ea9b7619f2193aecd94badb284b6a26f92eedd036ceaee0098db27adad",
+      "redacted": false,
+      "bytes": 19514
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/latex_tables.tex",
+      "sha256": "53226a7e3616a6bd28df6b8e42b327ad9c219caf903a7bcccac3925f1ee34451",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/latex_tables.tex",
+      "published_sha256": "53226a7e3616a6bd28df6b8e42b327ad9c219caf903a7bcccac3925f1ee34451",
+      "redacted": false,
+      "bytes": 4613
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/lighting_robustness.json",
+      "sha256": "6cc449477d2dea40aabc4b85f5fcc09234f18c8929dfbf6744399514a89d0b99",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/lighting_robustness.json",
+      "published_sha256": "6cc449477d2dea40aabc4b85f5fcc09234f18c8929dfbf6744399514a89d0b99",
+      "redacted": false,
+      "bytes": 2328
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/multi_innovation_ablation_20260122_152445.json",
+      "sha256": "00da8bec62821a9b326ae7cd1e17382397231fbebc9c66c5801d8b38f41e7d1f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/multi_innovation_ablation_20260122_152445.json",
+      "published_sha256": "00da8bec62821a9b326ae7cd1e17382397231fbebc9c66c5801d8b38f41e7d1f",
+      "redacted": false,
+      "bytes": 2122
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/multi_innovation_ablation_20260122_152448.json",
+      "sha256": "00da8bec62821a9b326ae7cd1e17382397231fbebc9c66c5801d8b38f41e7d1f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/multi_innovation_ablation_20260122_152448.json",
+      "published_sha256": "00da8bec62821a9b326ae7cd1e17382397231fbebc9c66c5801d8b38f41e7d1f",
+      "redacted": false,
+      "bytes": 2122
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/occlusion_robustness.json",
+      "sha256": "5b52b82fc84f5d202c8f5258bd73e462a44c47419fd039cabbb9b33d71b6896d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/occlusion_robustness.json",
+      "published_sha256": "5b52b82fc84f5d202c8f5258bd73e462a44c47419fd039cabbb9b33d71b6896d",
+      "redacted": false,
+      "bytes": 1838
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/ood_generalization.json",
+      "sha256": "3cfab800e30c11ce8c2817c2dc338b4d998cabe9e29e357c0f12149b3c992440",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/ood_generalization.json",
+      "published_sha256": "3cfab800e30c11ce8c2817c2dc338b4d998cabe9e29e357c0f12149b3c992440",
+      "redacted": false,
+      "bytes": 194541
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/quant_ablation_significance.json",
+      "sha256": "63ca63fc576d25600fb7074be5314896df478ec2f9bbdc7b7a762fdb80626ecc",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/quant_ablation_significance.json",
+      "published_sha256": "63ca63fc576d25600fb7074be5314896df478ec2f9bbdc7b7a762fdb80626ecc",
+      "redacted": false,
+      "bytes": 9993
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/quant_comparison.json",
+      "sha256": "05600d7b6cf408bf114913399f20a7e2c33eb64e22ffc8e2128e8f9dde21c968",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/quant_comparison.json",
+      "published_sha256": "05600d7b6cf408bf114913399f20a7e2c33eb64e22ffc8e2128e8f9dde21c968",
+      "redacted": false,
+      "bytes": 23303
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/quick_test_results.json",
+      "sha256": "af445727ed90d2ff2a2152e41a086c90bd466adc80e050c20751ba04cfa035c9",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/quick_test_results.json",
+      "published_sha256": "af445727ed90d2ff2a2152e41a086c90bd466adc80e050c20751ba04cfa035c9",
+      "redacted": false,
+      "bytes": 1493
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/rag_scalability.json",
+      "sha256": "b3e2ef620c97002300198524cdfae7cf97a1f1f1c1147cc00473667fa08c6d67",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/rag_scalability.json",
+      "published_sha256": "b3e2ef620c97002300198524cdfae7cf97a1f1f1c1147cc00473667fa08c6d67",
+      "redacted": false,
+      "bytes": 9149
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/rag_strategy_comparison.json",
+      "sha256": "8c9c18f9f4380bcc0fc56c60d523159d0c0d7d88b98412eedd533ce06b9e7607",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/rag_strategy_comparison.json",
+      "published_sha256": "8c9c18f9f4380bcc0fc56c60d523159d0c0d7d88b98412eedd533ce06b9e7607",
+      "redacted": false,
+      "bytes": 4036
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/realistic_ablation.json",
+      "sha256": "7f9c18c2abbe0d3b9fee16c1053aa129b6d5c4851112938b57904201615f636b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/realistic_ablation.json",
+      "published_sha256": "7f9c18c2abbe0d3b9fee16c1053aa129b6d5c4851112938b57904201615f636b",
+      "redacted": false,
+      "bytes": 115400
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/realistic_benchmark_sota.json",
+      "sha256": "ecc0e4fb360b2d6363e145cdf0b99d504f564b2972426ae1bb49dffd4adc8cab",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/realistic_benchmark_sota.json",
+      "published_sha256": "ecc0e4fb360b2d6363e145cdf0b99d504f564b2972426ae1bb49dffd4adc8cab",
+      "redacted": false,
+      "bytes": 427
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/realistic_full_benchmark.json",
+      "sha256": "e49aa39bfc39a8b3f43126502a268a0afc75c6d5b7d0fc34aaeab4530dad4ebd",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/realistic_full_benchmark.json",
+      "published_sha256": "e49aa39bfc39a8b3f43126502a268a0afc75c6d5b7d0fc34aaeab4530dad4ebd",
+      "redacted": false,
+      "bytes": 230981
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/realistic_sota.json",
+      "sha256": "c98d6b77423ec014b0cc67cb1202185ebbbb5a04c578b07cf0c9415b80f74d08",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/realistic_sota.json",
+      "published_sha256": "c98d6b77423ec014b0cc67cb1202185ebbbb5a04c578b07cf0c9415b80f74d08",
+      "redacted": false,
+      "bytes": 143957
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/sota_comparison.json",
+      "sha256": "d98eef1c23bb3d100c654023818bf027136479eb40b26c96fd24b8e865f549d5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/sota_comparison.json",
+      "published_sha256": "d98eef1c23bb3d100c654023818bf027136479eb40b26c96fd24b8e865f549d5",
+      "redacted": false,
+      "bytes": 560
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/sota_with_cliport.json",
+      "sha256": "42611bffb731f078b4ad33ce7526f486e45d1f2fecbc6b2b719b6863567566dd",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/sota_with_cliport.json",
+      "published_sha256": "42611bffb731f078b4ad33ce7526f486e45d1f2fecbc6b2b719b6863567566dd",
+      "redacted": false,
+      "bytes": 172357
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/results/statistical_significance.json",
+      "sha256": "ef5b682c237fffbfdece8366ea036ead1cc4784aebb22f5acfe6147ea6cef8e9",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/results/statistical_significance.json",
+      "published_sha256": "ef5b682c237fffbfdece8366ea036ead1cc4784aebb22f5acfe6147ea6cef8e9",
+      "redacted": false,
+      "bytes": 3264
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scripts/record_demo_video.py",
+      "sha256": "10f0e7f773fdb9c0cd70f066f58c417c01a8c66152774c691699ece09730040a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scripts/record_demo_video.py",
+      "published_sha256": "10f0e7f773fdb9c0cd70f066f58c417c01a8c66152774c691699ece09730040a",
+      "redacted": false,
+      "bytes": 28084
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scripts/run_lama_benchmark.py",
+      "sha256": "dd48e801001ee2550d5d06879972edfbaa37a8cffb6cb9f234be4e44cd4e5d49",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scripts/run_lama_benchmark.py",
+      "published_sha256": "dd48e801001ee2550d5d06879972edfbaa37a8cffb6cb9f234be4e44cd4e5d49",
+      "redacted": false,
+      "bytes": 3930
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scripts/run_agentic_vla_libero.py",
+      "sha256": "ea9b498d3a3ecad0b5386395cb9472b58c2d302a0bd6f051ea469e335279e45c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scripts/run_agentic_vla_libero.py",
+      "published_sha256": "ea9b498d3a3ecad0b5386395cb9472b58c2d302a0bd6f051ea469e335279e45c",
+      "redacted": false,
+      "bytes": 7274
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/utils/pose_utils.py",
+      "sha256": "1070e155750177469ead509131a5b363839894e2b64d79030d90a98bf357da0d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/utils/pose_utils.py",
+      "published_sha256": "1070e155750177469ead509131a5b363839894e2b64d79030d90a98bf357da0d",
+      "redacted": false,
+      "bytes": 6771
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/utils/visualization.py",
+      "sha256": "da4d3cd6b9345f714cec8e5b9783145c233569fded492f3c285658a4ad242070",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/utils/visualization.py",
+      "published_sha256": "da4d3cd6b9345f714cec8e5b9783145c233569fded492f3c285658a4ad242070",
+      "redacted": false,
+      "bytes": 7952
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/utils/__init__.py",
+      "sha256": "9c335f1a3bfe25b9cb4f453276f989445293371b34f32643c26ef4f234f933c4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/utils/__init__.py",
+      "published_sha256": "9c335f1a3bfe25b9cb4f453276f989445293371b34f32643c26ef4f234f933c4",
+      "redacted": false,
+      "bytes": 176
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/.gitignore",
+      "sha256": "cf212d09abb5bc9f066dac0e9224abf6e907fbfa73f8d1632c7a23e0d2f15a54",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/.gitignore",
+      "published_sha256": "cf212d09abb5bc9f066dac0e9224abf6e907fbfa73f8d1632c7a23e0d2f15a54",
+      "redacted": false,
+      "bytes": 618
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/requirements.txt",
+      "sha256": "7cca8d5bcd5b8e5ee4acf01b9a5407bb6f3a5f72484b4d959c65653f6e46a84a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/requirements.txt",
+      "published_sha256": "7cca8d5bcd5b8e5ee4acf01b9a5407bb6f3a5f72484b4d959c65653f6e46a84a",
+      "redacted": false,
+      "bytes": 406
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scenario_1_adaptive_reasoning.py",
+      "sha256": "ab35e448d99dd9861a33e754e53bb23553b1a36cb8587c3f8648b19384e921d7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scenario_1_adaptive_reasoning.py",
+      "published_sha256": "ab35e448d99dd9861a33e754e53bb23553b1a36cb8587c3f8648b19384e921d7",
+      "redacted": false,
+      "bytes": 5086
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/assets/franka/panda.xml",
+      "sha256": "e7090a5e2384b18a223ef532d98bf914f7f9a6b74dc8bc9f74c8291201074071",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/assets/franka/panda.xml",
+      "published_sha256": "e7090a5e2384b18a223ef532d98bf914f7f9a6b74dc8bc9f74c8291201074071",
+      "redacted": false,
+      "bytes": 11246
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scenario_2_mujoco_grasping.py",
+      "sha256": "727e0d3a3d026b6b8054ff5c5aeaff2d227702bef08d2775df13da84f1b5cc43",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scenario_2_mujoco_grasping.py",
+      "published_sha256": "727e0d3a3d026b6b8054ff5c5aeaff2d227702bef08d2775df13da84f1b5cc43",
+      "redacted": false,
+      "bytes": 8759
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scenario_0a_verification.py",
+      "sha256": "b48a11fe7bacd4fb2a3245a0099e0bd4c368b69029be504a5ef2b92e7f8d9cb0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scenario_0a_verification.py",
+      "published_sha256": "b48a11fe7bacd4fb2a3245a0099e0bd4c368b69029be504a5ef2b92e7f8d9cb0",
+      "redacted": false,
+      "bytes": 10707
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/run_optimized_simulation.py",
+      "sha256": "f3467beeac7a0dd321e187130840ec9b041bd7b16012df5f9902f7f5d5f4ffb8",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/run_optimized_simulation.py",
+      "published_sha256": "f3467beeac7a0dd321e187130840ec9b041bd7b16012df5f9902f7f5d5f4ffb8",
+      "redacted": false,
+      "bytes": 1210
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/scenario_3_long_horizon_mujoco.py",
+      "sha256": "8c9786f46c9bc73ba47560175e5c87fcc36aeac1fe704e9c955cb4523500f84d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scenario_3_long_horizon_mujoco.py",
+      "published_sha256": "8c9786f46c9bc73ba47560175e5c87fcc36aeac1fe704e9c955cb4523500f84d",
+      "redacted": false,
+      "bytes": 11135
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "robot_grasp_rag/vla_model/pi0_executor.py",
+      "sha256": "d73308196fcf70f6466901b380882ee3ec87344cde5b517503ae3f1aebe61a58",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/vla_model/pi0_executor.py",
+      "published_sha256": "badbe94545ee1d8f1280ff3fb36e90647fbc6d7b29d35de2e8f6b8fc0d19258f",
+      "redacted": true,
+      "bytes": 5562
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "docker/Dockerfile-qwen3vl-cu128",
+      "sha256": "2b15ef30a7b2c8928659b3e4c142d183f13d371bf8781eacb17994b661c49bd4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/docker/Dockerfile-qwen3vl-cu128",
+      "published_sha256": "2b15ef30a7b2c8928659b3e4c142d183f13d371bf8781eacb17994b661c49bd4",
+      "redacted": false,
+      "bytes": 404
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "docker/docker_web_demo.sh",
+      "sha256": "fce4d70e8f27b0a7c5d937283d86f67b436708c3cff9a103c5654eca39bc9533",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/docker/docker_web_demo.sh",
+      "published_sha256": "e21933ae5d592df8dd9e6e38bd2e87603ab82a7e0e8d0555c151c51724786b7b",
+      "redacted": true,
+      "bytes": 1827
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/ablation_results.json",
+      "sha256": "0ab9d71b4270ddf7c9d67f8b60f2001c24732885b4d682063899a511f71be3ce",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/ablation_results.json",
+      "published_sha256": "0ab9d71b4270ddf7c9d67f8b60f2001c24732885b4d682063899a511f71be3ce",
+      "redacted": false,
+      "bytes": 1043068
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_ablation.tex",
+      "sha256": "67c66244d002842524fc0dcb2b1695fbd91f5c741023639ba4f94c36e7e9b226",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_ablation.tex",
+      "published_sha256": "67c66244d002842524fc0dcb2b1695fbd91f5c741023639ba4f94c36e7e9b226",
+      "redacted": false,
+      "bytes": 614
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_ood.tex",
+      "sha256": "b0ddd17a58b57f1a2954a35f2f34fcc2e6edb8eda0b243f4498bc5d757a527bb",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_ood.tex",
+      "published_sha256": "b0ddd17a58b57f1a2954a35f2f34fcc2e6edb8eda0b243f4498bc5d757a527bb",
+      "redacted": false,
+      "bytes": 729
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_retrieval.tex",
+      "sha256": "e29207da4f9dff59df7469f78758625d07d9502001abd0c16805fa40570a6a8f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_retrieval.tex",
+      "published_sha256": "e29207da4f9dff59df7469f78758625d07d9502001abd0c16805fa40570a6a8f",
+      "redacted": false,
+      "bytes": 487
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_scene_graph.tex",
+      "sha256": "21d074ae2200bd429df95b035b92fcca2f17bb865d6b0acf965f56030c9d921c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_scene_graph.tex",
+      "published_sha256": "21d074ae2200bd429df95b035b92fcca2f17bb865d6b0acf965f56030c9d921c",
+      "redacted": false,
+      "bytes": 454
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_significance.tex",
+      "sha256": "76904a627468da574439524bf660510809d56e1d6db55a04264c3f4fc56115b6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_significance.tex",
+      "published_sha256": "76904a627468da574439524bf660510809d56e1d6db55a04264c3f4fc56115b6",
+      "redacted": false,
+      "bytes": 657
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/tables/table_sota.tex",
+      "sha256": "e392affde87042a732a1065857427d2af99a6fa054167a00d16faa9b8c2c3caf",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/tables/table_sota.tex",
+      "published_sha256": "e392affde87042a732a1065857427d2af99a6fa054167a00d16faa9b8c2c3caf",
+      "redacted": false,
+      "bytes": 862
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/videos/iros2026_vtk_sim.mp4",
+      "sha256": "ca15f1abbb69ae89a10aa3cc2ff7d1173fd2e0b7ec6eb4a6d4265d4ccf633e81",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/videos/iros2026_vtk_sim.mp4",
+      "published_sha256": "ca15f1abbb69ae89a10aa3cc2ff7d1173fd2e0b7ec6eb4a6d4265d4ccf633e81",
+      "redacted": false,
+      "bytes": 3395023
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00000.png",
+      "sha256": "8b36e60ae676d8741826a5e44fabf208b0ca92b125a097236e999edd52d7979a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00000.png",
+      "published_sha256": "8b36e60ae676d8741826a5e44fabf208b0ca92b125a097236e999edd52d7979a",
+      "redacted": false,
+      "bytes": 5441
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00001.png",
+      "sha256": "5d268b56f01717fe521c6b0f90db9b5bbda21ba08617c1d6fda7f93b06940276",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00001.png",
+      "published_sha256": "5d268b56f01717fe521c6b0f90db9b5bbda21ba08617c1d6fda7f93b06940276",
+      "redacted": false,
+      "bytes": 2956
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00002.png",
+      "sha256": "8b347011afce43d83467454c1da3f3798a8591a8c97859319a44545c43537639",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00002.png",
+      "published_sha256": "8b347011afce43d83467454c1da3f3798a8591a8c97859319a44545c43537639",
+      "redacted": false,
+      "bytes": 2864
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00003.png",
+      "sha256": "b210560f7d9743df03443227ebf0fb1320dec80ac57c93f363cdc9c1e010ed88",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00003.png",
+      "published_sha256": "b210560f7d9743df03443227ebf0fb1320dec80ac57c93f363cdc9c1e010ed88",
+      "redacted": false,
+      "bytes": 3064
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00004.png",
+      "sha256": "53f92b3be1f824947368a25d5701fbe8a8f71f038324057eefc6674e1c369b34",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00004.png",
+      "published_sha256": "53f92b3be1f824947368a25d5701fbe8a8f71f038324057eefc6674e1c369b34",
+      "redacted": false,
+      "bytes": 2880
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00005.png",
+      "sha256": "3fd93a9d752f235b6ea3b50c987bbdd86eb4d3e4860edfd8bea642a7010a63e4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00005.png",
+      "published_sha256": "3fd93a9d752f235b6ea3b50c987bbdd86eb4d3e4860edfd8bea642a7010a63e4",
+      "redacted": false,
+      "bytes": 2978
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00006.png",
+      "sha256": "11ab5c5c8ae068fd246f712704d69d850467be424d76f39a0faa2ea0c99f1da2",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00006.png",
+      "published_sha256": "11ab5c5c8ae068fd246f712704d69d850467be424d76f39a0faa2ea0c99f1da2",
+      "redacted": false,
+      "bytes": 2841
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00007.png",
+      "sha256": "d3ea7356b42d8427f97f2e891f814585e43c3480fd52566823d193110b375f80",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00007.png",
+      "published_sha256": "d3ea7356b42d8427f97f2e891f814585e43c3480fd52566823d193110b375f80",
+      "redacted": false,
+      "bytes": 2865
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00008.png",
+      "sha256": "5299f1dd753efb4091d081d4e7ed76a6f70a9c865583d01b417e5115cb7c46d2",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00008.png",
+      "published_sha256": "5299f1dd753efb4091d081d4e7ed76a6f70a9c865583d01b417e5115cb7c46d2",
+      "redacted": false,
+      "bytes": 2799
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00009.png",
+      "sha256": "3765796b1e09891e0a1d4674d30e00758e491cd00fbfe6b93763e5402207f320",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00009.png",
+      "published_sha256": "3765796b1e09891e0a1d4674d30e00758e491cd00fbfe6b93763e5402207f320",
+      "redacted": false,
+      "bytes": 3168
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00010.png",
+      "sha256": "23af1c2e5f3caef319b6efdf4d7c920a5dcf08d4c89ffcc0239b59ebe0223be4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00010.png",
+      "published_sha256": "23af1c2e5f3caef319b6efdf4d7c920a5dcf08d4c89ffcc0239b59ebe0223be4",
+      "redacted": false,
+      "bytes": 2974
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00011.png",
+      "sha256": "2006ddfd3ba72faae45eaf4b324eab159fa1e4c91aa261b8a78184420ac6812d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00011.png",
+      "published_sha256": "2006ddfd3ba72faae45eaf4b324eab159fa1e4c91aa261b8a78184420ac6812d",
+      "redacted": false,
+      "bytes": 2969
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/video_frames/frame_00012.png",
+      "sha256": "e8b3bae11f6d96da908b06a34d878cd0a37b016dfe8dfa122e9bdc7689fccdbf",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/video_frames/frame_00012.png",
+      "published_sha256": "e8b3bae11f6d96da908b06a34d878cd0a37b016dfe8dfa122e9bdc7689fccdbf",
+      "redacted": false,
+      "bytes": 2818
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260224_162232.json",
+      "sha256": "b03142bab3b0a28be84ff3a068c89efb9b9fbaa17b6482da5139aaf78f51aa4c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260224_162232.json",
+      "published_sha256": "b03142bab3b0a28be84ff3a068c89efb9b9fbaa17b6482da5139aaf78f51aa4c",
+      "redacted": false,
+      "bytes": 301
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260224_162651.json",
+      "sha256": "5892e095ff1f2bb5576331f7e6f906b13ee122c54fadf1782db57c33bf2b88d6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260224_162651.json",
+      "published_sha256": "5892e095ff1f2bb5576331f7e6f906b13ee122c54fadf1782db57c33bf2b88d6",
+      "redacted": false,
+      "bytes": 301
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_160328.json",
+      "sha256": "ba040e6096bd3aa7e2d023c559297d13d6bccf9c007a4d60f3ee46991f7e9acf",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_160328.json",
+      "published_sha256": "ba040e6096bd3aa7e2d023c559297d13d6bccf9c007a4d60f3ee46991f7e9acf",
+      "redacted": false,
+      "bytes": 256
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_161436.json",
+      "sha256": "750396522fe890cb182997e3ac1b3f10633541a1d121a05ac85fdfdc3a321216",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_161436.json",
+      "published_sha256": "750396522fe890cb182997e3ac1b3f10633541a1d121a05ac85fdfdc3a321216",
+      "redacted": false,
+      "bytes": 246
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_161448.json",
+      "sha256": "3e7ce8a540814f5b0644e58707cfb5cf464937ae34da78d12534e7143be80962",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_161448.json",
+      "published_sha256": "3e7ce8a540814f5b0644e58707cfb5cf464937ae34da78d12534e7143be80962",
+      "redacted": false,
+      "bytes": 214
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_162130.json",
+      "sha256": "715193b1d869cae470fbca552d9b4c8ffa8fba30bba8f07ed0f4a27d0b40d586",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_162130.json",
+      "published_sha256": "715193b1d869cae470fbca552d9b4c8ffa8fba30bba8f07ed0f4a27d0b40d586",
+      "redacted": false,
+      "bytes": 218
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_162347.json",
+      "sha256": "32cce9e126d326118b391d76ec332ee637025d7aab1249161189b62d3cecefcb",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_162347.json",
+      "published_sha256": "32cce9e126d326118b391d76ec332ee637025d7aab1249161189b62d3cecefcb",
+      "redacted": false,
+      "bytes": 218
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_162909.json",
+      "sha256": "f008bbb8d1865bdb24177f71206767f315b5bb9e4f5294a4a64941031d2af948",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_162909.json",
+      "published_sha256": "f008bbb8d1865bdb24177f71206767f315b5bb9e4f5294a4a64941031d2af948",
+      "redacted": false,
+      "bytes": 256
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260225_163556.json",
+      "sha256": "eee7220a15ca90e7676edcd1cf5f36f50407a563de31763efab8841ce9a362da",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260225_163556.json",
+      "published_sha256": "eee7220a15ca90e7676edcd1cf5f36f50407a563de31763efab8841ce9a362da",
+      "redacted": false,
+      "bytes": 246
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/ood_results.json",
+      "sha256": "fe25211588ad4c1bc49f87674df2fc8880c04b557dc478738b521ea4e1c8f207",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/ood_results.json",
+      "published_sha256": "fe25211588ad4c1bc49f87674df2fc8880c04b557dc478738b521ea4e1c8f207",
+      "redacted": false,
+      "bytes": 1053
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/recovery_effectiveness.json",
+      "sha256": "3143a76ea4e2970eadb59475a5088a95a1b0c74eed441ee08182956268d9a55f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/recovery_effectiveness.json",
+      "published_sha256": "3143a76ea4e2970eadb59475a5088a95a1b0c74eed441ee08182956268d9a55f",
+      "redacted": false,
+      "bytes": 782
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/retrieval_results.json",
+      "sha256": "0deb15da1fe940e34ed8c5c98792f68270aa0228ebed36cf617ca800673ecc5f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/retrieval_results.json",
+      "published_sha256": "0deb15da1fe940e34ed8c5c98792f68270aa0228ebed36cf617ca800673ecc5f",
+      "redacted": false,
+      "bytes": 546
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/scene_graph_results.json",
+      "sha256": "937819eca76fbf9cd2b79af1b9795d6c1b37923f35e4df4431e41d9fcb3b535a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/scene_graph_results.json",
+      "published_sha256": "937819eca76fbf9cd2b79af1b9795d6c1b37923f35e4df4431e41d9fcb3b535a",
+      "redacted": false,
+      "bytes": 439
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/sota_results.json",
+      "sha256": "f9d1ff11807112c6f7287dc6727200a43d4b1ce5662e0fbf9370ddeae8c1ab5e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/sota_results.json",
+      "published_sha256": "f9d1ff11807112c6f7287dc6727200a43d4b1ce5662e0fbf9370ddeae8c1ab5e",
+      "redacted": false,
+      "bytes": 176035
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/statistical_results.json",
+      "sha256": "e04958763f1934229e5e36e77d909b03f2a2881ea8b66e52c6a10ee470dd6371",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/statistical_results.json",
+      "published_sha256": "e04958763f1934229e5e36e77d909b03f2a2881ea8b66e52c6a10ee470dd6371",
+      "redacted": false,
+      "bytes": 2054
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/complex_scenario_demo.mp4",
+      "sha256": "317b21abca65f37a3677e5140277d0c578a9359e17a6ed682bfdb04f40268b3a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/complex_scenario_demo.mp4",
+      "published_sha256": "317b21abca65f37a3677e5140277d0c578a9359e17a6ed682bfdb04f40268b3a",
+      "redacted": false,
+      "bytes": 323813
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260304_150228.json",
+      "sha256": "a122220dfa7af893a7755afc15d8734872c0daa51e9604f05aa79cf7d32bd694",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260304_150228.json",
+      "published_sha256": "a122220dfa7af893a7755afc15d8734872c0daa51e9604f05aa79cf7d32bd694",
+      "redacted": false,
+      "bytes": 290
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260304_150331.json",
+      "sha256": "9512deadab0cb86a87f14890006cbe74b606a24d272768cf60efe7db296d9793",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260304_150331.json",
+      "published_sha256": "9512deadab0cb86a87f14890006cbe74b606a24d272768cf60efe7db296d9793",
+      "redacted": false,
+      "bytes": 194
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/supplementary_video.mp4",
+      "sha256": "8ab5ccc4db0c1081f626bd1e08c00b5962dc86860e9ba2c4e890e8071a4d26c2",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/supplementary_video.mp4",
+      "published_sha256": "8ab5ccc4db0c1081f626bd1e08c00b5962dc86860e9ba2c4e890e8071a4d26c2",
+      "redacted": false,
+      "bytes": 8593
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/true_physics_agentic_rag.mp4",
+      "sha256": "5ab874a6d8d836b0fbd6debb03d8ee0c16940f7f168abd848a594be818bc81c8",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/true_physics_agentic_rag.mp4",
+      "published_sha256": "5ab874a6d8d836b0fbd6debb03d8ee0c16940f7f168abd848a594be818bc81c8",
+      "redacted": false,
+      "bytes": 517685
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/all_results_20260304_151544.json",
+      "sha256": "62b788b50ad4634bbe7947f6ea5ece0dfa156670d32c31e55762666294690e07",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/all_results_20260304_151544.json",
+      "published_sha256": "62b788b50ad4634bbe7947f6ea5ece0dfa156670d32c31e55762666294690e07",
+      "redacted": false,
+      "bytes": 290
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_single_experiment.mp4",
+      "sha256": "a7718ed8735dacc3089f6fcaa319d65d87ef1c5e38e4b160838b804d3920eecd",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_single_experiment.mp4",
+      "published_sha256": "a7718ed8735dacc3089f6fcaa319d65d87ef1c5e38e4b160838b804d3920eecd",
+      "redacted": false,
+      "bytes": 522265
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_single_experiment.json",
+      "sha256": "135f0c56becb365fcc128cfd538ae9fcadda0c5281f4ac7076de38e85d881812",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_single_experiment.json",
+      "published_sha256": "135f0c56becb365fcc128cfd538ae9fcadda0c5281f4ac7076de38e85d881812",
+      "redacted": false,
+      "bytes": 986
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon.json",
+      "sha256": "4020522c80f8e86ea19e2187201f8c2b654fd762f812861fa65761e86340a697",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon.json",
+      "published_sha256": "4020522c80f8e86ea19e2187201f8c2b654fd762f812861fa65761e86340a697",
+      "redacted": false,
+      "bytes": 918
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon.mp4",
+      "sha256": "99f629fbcd891ff940a966e429e0c0cf186658a280daa163dce72acb96924e1a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon.mp4",
+      "published_sha256": "99f629fbcd891ff940a966e429e0c0cf186658a280daa163dce72acb96924e1a",
+      "redacted": false,
+      "bytes": 810097
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon_seed42.json",
+      "sha256": "6150627088a26351372c51563aa0a72c08452fdcea1f0d6afbb5c40fbaa4d41e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon_seed42.json",
+      "published_sha256": "6150627088a26351372c51563aa0a72c08452fdcea1f0d6afbb5c40fbaa4d41e",
+      "redacted": false,
+      "bytes": 915
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon_seed43.json",
+      "sha256": "2ee40875e455a971d53fee239839ac1ab9c2aa59216d070109d18c5600fcbb67",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon_seed43.json",
+      "published_sha256": "2ee40875e455a971d53fee239839ac1ab9c2aa59216d070109d18c5600fcbb67",
+      "redacted": false,
+      "bytes": 921
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon_seed44.json",
+      "sha256": "4020522c80f8e86ea19e2187201f8c2b654fd762f812861fa65761e86340a697",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon_seed44.json",
+      "published_sha256": "4020522c80f8e86ea19e2187201f8c2b654fd762f812861fa65761e86340a697",
+      "redacted": false,
+      "bytes": 918
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/real_sim_long_horizon_summary.json",
+      "sha256": "9fcb7173b09ed8d0eb569650722542e238ce84091b984072ac5a112b82a3ccc8",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/real_sim_long_horizon_summary.json",
+      "published_sha256": "9fcb7173b09ed8d0eb569650722542e238ce84091b984072ac5a112b82a3ccc8",
+      "redacted": false,
+      "bytes": 852
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/realistic_env_demo.mp4",
+      "sha256": "48f3d714af8fd64b1724b380c1e3dda0a2548bd4624fa36bf063ae07d639399b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/realistic_env_demo.mp4",
+      "published_sha256": "48f3d714af8fd64b1724b380c1e3dda0a2548bd4624fa36bf063ae07d639399b",
+      "redacted": false,
+      "bytes": 765365
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/mujoco_agentic_exp_seed42.json",
+      "sha256": "7e8513176bc8a449d47130f8e9aaf2abb8b358ac282960f0e7a0887e24cf1d2d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/mujoco_agentic_exp_seed42.json",
+      "published_sha256": "7e8513176bc8a449d47130f8e9aaf2abb8b358ac282960f0e7a0887e24cf1d2d",
+      "redacted": false,
+      "bytes": 1581
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/mujoco_agentic_exp_seed42.mp4",
+      "sha256": "abbd3c9ffc34a7e8489039a20d9a6e6e5d2748ef86299e34391c7abcf254d56b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/mujoco_agentic_exp_seed42.mp4",
+      "published_sha256": "abbd3c9ffc34a7e8489039a20d9a6e6e5d2748ef86299e34391c7abcf254d56b",
+      "redacted": false,
+      "bytes": 378622
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/franka_agentic_exp_seed42.json",
+      "sha256": "80d7d32ce9b3ce7fc8c44f03b4d07bd5c8d53fe56bf3be8b81e109d9194a1457",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/franka_agentic_exp_seed42.json",
+      "published_sha256": "80d7d32ce9b3ce7fc8c44f03b4d07bd5c8d53fe56bf3be8b81e109d9194a1457",
+      "redacted": false,
+      "bytes": 1483
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026/franka_agentic_exp_seed42.mp4",
+      "sha256": "2fcbcdb79a360adb72c6bef857d69ed9c99e0496ca88afc0131fad724053f543",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026/franka_agentic_exp_seed42.mp4",
+      "published_sha256": "2fcbcdb79a360adb72c6bef857d69ed9c99e0496ca88afc0131fad724053f543",
+      "redacted": false,
+      "bytes": 3896370
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/vlm_quant_ablation.json",
+      "sha256": "52dc4598bb37dc55361910da48cccad6b192061fb6e18532ea4da58e0e116130",
+      "existing_path": "historical_source/4f88288/results/vlm_quant_ablation.json"
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773212415.json",
+      "sha256": "b768758a2a07c46a95ea3be3229658003b3df808bd476c99e6efd53f8798866f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773212415.json",
+      "published_sha256": "b768758a2a07c46a95ea3be3229658003b3df808bd476c99e6efd53f8798866f",
+      "redacted": false,
+      "bytes": 2162
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/vlm_service.log",
+      "sha256": "47c77de2a2ba06a95b1a232d76aa95bed85dba4c08eb7739687eab743ec7fe6a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/vlm_service.log",
+      "published_sha256": "47c77de2a2ba06a95b1a232d76aa95bed85dba4c08eb7739687eab743ec7fe6a",
+      "redacted": false,
+      "bytes": 283718
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/isaac_sim.log",
+      "sha256": "034317210aa05574b2cca8d2e3c5d97758ed3ca0708cbe4af10fe003cf16210b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/isaac_sim.log",
+      "published_sha256": "ddf43629363fc1173df5b47f512e74ee73f73c27066adfdb8adf824c1ef4552c",
+      "redacted": true,
+      "bytes": 258333
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773209705.json",
+      "sha256": "96aed071d99d986f6b139e919b5b29c30edbd15a8a343cf796a63bc8263c0db0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773209705.json",
+      "published_sha256": "96aed071d99d986f6b139e919b5b29c30edbd15a8a343cf796a63bc8263c0db0",
+      "redacted": false,
+      "bytes": 2192
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773210557.json",
+      "sha256": "35667a9b53079d4f55b05821ededb69a7b390f0d7ace76f336fe7f0e68ba1cad",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773210557.json",
+      "published_sha256": "35667a9b53079d4f55b05821ededb69a7b390f0d7ace76f336fe7f0e68ba1cad",
+      "redacted": false,
+      "bytes": 2193
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773210785.json",
+      "sha256": "8703a07026df2e9507c121f2fbb75cd01338d902665659e5a5d630c684e9d169",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773210785.json",
+      "published_sha256": "8703a07026df2e9507c121f2fbb75cd01338d902665659e5a5d630c684e9d169",
+      "redacted": false,
+      "bytes": 2193
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773210859.json",
+      "sha256": "fa0020e5b2311d843c57ad9cbe7506263f80f3bc36719cd81899eba56dfa20d8",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773210859.json",
+      "published_sha256": "fa0020e5b2311d843c57ad9cbe7506263f80f3bc36719cd81899eba56dfa20d8",
+      "redacted": false,
+      "bytes": 2186
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773211226.json",
+      "sha256": "1ec330682f9ba5770afc67bd20101677af0e79dd499dcff72dfc4997f4dafc92",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773211226.json",
+      "published_sha256": "1ec330682f9ba5770afc67bd20101677af0e79dd499dcff72dfc4997f4dafc92",
+      "redacted": false,
+      "bytes": 2156
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773211705.json",
+      "sha256": "6c674848cd15b2e1e2198702bf39f1f8a8ad8b9b13b00c28591de3cf4efa633c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773211705.json",
+      "published_sha256": "6c674848cd15b2e1e2198702bf39f1f8a8ad8b9b13b00c28591de3cf4efa633c",
+      "redacted": false,
+      "bytes": 2165
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773211901.json",
+      "sha256": "031e23fea9e075099ace3eb2f450cf8bd6aa19f4423dfe1b4d3d663f0c34cf49",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773211901.json",
+      "published_sha256": "031e23fea9e075099ace3eb2f450cf8bd6aa19f4423dfe1b4d3d663f0c34cf49",
+      "redacted": false,
+      "bytes": 2163
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773212158.json",
+      "sha256": "694ac531d65d76245514178bc9966131288edd85bbf416ca7362de471a729d40",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773212158.json",
+      "published_sha256": "694ac531d65d76245514178bc9966131288edd85bbf416ca7362de471a729d40",
+      "redacted": false,
+      "bytes": 2163
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773212311.json",
+      "sha256": "6ce2d0d11668b588538befcf1a47723b225007e62d544b5fb320479c3341046a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773212311.json",
+      "published_sha256": "6ce2d0d11668b588538befcf1a47723b225007e62d544b5fb320479c3341046a",
+      "redacted": false,
+      "bytes": 2162
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773213340.json",
+      "sha256": "844bcaa03b3a0759376fcd5b0d2f69c3a739ef318c27a362f26148727e1c5d25",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773213340.json",
+      "published_sha256": "844bcaa03b3a0759376fcd5b0d2f69c3a739ef318c27a362f26148727e1c5d25",
+      "redacted": false,
+      "bytes": 2160
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773214152.json",
+      "sha256": "2622f16d0bc67e5f4fe30982183e5b99713cda87dee7778d95425e6c30abafde",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773214152.json",
+      "published_sha256": "2622f16d0bc67e5f4fe30982183e5b99713cda87dee7778d95425e6c30abafde",
+      "redacted": false,
+      "bytes": 1803
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773214543.json",
+      "sha256": "821c18f2f5605a783a612161668e86695d68261159dd8c05290afa7eb06caf01",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773214543.json",
+      "published_sha256": "821c18f2f5605a783a612161668e86695d68261159dd8c05290afa7eb06caf01",
+      "redacted": false,
+      "bytes": 1955
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773216138.json",
+      "sha256": "1cd3fabb6c107b8cefac6e73fab7268a4004a94dd8ecea78d4cb58649f4fb98a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773216138.json",
+      "published_sha256": "1cd3fabb6c107b8cefac6e73fab7268a4004a94dd8ecea78d4cb58649f4fb98a",
+      "redacted": false,
+      "bytes": 1599
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773216146.json",
+      "sha256": "bb30485803d8d78e9b24c414a07359ec489c6658c128ad1351355364187f7a79",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773216146.json",
+      "published_sha256": "bb30485803d8d78e9b24c414a07359ec489c6658c128ad1351355364187f7a79",
+      "redacted": false,
+      "bytes": 1599
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773216842.json",
+      "sha256": "f778d89060554e27ac8433f8a32c3408552d078b908e90e6a27ac23ad0a8a7ac",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773216842.json",
+      "published_sha256": "f778d89060554e27ac8433f8a32c3408552d078b908e90e6a27ac23ad0a8a7ac",
+      "redacted": false,
+      "bytes": 1599
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773218308.json",
+      "sha256": "ff291501ea9f54c2ff98f6966bde3ac6991ba478b37baf2114f4cdf234f4eb16",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773218308.json",
+      "published_sha256": "ff291501ea9f54c2ff98f6966bde3ac6991ba478b37baf2114f4cdf234f4eb16",
+      "redacted": false,
+      "bytes": 2105
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773218843.json",
+      "sha256": "efd7bc4c86265fc32ee924986a2b68982a5ae8b8edc628917b81cd90805036b7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773218843.json",
+      "published_sha256": "efd7bc4c86265fc32ee924986a2b68982a5ae8b8edc628917b81cd90805036b7",
+      "redacted": false,
+      "bytes": 1599
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/grasp_results_1773219158.json",
+      "sha256": "80fe4d42cfd4eded29068e37570fafe3858b1c6430ebb6984c76c727a644db5f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/grasp_results_1773219158.json",
+      "published_sha256": "80fe4d42cfd4eded29068e37570fafe3858b1c6430ebb6984c76c727a644db5f",
+      "redacted": false,
+      "bytes": 2105
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_full.log",
+      "sha256": "616fef49ca2f0ecb2398769b90feb0a51b425ba90f8f1e67c8b10df453c8f072",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_full.log",
+      "published_sha256": "932e1e7c490be784728e58467da9246fb0b9e88592ff3fb99eccae67a4e2734b",
+      "redacted": true,
+      "bytes": 82454
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_full_1773222276.json",
+      "sha256": "398625fb256a84747c71c3805ae6c5eb5c059c9711f3cf547aef28cec40f4a93",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_full_1773222276.json",
+      "published_sha256": "398625fb256a84747c71c3805ae6c5eb5c059c9711f3cf547aef28cec40f4a93",
+      "redacted": false,
+      "bytes": 2234
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_rag.log",
+      "sha256": "b80f3c0c246d5ac9a2f8e7759683827c18cd67d7cfd44e4840859e5febe0e583",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_rag.log",
+      "published_sha256": "f79c5b6818568c1fe6b88a51545430dca01559259bace4e33ea52bde786bab40",
+      "redacted": true,
+      "bytes": 82914
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_rag_1773222422.json",
+      "sha256": "718916ffbf0d8195c3c7395e9e0f42c5f572e37dd85cef0c6ca70a0e74a12835",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_rag_1773222422.json",
+      "published_sha256": "718916ffbf0d8195c3c7395e9e0f42c5f572e37dd85cef0c6ca70a0e74a12835",
+      "redacted": false,
+      "bytes": 2231
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_sg.log",
+      "sha256": "10083db209f64e9f8d7c6aaff79940954c080ecc161bbff15f5a71c73b485507",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_sg.log",
+      "published_sha256": "4dc7196a7da71f79fd40258f973aecbeb3a6820d05012eb751465d861413d276",
+      "redacted": true,
+      "bytes": 82911
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_sg_1773222501.json",
+      "sha256": "7afdc5e12bbd5ed36c7c0594f2975f1af2f2601de99842ba066bb80066e9440d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_sg_1773222501.json",
+      "published_sha256": "7afdc5e12bbd5ed36c7c0594f2975f1af2f2601de99842ba066bb80066e9440d",
+      "redacted": false,
+      "bytes": 2230
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_memory.log",
+      "sha256": "7bef7545ea0bc53fb355896056e6429e8330a6bcdcdd18ddeab783709a69798c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_memory.log",
+      "published_sha256": "ad74fbca13d3ba00ddf6c15e89afb972eeed949a5a3a0ea9ee0ffc1065b13cdc",
+      "redacted": true,
+      "bytes": 83631
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_memory_1773222576.json",
+      "sha256": "314239ff86aa3501aaf65cef8ed7c583dc04de96ff4b5c7df0b84aacef3563bf",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_memory_1773222576.json",
+      "published_sha256": "314239ff86aa3501aaf65cef8ed7c583dc04de96ff4b5c7df0b84aacef3563bf",
+      "redacted": false,
+      "bytes": 2234
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_recovery.log",
+      "sha256": "ba8bfe5535e9422724ce822dfc18b6f869e1665824b424a6922cb1081f6eaa01",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_recovery.log",
+      "published_sha256": "02f6ac46da8ead4b84792cf7196a6e902ba9c86c4b32fdd724640bbaa4c9645e",
+      "redacted": true,
+      "bytes": 78182
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/adversarial_no_recovery_1773222641.json",
+      "sha256": "69409710abb876d010010c164e40e445f43c99fb7eb8ee542cccc5df3e8744aa",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/adversarial_no_recovery_1773222641.json",
+      "published_sha256": "69409710abb876d010010c164e40e445f43c99fb7eb8ee542cccc5df3e8744aa",
+      "redacted": false,
+      "bytes": 2237
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full.log",
+      "sha256": "93d64a5271b344204eae139d0f484255263bcc9964f464ac35031b06089f30f6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full.log",
+      "published_sha256": "e0e40d915eeed65fac0175090caa2af6a4d4b609b62f9229b638d33f8a7f6f13",
+      "redacted": true,
+      "bytes": 108568
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_1773290366.json",
+      "sha256": "6495f6736577c1936883adab37956e1a612c8636a7d6e620455ee94f7f3c7fba",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_1773290366.json",
+      "published_sha256": "6495f6736577c1936883adab37956e1a612c8636a7d6e620455ee94f7f3c7fba",
+      "redacted": false,
+      "bytes": 3799
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_1773291524.json",
+      "sha256": "250491bbdb0bde480313a4903cac6b9226cfacc31cc7603ebabd7d22919419fe",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_1773291524.json",
+      "published_sha256": "250491bbdb0bde480313a4903cac6b9226cfacc31cc7603ebabd7d22919419fe",
+      "redacted": false,
+      "bytes": 3739
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_rag.log",
+      "sha256": "786039405210b80c978758e9b5feafa1132db8af76cbe1e5a2252fdc99792a3c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_rag.log",
+      "published_sha256": "e3f9a6d934cb4c2a5d4352e7773447d672039b57e120a08d962220e6ffde92fa",
+      "redacted": true,
+      "bytes": 108553
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_rag_1773291714.json",
+      "sha256": "d9b2eb0aadd0b0f98d2627c93628df688a37f2b035d948b517f4b13580d058b7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_rag_1773291714.json",
+      "published_sha256": "d9b2eb0aadd0b0f98d2627c93628df688a37f2b035d948b517f4b13580d058b7",
+      "redacted": false,
+      "bytes": 3742
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_sg.log",
+      "sha256": "de04c4598d21cccb358cb5087fdcdf6abdb8995ec2e390307d8554a07b260726",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_sg.log",
+      "published_sha256": "bc25d99af3725ed4d993e118fc0fab01aa6a88d64b4e2cfb77305d1f3452c6f7",
+      "redacted": true,
+      "bytes": 108548
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_sg_1773291777.json",
+      "sha256": "7b26ce1177187639117c067d77130da1cb79588d8f8cd0bd0b0b86bbac3f7bff",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_sg_1773291777.json",
+      "published_sha256": "7b26ce1177187639117c067d77130da1cb79588d8f8cd0bd0b0b86bbac3f7bff",
+      "redacted": false,
+      "bytes": 3740
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_memory.log",
+      "sha256": "1efd247899f6dae749fc08ea9ba57b78d7b02fc3ee85012d5e62640b50e63c03",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_memory.log",
+      "published_sha256": "a18c00dfa60469be5a51e5cab7f9158c6a121eadedccc4ed1b2fcbecbf2187b6",
+      "redacted": true,
+      "bytes": 109743
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_memory_1773291840.json",
+      "sha256": "56f2cf234dd33b9badbb058a6a32569201314c0c168df97835f7f73629632dfc",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_memory_1773291840.json",
+      "published_sha256": "56f2cf234dd33b9badbb058a6a32569201314c0c168df97835f7f73629632dfc",
+      "redacted": false,
+      "bytes": 3745
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_recovery.log",
+      "sha256": "0ae5c9cda421f7eaf453659f2f482b6398c0e9cc35b5405bad85e717f0e7139a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_recovery.log",
+      "published_sha256": "a8029f40455fc77a25a60095e3568851cb6ffa5e7120e99fb874de8e4a9c5c66",
+      "redacted": true,
+      "bytes": 99084
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_recovery_1773291896.json",
+      "sha256": "5818e3edc9513ba79b0df2b181fe90260f47f0152906d32d8ecbf03b43debe83",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_recovery_1773291896.json",
+      "published_sha256": "5818e3edc9513ba79b0df2b181fe90260f47f0152906d32d8ecbf03b43debe83",
+      "redacted": false,
+      "bytes": 3751
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_vlm_only.log",
+      "sha256": "5a0cc271187b2e6cd9a4470a3000c0b0d793cb40bd259b6931b79fbb14bc5a55",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_vlm_only.log",
+      "published_sha256": "69e8502862d09f2aed27f494df70b952504ab8d13f7426f765a1e049a9936f3b",
+      "redacted": true,
+      "bytes": 100058
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_vlm_only_1773291954.json",
+      "sha256": "886d3e11b92996868a4c1a424e7e2b5c03ab9a56db23272ea72a780eff5b1b6e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_vlm_only_1773291954.json",
+      "published_sha256": "886d3e11b92996868a4c1a424e7e2b5c03ab9a56db23272ea72a780eff5b1b6e",
+      "redacted": false,
+      "bytes": 3752
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_1773292465.json",
+      "sha256": "c20a04ee7f9d3228b3d54aac3bc469ed458d28580c32560ef9aa795fda610080",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_1773292465.json",
+      "published_sha256": "c20a04ee7f9d3228b3d54aac3bc469ed458d28580c32560ef9aa795fda610080",
+      "redacted": false,
+      "bytes": 3739
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_rag_1773292528.json",
+      "sha256": "5f675a95cf34f757e731a37a4e06c09fc621edfa344f5f770b99195b0b2215de",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_rag_1773292528.json",
+      "published_sha256": "5f675a95cf34f757e731a37a4e06c09fc621edfa344f5f770b99195b0b2215de",
+      "redacted": false,
+      "bytes": 3780
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_sg_1773292591.json",
+      "sha256": "9d66ba2b21dd2d80dbdaa335db56d4b8ff6b0e58183456ede774a63331fed347",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_sg_1773292591.json",
+      "published_sha256": "9d66ba2b21dd2d80dbdaa335db56d4b8ff6b0e58183456ede774a63331fed347",
+      "redacted": false,
+      "bytes": 3816
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_memory_1773292651.json",
+      "sha256": "f8fa06a13515934215348c6917af21ef426b3b7b71fe9eb98b5827467211bfd9",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_memory_1773292651.json",
+      "published_sha256": "f8fa06a13515934215348c6917af21ef426b3b7b71fe9eb98b5827467211bfd9",
+      "redacted": false,
+      "bytes": 3781
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_recovery_1773292705.json",
+      "sha256": "a6273639b6448e5f4639a045e37b65d347c7406fedf2a3e159dcdb2046937a0f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_recovery_1773292705.json",
+      "published_sha256": "a6273639b6448e5f4639a045e37b65d347c7406fedf2a3e159dcdb2046937a0f",
+      "redacted": false,
+      "bytes": 3752
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_vlm_only_1773292763.json",
+      "sha256": "c7d11719df63d47c53029ef215cc7778ca12cd73ff6711a5e5fdf2562b3d5088",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_vlm_only_1773292763.json",
+      "published_sha256": "c7d11719df63d47c53029ef215cc7778ca12cd73ff6711a5e5fdf2562b3d5088",
+      "redacted": false,
+      "bytes": 3905
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_1773293073.json",
+      "sha256": "1b017918585ea828056dc46c1c87f0477de9c51de155eb32ede437450142df9e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_1773293073.json",
+      "published_sha256": "1b017918585ea828056dc46c1c87f0477de9c51de155eb32ede437450142df9e",
+      "redacted": false,
+      "bytes": 3739
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_rag_1773293136.json",
+      "sha256": "c79df0d573aa4b3239b93e23836e21d72dff7e99c974f8fc244348777b1f980c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_rag_1773293136.json",
+      "published_sha256": "c79df0d573aa4b3239b93e23836e21d72dff7e99c974f8fc244348777b1f980c",
+      "redacted": false,
+      "bytes": 3829
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_sg_1773293198.json",
+      "sha256": "cb80b5425bc3c3c19c3b83e412fa210d3f8ace089d6e2ded77b1ddce8478229d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_sg_1773293198.json",
+      "published_sha256": "cb80b5425bc3c3c19c3b83e412fa210d3f8ace089d6e2ded77b1ddce8478229d",
+      "redacted": false,
+      "bytes": 3817
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_memory_1773293264.json",
+      "sha256": "96eb3eb6e9e8ec910ad8c1abd09addf9402834c3f8e099e0f7a9bed9356ae084",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_memory_1773293264.json",
+      "published_sha256": "96eb3eb6e9e8ec910ad8c1abd09addf9402834c3f8e099e0f7a9bed9356ae084",
+      "redacted": false,
+      "bytes": 3815
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_no_recovery_1773293316.json",
+      "sha256": "28e7205c5fe61dd1edf9549cf6a815043c8bcf643bc7112014bb93b3b93f5f2e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_no_recovery_1773293316.json",
+      "published_sha256": "28e7205c5fe61dd1edf9549cf6a815043c8bcf643bc7112014bb93b3b93f5f2e",
+      "redacted": false,
+      "bytes": 3752
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_vlm_only_1773293373.json",
+      "sha256": "2ecede6a94fa840fb45c5a65066e714a565844575492b5b7e5922ad73419384a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_vlm_only_1773293373.json",
+      "published_sha256": "2ecede6a94fa840fb45c5a65066e714a565844575492b5b7e5922ad73419384a",
+      "redacted": false,
+      "bytes": 3987
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_gui.log",
+      "sha256": "ffa75133ae2357a0e5e78ba571b3250fa8cf53a2102964ebedc0aa238e55e7ca",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_gui.log",
+      "published_sha256": "5c8073a1a2c486e91e4aeffd4b3bde822fc06eacd78298f17bd1047cd70e003e",
+      "redacted": true,
+      "bytes": 369719
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/isaac_sim/kitchen_full_1773293974.json",
+      "sha256": "985a9d96a7be7bccbc1e0a4b7061deca34d00bbd3769113cb0d034cf4d219a7c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/isaac_sim/kitchen_full_1773293974.json",
+      "published_sha256": "985a9d96a7be7bccbc1e0a4b7061deca34d00bbd3769113cb0d034cf4d219a7c",
+      "redacted": false,
+      "bytes": 4381
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/iros2026_real_ablation.txt",
+      "sha256": "8a07115a786dd8e8200ee2819d169c62a1e4422d2f8aadc1b8ead51545497a4a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/iros2026_real_ablation.txt",
+      "published_sha256": "8a07115a786dd8e8200ee2819d169c62a1e4422d2f8aadc1b8ead51545497a4a",
+      "redacted": false,
+      "bytes": 663
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_VLA_(pi0)_trial_0.mp4",
+      "sha256": "5fa777e40a8e0d07677f9f025f129a34b7e2983f906af82050595801aad47ea6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_VLA_(pi0)_trial_0.mp4",
+      "published_sha256": "5fa777e40a8e0d07677f9f025f129a34b7e2983f906af82050595801aad47ea6",
+      "redacted": false,
+      "bytes": 411238
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_VLA_(pi0)_trial_1.mp4",
+      "sha256": "e9bea1ac4afd00630a24e3d272e0bf918e1675e59b56d8dbbed9035c5224fb61",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_VLA_(pi0)_trial_1.mp4",
+      "published_sha256": "e9bea1ac4afd00630a24e3d272e0bf918e1675e59b56d8dbbed9035c5224fb61",
+      "redacted": false,
+      "bytes": 416082
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_VLA_(pi0)_trial_2.mp4",
+      "sha256": "aad9a78a16b7ffd660c252f0509e4df8365213f139cd2bbf44aa691f952062a7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_VLA_(pi0)_trial_2.mp4",
+      "published_sha256": "aad9a78a16b7ffd660c252f0509e4df8365213f139cd2bbf44aa691f952062a7",
+      "redacted": false,
+      "bytes": 415736
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_Agent_trial_0.mp4",
+      "sha256": "9cbfd17788e4c64d1256df1b119e9c26b2db684ca1489533fcdb12467e44aa7e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_Agent_trial_0.mp4",
+      "published_sha256": "9cbfd17788e4c64d1256df1b119e9c26b2db684ca1489533fcdb12467e44aa7e",
+      "redacted": false,
+      "bytes": 412026
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_Agent_trial_1.mp4",
+      "sha256": "b4c5df4ac86ca75df11d75f25c012dead973e25c1ebbacad21c1437c3c040398",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_Agent_trial_1.mp4",
+      "published_sha256": "b4c5df4ac86ca75df11d75f25c012dead973e25c1ebbacad21c1437c3c040398",
+      "redacted": false,
+      "bytes": 416500
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_Agent_trial_2.mp4",
+      "sha256": "1b8a44f3ca643c73c59da4a966fbc5bc6cafb2de474fa9715e17c3142e449c6d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_Agent_trial_2.mp4",
+      "published_sha256": "1b8a44f3ca643c73c59da4a966fbc5bc6cafb2de474fa9715e17c3142e449c6d",
+      "redacted": false,
+      "bytes": 416616
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_plus_Planner_trial_0.mp4",
+      "sha256": "57f5c222d702fff9893c7826075e90fcb820225011b8f397255f027aa5d6e321",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_plus_Planner_trial_0.mp4",
+      "published_sha256": "57f5c222d702fff9893c7826075e90fcb820225011b8f397255f027aa5d6e321",
+      "redacted": false,
+      "bytes": 411156
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_plus_Planner_trial_1.mp4",
+      "sha256": "d25d47cc071449ff6c2d5cdacebfde74f01ff7e25c46c9bc7a772acb69b52ac0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_plus_Planner_trial_1.mp4",
+      "published_sha256": "d25d47cc071449ff6c2d5cdacebfde74f01ff7e25c46c9bc7a772acb69b52ac0",
+      "redacted": false,
+      "bytes": 416402
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_plus_Planner_trial_2.mp4",
+      "sha256": "437c488373aebf023ccf78997f9f6d6b1c43bc5e220787ad79ccb2c2563a3c3a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_plus_Planner_trial_2.mp4",
+      "published_sha256": "437c488373aebf023ccf78997f9f6d6b1c43bc5e220787ad79ccb2c2563a3c3a",
+      "redacted": false,
+      "bytes": 416187
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full)_trial_0.mp4",
+      "sha256": "45b404135dee46ff781232957c977bc429fe1db44b1e81b485e3daf1fd68ba5f",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full)_trial_0.mp4",
+      "published_sha256": "45b404135dee46ff781232957c977bc429fe1db44b1e81b485e3daf1fd68ba5f",
+      "redacted": false,
+      "bytes": 617843
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full)_trial_1.mp4",
+      "sha256": "e57e81430593909e5b6030042e06729930844df325ea9f7de7f3f5054de07e13",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full)_trial_1.mp4",
+      "published_sha256": "e57e81430593909e5b6030042e06729930844df325ea9f7de7f3f5054de07e13",
+      "redacted": false,
+      "bytes": 624038
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full)_trial_2.mp4",
+      "sha256": "7a7e81323699086eab37c016a78c8f6d27e3abf4f568f18d6cb39f9ea21da703",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full)_trial_2.mp4",
+      "published_sha256": "7a7e81323699086eab37c016a78c8f6d27e3abf4f568f18d6cb39f9ea21da703",
+      "redacted": false,
+      "bytes": 600757
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full_Framework)_trial_0.mp4",
+      "sha256": "fd81ad548b9d05d663f1a3915d453efd6a3a81f110597e49f1a7df03917f232d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full_Framework)_trial_0.mp4",
+      "published_sha256": "fd81ad548b9d05d663f1a3915d453efd6a3a81f110597e49f1a7df03917f232d",
+      "redacted": false,
+      "bytes": 412274
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full_Framework)_trial_1.mp4",
+      "sha256": "af2c795710872ff620e959928e79abc19b4a7427bd255af1c6a8545dd18e1b77",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full_Framework)_trial_1.mp4",
+      "published_sha256": "af2c795710872ff620e959928e79abc19b4a7427bd255af1c6a8545dd18e1b77",
+      "redacted": false,
+      "bytes": 416992
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full_Framework)_trial_2.mp4",
+      "sha256": "2aace7aca13207eabf161e5caba17cad7c2dca863610a69f194fee74714ee8fa",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full_Framework)_trial_2.mp4",
+      "published_sha256": "2aace7aca13207eabf161e5caba17cad7c2dca863610a69f194fee74714ee8fa",
+      "redacted": false,
+      "bytes": 416386
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_VLA_(pi0)_trial_3.mp4",
+      "sha256": "25331ea05ed721a719f7c79152cbd70475c4beae07cc5de4410e23c85e6172a5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_VLA_(pi0)_trial_3.mp4",
+      "published_sha256": "25331ea05ed721a719f7c79152cbd70475c4beae07cc5de4410e23c85e6172a5",
+      "redacted": false,
+      "bytes": 426902
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_VLA_(pi0)_trial_4.mp4",
+      "sha256": "89ec3704020b66615a221793ac43275ae9e54511a912db8c52ea1bf31a52070b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_VLA_(pi0)_trial_4.mp4",
+      "published_sha256": "89ec3704020b66615a221793ac43275ae9e54511a912db8c52ea1bf31a52070b",
+      "redacted": false,
+      "bytes": 478793
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_Agent_trial_3.mp4",
+      "sha256": "dbbca091a4431aa483b1b70a3c90ddcd4556f01c78f8d3b54c54d0cb7cd46a58",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_Agent_trial_3.mp4",
+      "published_sha256": "dbbca091a4431aa483b1b70a3c90ddcd4556f01c78f8d3b54c54d0cb7cd46a58",
+      "redacted": false,
+      "bytes": 426439
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_Agent_trial_4.mp4",
+      "sha256": "93e3e32e0fddc9a38dd5d6a71e924c34044a58ac0a06a4d750040dd1f7b10d88",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_Agent_trial_4.mp4",
+      "published_sha256": "93e3e32e0fddc9a38dd5d6a71e924c34044a58ac0a06a4d750040dd1f7b10d88",
+      "redacted": false,
+      "bytes": 460602
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_pi0_(No_Agentic_Framework)_trial_0.mp4",
+      "sha256": "5fa777e40a8e0d07677f9f025f129a34b7e2983f906af82050595801aad47ea6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_pi0_(No_Agentic_Framework)_trial_0.mp4",
+      "published_sha256": "5fa777e40a8e0d07677f9f025f129a34b7e2983f906af82050595801aad47ea6",
+      "redacted": false,
+      "bytes": 411238
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_pi0_(No_Agentic_Framework)_trial_1.mp4",
+      "sha256": "e9bea1ac4afd00630a24e3d272e0bf918e1675e59b56d8dbbed9035c5224fb61",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_pi0_(No_Agentic_Framework)_trial_1.mp4",
+      "published_sha256": "e9bea1ac4afd00630a24e3d272e0bf918e1675e59b56d8dbbed9035c5224fb61",
+      "redacted": false,
+      "bytes": 416082
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_pi0_(No_Agentic_Framework)_trial_2.mp4",
+      "sha256": "aad9a78a16b7ffd660c252f0509e4df8365213f139cd2bbf44aa691f952062a7",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_pi0_(No_Agentic_Framework)_trial_2.mp4",
+      "published_sha256": "aad9a78a16b7ffd660c252f0509e4df8365213f139cd2bbf44aa691f952062a7",
+      "redacted": false,
+      "bytes": 415736
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_plus_Planner_trial_3.mp4",
+      "sha256": "ae8c16379918a29b0c2fcca9de85548856f26edba5358c25fcca29f6b9940b16",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_plus_Planner_trial_3.mp4",
+      "published_sha256": "ae8c16379918a29b0c2fcca9de85548856f26edba5358c25fcca29f6b9940b16",
+      "redacted": false,
+      "bytes": 427903
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_pi0_(No_Agentic_Framework)_trial_3.mp4",
+      "sha256": "25331ea05ed721a719f7c79152cbd70475c4beae07cc5de4410e23c85e6172a5",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_pi0_(No_Agentic_Framework)_trial_3.mp4",
+      "published_sha256": "25331ea05ed721a719f7c79152cbd70475c4beae07cc5de4410e23c85e6172a5",
+      "redacted": false,
+      "bytes": 426902
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/pi0_plus_Vision_plus_Planner_trial_4.mp4",
+      "sha256": "3c147174e48b7a47592d2dec5359efa722a67ccb0c9016c3dc6a1d042429f3a0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/pi0_plus_Vision_plus_Planner_trial_4.mp4",
+      "published_sha256": "3c147174e48b7a47592d2dec5359efa722a67ccb0c9016c3dc6a1d042429f3a0",
+      "redacted": false,
+      "bytes": 461151
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Base_pi0_(No_Agentic_Framework)_trial_4.mp4",
+      "sha256": "89ec3704020b66615a221793ac43275ae9e54511a912db8c52ea1bf31a52070b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Base_pi0_(No_Agentic_Framework)_trial_4.mp4",
+      "published_sha256": "89ec3704020b66615a221793ac43275ae9e54511a912db8c52ea1bf31a52070b",
+      "redacted": false,
+      "bytes": 478793
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_0.mp4",
+      "sha256": "9cbfd17788e4c64d1256df1b119e9c26b2db684ca1489533fcdb12467e44aa7e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_0.mp4",
+      "published_sha256": "9cbfd17788e4c64d1256df1b119e9c26b2db684ca1489533fcdb12467e44aa7e",
+      "redacted": false,
+      "bytes": 412026
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_1.mp4",
+      "sha256": "b4c5df4ac86ca75df11d75f25c012dead973e25c1ebbacad21c1437c3c040398",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_1.mp4",
+      "published_sha256": "b4c5df4ac86ca75df11d75f25c012dead973e25c1ebbacad21c1437c3c040398",
+      "redacted": false,
+      "bytes": 416500
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_3.mp4",
+      "sha256": "dbbca091a4431aa483b1b70a3c90ddcd4556f01c78f8d3b54c54d0cb7cd46a58",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_3.mp4",
+      "published_sha256": "dbbca091a4431aa483b1b70a3c90ddcd4556f01c78f8d3b54c54d0cb7cd46a58",
+      "redacted": false,
+      "bytes": 426439
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_2.mp4",
+      "sha256": "1b8a44f3ca643c73c59da4a966fbc5bc6cafb2de474fa9715e17c3142e449c6d",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_2.mp4",
+      "published_sha256": "1b8a44f3ca643c73c59da4a966fbc5bc6cafb2de474fa9715e17c3142e449c6d",
+      "redacted": false,
+      "bytes": 416616
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full_Framework)_trial_3.mp4",
+      "sha256": "4b394ad679923d65c1014e15abad6921d0c7ae91f3698bce85f5e9c14164c4e4",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full_Framework)_trial_3.mp4",
+      "published_sha256": "4b394ad679923d65c1014e15abad6921d0c7ae91f3698bce85f5e9c14164c4e4",
+      "redacted": false,
+      "bytes": 426645
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_(Full_Framework)_trial_4.mp4",
+      "sha256": "9b5a4a305de00d66fa1cae947c3f0181c407f5fdd1a35ddfd6755d2fbff01161",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_(Full_Framework)_trial_4.mp4",
+      "published_sha256": "9b5a4a305de00d66fa1cae947c3f0181c407f5fdd1a35ddfd6755d2fbff01161",
+      "redacted": false,
+      "bytes": 460680
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_4.mp4",
+      "sha256": "93e3e32e0fddc9a38dd5d6a71e924c34044a58ac0a06a4d750040dd1f7b10d88",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Critic_(No_Reflection)_trial_4.mp4",
+      "published_sha256": "93e3e32e0fddc9a38dd5d6a71e924c34044a58ac0a06a4d750040dd1f7b10d88",
+      "redacted": false,
+      "bytes": 460602
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_0.mp4",
+      "sha256": "57f5c222d702fff9893c7826075e90fcb820225011b8f397255f027aa5d6e321",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_0.mp4",
+      "published_sha256": "57f5c222d702fff9893c7826075e90fcb820225011b8f397255f027aa5d6e321",
+      "redacted": false,
+      "bytes": 411156
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_1.mp4",
+      "sha256": "d25d47cc071449ff6c2d5cdacebfde74f01ff7e25c46c9bc7a772acb69b52ac0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_1.mp4",
+      "published_sha256": "d25d47cc071449ff6c2d5cdacebfde74f01ff7e25c46c9bc7a772acb69b52ac0",
+      "redacted": false,
+      "bytes": 416402
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_2.mp4",
+      "sha256": "437c488373aebf023ccf78997f9f6d6b1c43bc5e220787ad79ccb2c2563a3c3a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_2.mp4",
+      "published_sha256": "437c488373aebf023ccf78997f9f6d6b1c43bc5e220787ad79ccb2c2563a3c3a",
+      "redacted": false,
+      "bytes": 416187
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_3.mp4",
+      "sha256": "ae8c16379918a29b0c2fcca9de85548856f26edba5358c25fcca29f6b9940b16",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_3.mp4",
+      "published_sha256": "ae8c16379918a29b0c2fcca9de85548856f26edba5358c25fcca29f6b9940b16",
+      "redacted": false,
+      "bytes": 427903
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_4.mp4",
+      "sha256": "3c147174e48b7a47592d2dec5359efa722a67ccb0c9016c3dc6a1d042429f3a0",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/results/videos/Agentic-VLA_w_o_Topo-Graph_RAG_trial_4.mp4",
+      "published_sha256": "3c147174e48b7a47592d2dec5359efa722a67ccb0c9016c3dc6a1d042429f3a0",
+      "redacted": false,
+      "bytes": 461151
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/benchmark_quantized.py",
+      "sha256": "7a4419063ff064bcbf33fc1a736d01c4846f29c85e21a2524bf6314347513d6b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/benchmark_quantized.py",
+      "published_sha256": "b8d422da30247e85d611729b376d6a89f940e6e4c3f115a67dbca1616e4071e7",
+      "redacted": true,
+      "bytes": 10532
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/inference_vllm_bnb.py",
+      "sha256": "40773a77aa82b342e949cfd9de762db6fde5ab7846bbb7126a0b550e4cf5be67",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/inference_vllm_bnb.py",
+      "published_sha256": "612f9a5b0084e97f0fbbd22aa7d1a02a90b288155528a95d1524a014d867761a",
+      "redacted": true,
+      "bytes": 4136
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/quantize_autoround.py",
+      "sha256": "cb19a8eab12c4f596e013ccd611b6bb1d4cc29a826d5f7ef99e50fc1b3e28007",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/quantize_autoround.py",
+      "published_sha256": "4f8b850b355314bda65a2c01ff9148d8affe65f29a76e4f9cfb3987cc44bfdd3",
+      "redacted": true,
+      "bytes": 11908
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/quant_inference.py",
+      "sha256": "8c0a816d9c3df95d77f05beda090bd65b87708d19357e9b3a7df29ceaa2ef66e",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/quant_inference.py",
+      "published_sha256": "be2145e8bfb53a475631e5bd6e029fcbace4187e1204433c24b9d2196d458f23",
+      "redacted": true,
+      "bytes": 2192
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/test_fp8kv_simple.py",
+      "sha256": "84701fd858fc566266a9d797d10c7b1d25ef3866b53492e8d9ed9de12e90ef45",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/test_fp8kv_simple.py",
+      "published_sha256": "42ba61ca21c44bccf469ce1b509ff4e013ee1eb9fcb24a0bdf01a421829907e2",
+      "redacted": true,
+      "bytes": 3413
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/unified_quant_framework.py",
+      "sha256": "06a22bbb52a09a291284521883471e37035080bbcd8e6e000f3e52a2d746126a",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/unified_quant_framework.py",
+      "published_sha256": "959cd75aa0c7f49861f7b3f2fee13820e1c6c1bf69288945124e6539c9fbe10d",
+      "redacted": true,
+      "bytes": 30858
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "quantization/vlm_quant_ablation.py",
+      "sha256": "55cd479dcf61af96772206d38fbd19bdacd331a29fb1a9099a8f725eb8351336",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/quantization/vlm_quant_ablation.py",
+      "published_sha256": "c454498edf11194ea102c73b5adb6ba24b2077f1ec7bc037329b25a0bf9b7d54",
+      "redacted": true,
+      "bytes": 16760
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "README_optimization/汇报.md",
+      "sha256": "86240eea4ba5146c81deb62b5c57fb444d13d2e2815bf031f932b3d1c7c179e9",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/README_optimization/汇报.md",
+      "published_sha256": "86240eea4ba5146c81deb62b5c57fb444d13d2e2815bf031f932b3d1c7c179e9",
+      "redacted": false,
+      "bytes": 10143
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "README_optimization/优化建议.md",
+      "sha256": "c24f0523ce4c400a0bf5a9510e850544bf0a0efae3e34db79c2abd2e573a9d33",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/README_optimization/优化建议.md",
+      "published_sha256": "c24f0523ce4c400a0bf5a9510e850544bf0a0efae3e34db79c2abd2e573a9d33",
+      "redacted": false,
+      "bytes": 11029
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "README_optimization/EXPERIMENT_LOG.md",
+      "sha256": "1699e0826547c0a02cfba4f91a13696b7aeb09be701825f807f147ddb279f6f6",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/README_optimization/EXPERIMENT_LOG.md",
+      "published_sha256": "1699e0826547c0a02cfba4f91a13696b7aeb09be701825f807f147ddb279f6f6",
+      "redacted": false,
+      "bytes": 13947
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": ".libero/config.yaml",
+      "sha256": "ba285abf90bfd7558ef70381f7ce5a067819fd317638a655d87b24ddb600059b",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/.libero/config.yaml",
+      "published_sha256": "ab90d510dfdcd1faf9468c78eecf5a08ca6bb9dca5cc800abc0e29a43691a3d4",
+      "redacted": true,
+      "bytes": 303
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "scripts/run_agentic_vla_libero.py",
+      "sha256": "b36974e00593bbab6bbcd9a8a24da028ada81b72d2a9b1f82fac716102b1f58c",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/scripts/run_agentic_vla_libero.py",
+      "published_sha256": "b36974e00593bbab6bbcd9a8a24da028ada81b72d2a9b1f82fac716102b1f58c",
+      "redacted": false,
+      "bytes": 27061
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "scripts/download_pi0.py",
+      "sha256": "17994fc6f65b0ed03a70ac0df3c08891030b8ff3a32c88de6fdc371f46465027",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/scripts/download_pi0.py",
+      "published_sha256": "f2f745fcc8677c36cd248e9cd9288b3838ad18ee5102188231b398636ae7a068",
+      "redacted": true,
+      "bytes": 994
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "scripts/test_pi0_output.py",
+      "sha256": "f091a86579300e23b8ac51f30df5c48bca36fc12407fe6920b031c45c4f40948",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/scripts/test_pi0_output.py",
+      "published_sha256": "f091a86579300e23b8ac51f30df5c48bca36fc12407fe6920b031c45c4f40948",
+      "redacted": false,
+      "bytes": 1971
+    },
+    {
+      "origin": "LAMA-VLM.zip",
+      "original_path": "scripts/test_jacobian.py",
+      "sha256": "053317a4fb7f2b846413a768b30c02c577c3410b624cf5f5325883fd75fd0ff2",
+      "published_path": "historical_source/lama-vlm-recovery/worktree/scripts/test_jacobian.py",
+      "published_sha256": "053317a4fb7f2b846413a768b30c02c577c3410b624cf5f5325883fd75fd0ff2",
+      "redacted": false,
+      "bytes": 2609
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_ablation.tex",
+      "sha256": "db21420efbbe459312c5fc7528f45d123ec08b80dd5e0bd9e773984962bf7be7",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_ablation.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_ood.tex",
+      "sha256": "b888385455f5a4d9942e57cac9085aed3cba6965f8fb5b669c11a42d5d0c6667",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_ood.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_retrieval.tex",
+      "sha256": "03598954f8e6dc11c6d7be7d127f91fe926565cda08cbf8c0d6db9f89e4ed487",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_retrieval.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_scene_graph.tex",
+      "sha256": "b05434db8f666fba27baa22b180aa3e40d01ff0495e0787e47390e7245498ca8",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_scene_graph.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_significance.tex",
+      "sha256": "046dccaf1c3605bfd1ee720afb59c86b92654888905c835ca8a13893f8fd1dfe",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_significance.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/iros2026/tables/table_sota.tex",
+      "sha256": "6618cd667ad8235083c20927ec28fdd5b608cb071091a3833f9eae9b6d338e5b",
+      "existing_path": "historical_source/4f88288/results/iros2026/tables/table_sota.tex"
+    },
+    {
+      "origin": "LAMA-VLM Git 4f8828876cc325d312a652bc48b4554cc3d3820b",
+      "original_path": "results/vlm_quant_ablation.json",
+      "sha256": "52dc4598bb37dc55361910da48cccad6b192061fb6e18532ea4da58e0e116130",
+      "existing_path": "historical_source/4f88288/results/vlm_quant_ablation.json"
+    },
+    {
+      "origin": "LAMA-VLM Git fce50a4348028b84bc50c44f6d70266808f68bfa",
+      "original_path": "README_optimization/SIMULATION_EXPERIMENTAL_PLAN.md",
+      "sha256": "bc670e6f8ee8f286ffb7f231e92724107a1cc4f603cc4859c3ab99e187f0d367",
+      "published_path": "historical_source/lama-vlm-recovery/git_supplement/fce50a4/README_optimization/SIMULATION_EXPERIMENTAL_PLAN.md",
+      "published_sha256": "bc670e6f8ee8f286ffb7f231e92724107a1cc4f603cc4859c3ab99e187f0d367",
+      "redacted": false,
+      "bytes": 3300
+    },
+    {
+      "origin": "LAMA-VLM Git fce50a4348028b84bc50c44f6d70266808f68bfa",
+      "original_path": "robot_grasp_rag/scripts/record_demo_video.py",
+      "sha256": "10f0e7f773fdb9c0cd70f066f58c417c01a8c66152774c691699ece09730040a",
+      "published_path": "historical_source/lama-vlm-recovery/git_supplement/fce50a4/robot_grasp_rag/scripts/record_demo_video.py",
+      "published_sha256": "10f0e7f773fdb9c0cd70f066f58c417c01a8c66152774c691699ece09730040a",
+      "redacted": false,
+      "bytes": 28084
+    },
+    {
+      "origin": "read-only SQLite export",
+      "original_path": "robot_grasp_rag/data/chroma_db/chroma.sqlite3",
+      "sha256": "6a254ac190e87e0b8d6acdaa9c140a4b3f222a17831b66e82a54f60c99169308",
+      "published_path": "historical_source/lama-vlm-recovery/data_exports/chroma_db.json",
+      "published_sha256": "f887d330ac3c6c51bbca29fb521d7b4f70a03d1b250ef0fe0468bf17ca186601",
+      "bytes": 5410061
+    },
+    {
+      "origin": "read-only SQLite export",
+      "original_path": "robot_grasp_rag/knowledge_base/memory_store/chroma.sqlite3",
+      "sha256": "70a501a35212049541a374cea3967568b36a581eecc5e3baa87f6005f43801cd",
+      "published_path": "historical_source/lama-vlm-recovery/data_exports/memory_store.json",
+      "published_sha256": "71eec425ef042cb0aa84de912d1c576b5a7a7912d49bcef390c48264ab13edf9",
+      "bytes": 17888
+    },
+    {
+      "origin": "reconstructed with historical analytical source, seed 42",
+      "original_path": "experience_bank_seed42.json",
+      "sha256": "5019168b93cd85967e3713dd724232a0eb73f47059a73aded035dd874dd34294",
+      "published_path": "reproducibility/iros2026/experience_bank_seed42.json",
+      "published_sha256": "5019168b93cd85967e3713dd724232a0eb73f47059a73aded035dd874dd34294",
+      "redacted": false,
+      "bytes": 669213
+    },
+    {
+      "origin": "independent validation of public YAM assets",
+      "original_path": "archived_clip_check.json",
+      "sha256": "e28be6193208ff7229d9635d35793b6fe8a68a30d7690b174c70eec22aad5b28",
+      "published_path": "reproducibility/iros2026/archived_clip_check.json",
+      "published_sha256": "e28be6193208ff7229d9635d35793b6fe8a68a30d7690b174c70eec22aad5b28",
+      "redacted": false,
+      "bytes": 11006
+    },
+    {
+      "origin": "independent validation of public YAM assets",
+      "original_path": "verify_clip.py",
+      "sha256": "7c0428edde0fb2fc90aac8ef334e692eb87242ac5f33d0f31fa166d14fe04605",
+      "published_path": "reproducibility/iros2026/verify_clip.py",
+      "published_sha256": "7c0428edde0fb2fc90aac8ef334e692eb87242ac5f33d0f31fa166d14fe04605",
+      "redacted": false,
+      "bytes": 2957
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "Agentic_RAG_VLM_Poster.pptx",
+      "sha256": "9ad569ea673db3f15b839f4056e0ea9c3ce5bf98af40e328cb9bcd3acc253ae6",
+      "published_path": "examples/iros2026/Agentic_RAG_VLM_Poster.pptx",
+      "published_sha256": "f1b904ad463a3ec6a800a3503aff0820d0e022843c61df44d23b6e736e9e2cf7",
+      "redacted": true,
+      "bytes": 1881245
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "Agentic_RAG_VLM_Talk.pptx",
+      "sha256": "16411f6df02257092d17f626ccf0ec719b302f734aa14de94f9f6d34e4abb85c",
+      "published_path": "examples/iros2026/Agentic_RAG_VLM_Talk.pptx",
+      "published_sha256": "ce18ba7e59ff9b8f81c96ca1db75f4e043504491e455485311f861da47cded13",
+      "redacted": true,
+      "bytes": 4205736
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "IROS26_1772.mp4",
+      "sha256": "29d0e544f425da5ab2572c8456fbdce41cb012573e4f5439b842a8d8dd851870",
+      "published_path": "examples/iros2026/IROS26_1772.mp4",
+      "published_sha256": "29d0e544f425da5ab2572c8456fbdce41cb012573e4f5439b842a8d8dd851870",
+      "redacted": false,
+      "bytes": 9512113
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "IROS26_1772_Poster.pdf",
+      "sha256": "52ce9ebe0498101c60d0006e72c9b4df971f2ed8f794bb878855eacb566c4ba5",
+      "published_path": "examples/iros2026/IROS26_1772_Poster.pdf",
+      "published_sha256": "52ce9ebe0498101c60d0006e72c9b4df971f2ed8f794bb878855eacb566c4ba5",
+      "redacted": false,
+      "bytes": 483114
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "P5_VLABench_Original_38.2s.mp4",
+      "sha256": "5aa35ee6d5fc03af27f1aa92f5a73f687e9eb381af0f92b3347180bb53b70af0",
+      "published_path": "examples/iros2026/P5_VLABench_Original_38.2s.mp4",
+      "published_sha256": "5aa35ee6d5fc03af27f1aa92f5a73f687e9eb381af0f92b3347180bb53b70af0",
+      "redacted": false,
+      "bytes": 1444135
+    },
+    {
+      "origin": "IROS 2026 presentation package",
+      "original_path": "Talk_Script_EN_ZH.md",
+      "sha256": "e76592410938195edce7925c29cffa8dfeabbea7cc4857b1bcec0334140936f7",
+      "published_path": "examples/iros2026/Talk_Script_EN_ZH.md",
+      "published_sha256": "030ed5cab6f78e34406ba43d0179cd025c15f9288038b920df9d6d6729bf9c9c",
+      "redacted": true,
+      "bytes": 12200
+    }
+  ],
+  "archive_omissions": [
+    "model weights and private credentials",
+    "bundled environments and third-party repositories",
+    "editor metadata and Python bytecode",
+    "early paper drafts and private correspondence"
+  ],
+  "scoped_skip_counts": {
+    "editor_metadata": 2,
+    "bytecode": 100,
+    "nonportable_unpublished_path": 1
+  },
+  "known_worktree_limitations": {
+    "partial_json": [
+      "robot_grasp_rag/results/realistic_benchmark_sota.json"
+    ],
+    "historical_editor_files_can_be_incomplete": true,
+    "libero_video_files": 38,
+    "libero_unique_binary_recordings": 23,
+    "libero_identical_binary_video_groups": [
+      {
+        "sha256": "9cbfd17788e4c64d1256df1b119e9c26b2db684ca1489533fcdb12467e44aa7e",
+        "filenames": [
+          "Agentic-VLA_w_o_Critic_(No_Reflection)_trial_0.mp4",
+          "pi0_plus_Vision_Agent_trial_0.mp4"
+        ]
+      },
+      {
+        "sha256": "b4c5df4ac86ca75df11d75f25c012dead973e25c1ebbacad21c1437c3c040398",
+        "filenames": [
+          "Agentic-VLA_w_o_Critic_(No_Reflection)_trial_1.mp4",
+          "pi0_plus_Vision_Agent_trial_1.mp4"
+        ]
+      },
+      {
+        "sha256": "1b8a44f3ca643c73c59da4a966fbc5bc6cafb2de474fa9715e17c3142e449c6d",
+        "filenames": [
+          "Agentic-VLA_w_o_Critic_(No_Reflection)_trial_2.mp4",
+          "pi0_plus_Vision_Agent_trial_2.mp4"
+        ]
+      },
+      {
+        "sha256": "dbbca091a4431aa483b1b70a3c90ddcd4556f01c78f8d3b54c54d0cb7cd46a58",
+        "filenames": [
+          "Agentic-VLA_w_o_Critic_(No_Reflection)_trial_3.mp4",
+          "pi0_plus_Vision_Agent_trial_3.mp4"
+        ]
+      },
+      {
+        "sha256": "93e3e32e0fddc9a38dd5d6a71e924c34044a58ac0a06a4d750040dd1f7b10d88",
+        "filenames": [
+          "Agentic-VLA_w_o_Critic_(No_Reflection)_trial_4.mp4",
+          "pi0_plus_Vision_Agent_trial_4.mp4"
+        ]
+      },
+      {
+        "sha256": "57f5c222d702fff9893c7826075e90fcb820225011b8f397255f027aa5d6e321",
+        "filenames": [
+          "Agentic-VLA_w_o_Topo-Graph_RAG_trial_0.mp4",
+          "pi0_plus_Vision_plus_Planner_trial_0.mp4"
+        ]
+      },
+      {
+        "sha256": "d25d47cc071449ff6c2d5cdacebfde74f01ff7e25c46c9bc7a772acb69b52ac0",
+        "filenames": [
+          "Agentic-VLA_w_o_Topo-Graph_RAG_trial_1.mp4",
+          "pi0_plus_Vision_plus_Planner_trial_1.mp4"
+        ]
+      },
+      {
+        "sha256": "437c488373aebf023ccf78997f9f6d6b1c43bc5e220787ad79ccb2c2563a3c3a",
+        "filenames": [
+          "Agentic-VLA_w_o_Topo-Graph_RAG_trial_2.mp4",
+          "pi0_plus_Vision_plus_Planner_trial_2.mp4"
+        ]
+      },
+      {
+        "sha256": "ae8c16379918a29b0c2fcca9de85548856f26edba5358c25fcca29f6b9940b16",
+        "filenames": [
+          "Agentic-VLA_w_o_Topo-Graph_RAG_trial_3.mp4",
+          "pi0_plus_Vision_plus_Planner_trial_3.mp4"
+        ]
+      },
+      {
+        "sha256": "3c147174e48b7a47592d2dec5359efa722a67ccb0c9016c3dc6a1d042429f3a0",
+        "filenames": [
+          "Agentic-VLA_w_o_Topo-Graph_RAG_trial_4.mp4",
+          "pi0_plus_Vision_plus_Planner_trial_4.mp4"
+        ]
+      },
+      {
+        "sha256": "5fa777e40a8e0d07677f9f025f129a34b7e2983f906af82050595801aad47ea6",
+        "filenames": [
+          "Base_pi0_(No_Agentic_Framework)_trial_0.mp4",
+          "Base_VLA_(pi0)_trial_0.mp4"
+        ]
+      },
+      {
+        "sha256": "e9bea1ac4afd00630a24e3d272e0bf918e1675e59b56d8dbbed9035c5224fb61",
+        "filenames": [
+          "Base_pi0_(No_Agentic_Framework)_trial_1.mp4",
+          "Base_VLA_(pi0)_trial_1.mp4"
+        ]
+      },
+      {
+        "sha256": "aad9a78a16b7ffd660c252f0509e4df8365213f139cd2bbf44aa691f952062a7",
+        "filenames": [
+          "Base_pi0_(No_Agentic_Framework)_trial_2.mp4",
+          "Base_VLA_(pi0)_trial_2.mp4"
+        ]
+      },
+      {
+        "sha256": "25331ea05ed721a719f7c79152cbd70475c4beae07cc5de4410e23c85e6172a5",
+        "filenames": [
+          "Base_pi0_(No_Agentic_Framework)_trial_3.mp4",
+          "Base_VLA_(pi0)_trial_3.mp4"
+        ]
+      },
+      {
+        "sha256": "89ec3704020b66615a221793ac43275ae9e54511a912db8c52ea1bf31a52070b",
+        "filenames": [
+          "Base_pi0_(No_Agentic_Framework)_trial_4.mp4",
+          "Base_VLA_(pi0)_trial_4.mp4"
+        ]
+      }
+    ]
+  }
+}

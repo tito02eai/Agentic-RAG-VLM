@@ -1,0 +1,21 @@
+
+
+************************************************************
+🚀 Starting Agentic-VLA Ablation Experiments on LIBERO
+************************************************************
+
+Real LIBERO environment detected! Running actual simulation...
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path LOCAL_PATH/ct/LAMA-VLM/LIBERO/datasets does not exist!
+[Warning]: datasets path LOCAL_PATH/ct/LAMA-VLM/LIBERO/datasets does not exist!
+
+
+============================================================
+🏆 REAL LIBERO ABLATION RESULTS
+============================================================
+Base VLA (pi0): 0.0%
+pi0 + Vision Agent: 0.0%
+pi0 + Vision + Planner: 0.0%
+Agentic-VLA (Full): 0.0%
+============================================================
+

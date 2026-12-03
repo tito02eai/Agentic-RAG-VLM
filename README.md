@@ -16,6 +16,20 @@ Observe -> HAA-RAG + scene constraints -> Plan -> VLM review -> Execute
                   Memory / bounded replan
 ```
 
+
+## Paper experiments and archive
+
+| Start here | Scope |
+| --- | --- |
+| [Paper PDF and LaTeX](paper/) | The published manuscript and figures. |
+| [Recovered experiment source and trial records](historical_source/4f88288/) | The archived analytical Franka experiments used to recount the paper's main table. |
+| [Result checks and reconstruction](reproducibility/iros2026/) | Table II and IV verification, the downloadable 116-entry analytical experience bank, and separate CLIP/Qwen entry points. The checks need no model weights. |
+| [Supplemental workspace archive](historical_source/lama-vlm-recovery/) | Recovered source and settings, Chroma stores, exploratory results, simulation logs, figures and videos. Sources and redactions are documented in the archive manifest. |
+| [IROS presentation materials](examples/iros2026/) | Slides, poster, talk video and a later VLABench demonstration. |
+| [Current engineering validation](docs/VALIDATION.md) | YAM/MuJoCo and BluPe evidence for the current implementation. |
+
+The archived Table II percentages can be recounted from the preserved trials. The recovered `VLM-Only` branch used fixed parameters, and the archived Table IV script used seeded synthetic vectors. The verification page documents how this differs from the paper's description of Qwen3-VL-8B and CLIP. The supplemental experiments and presentations have their own scope. Model weights and bundled environments are excluded from the archive.
+
 ## What is available
 
 | Component | Implementation |

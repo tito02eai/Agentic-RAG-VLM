@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "total_grasps": 90,
+    "total_scenes": 0,
+    "overall_success_rate": 0.9222222222222223,
+    "generated_at": "2026-01-22T15:49:51.638356"
+  },
+  "grasp_metrics": {
+    "success_rate": 0.9222222222222223,
+    "miss_rate": 0.044444444444444446,
+    "slip_rate": 0.0,
+    "collision_rate": 0.0,
+    "drop_rate": 0.011111111111111112,
+    "avg_attempts": 1.3777777777777778,
+    "avg_execution_time": 0.0007433282004462348
+  },
+  "system_metrics": {
+    "by_difficulty": {
+      "easy": 0.0,
+      "medium": 0.0,
+      "hard": 0.0
+    },
+    "efficiency": {
+      "avg_planning_time": 1.2943479749891494e-05,
+      "avg_execution_time": 0.0007433282004462348,
+      "avg_total_time": 0.0007562716801961263
+    },
+    "robustness": {
+      "first_attempt_success_rate": 0.7444444444444445,
+      "retry_success_rate": 0.6956521739130435
+    },
+    "safety": {
+      "collision_rate": 0.0,
+      "fragile_damage_rate": 0.1
+    }
+  },
+  "baseline_comparison": {
+    "current": {
+      "overall_success_rate": 0.9222222222222223,
+      "easy_success_rate": 0.0,
+      "medium_success_rate": 0.0,
+      "hard_success_rate": 0.0,
+      "first_attempt_success_rate": 0.7444444444444445
+    },
+    "baseline": {
+      "overall_success_rate": 0.46,
+      "easy_success_rate": 0.65,
+      "medium_success_rate": 0.45,
+      "hard_success_rate": 0.28,
+      "first_attempt_success_rate": 0.322
+    },
+    "improvements": {
+      "overall": 100.48309178743962,
+      "easy": -100.0,
+      "medium": -100.0,
+      "hard": -100.0,
+      "first_attempt": 131.19392684610077
+    }
+  }
+}

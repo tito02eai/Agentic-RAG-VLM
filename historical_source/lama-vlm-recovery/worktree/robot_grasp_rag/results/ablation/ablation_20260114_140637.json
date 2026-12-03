@@ -1,0 +1,471 @@
+{
+  "timestamp": "2026-01-14T14:06:37.190664",
+  "config": {
+    "db_path": ".LOCAL_PATH/chroma_db",
+    "top_k": 5,
+    "semantic_weight": 0.4,
+    "visual_weight": 0.6
+  },
+  "results": {
+    "semantic": {
+      "recall_at_1": 0.5166666666666666,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "mrr": 0.95,
+      "latency_ms": 816.0867691040039,
+      "details": [
+        {
+          "query": "抓取杯子",
+          "ground_truth": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "玻璃水杯"
+          ],
+          "retrieved": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "玻璃水杯",
+            "钳子",
+            "扳手"
+          ],
+          "metrics": {
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "latency_ms": 8096.7512130737305
+        },
+        {
+          "query": "拿起工具",
+          "ground_truth": [
+            "螺丝刀",
+            "钳子",
+            "扳手"
+          ],
+          "retrieved": [
+            "钳子",
+            "扳手",
+            "螺丝刀",
+            "红色马克杯",
+            "金属罐"
+          ],
+          "metrics": {
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.358789443969727
+        },
+        {
+          "query": "抓取容器",
+          "ground_truth": [
+            "塑料瓶",
+            "金属罐"
+          ],
+          "retrieved": [
+            "金属罐",
+            "钳子",
+            "塑料瓶",
+            "扳手",
+            "红色马克杯"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.040500640869141
+        },
+        {
+          "query": "拿起食物",
+          "ground_truth": [
+            "苹果",
+            "香蕉"
+          ],
+          "retrieved": [
+            "苹果",
+            "香蕉",
+            "钳子",
+            "金属罐",
+            "白色咖啡杯"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.193088531494141
+        },
+        {
+          "query": "抓取电子设备",
+          "ground_truth": [
+            "手机",
+            "遥控器"
+          ],
+          "retrieved": [
+            "手机",
+            "遥控器",
+            "钳子",
+            "扳手",
+            "苹果"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.097721099853516
+        },
+        {
+          "query": "抓取有把手的杯子",
+          "ground_truth": [
+            "红色马克杯"
+          ],
+          "retrieved": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "钳子",
+            "玻璃水杯",
+            "扳手"
+          ],
+          "metrics": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0
+          },
+          "latency_ms": 6.991863250732422
+        },
+        {
+          "query": "抓取透明的容器",
+          "ground_truth": [
+            "玻璃水杯",
+            "塑料瓶"
+          ],
+          "retrieved": [
+            "塑料瓶",
+            "玻璃水杯",
+            "金属罐",
+            "钳子",
+            "苹果"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 6.707191467285156
+        },
+        {
+          "query": "拿起细长的工具",
+          "ground_truth": [
+            "螺丝刀",
+            "扳手"
+          ],
+          "retrieved": [
+            "钳子",
+            "螺丝刀",
+            "扳手",
+            "红色马克杯",
+            "金属罐"
+          ],
+          "metrics": {
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 0.5
+          },
+          "latency_ms": 7.746696472167969
+        },
+        {
+          "query": "抓取圆形水果",
+          "ground_truth": [
+            "苹果"
+          ],
+          "retrieved": [
+            "苹果",
+            "香蕉",
+            "钳子",
+            "扳手",
+            "手机"
+          ],
+          "metrics": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.441043853759766
+        },
+        {
+          "query": "拿起扁平的电子设备",
+          "ground_truth": [
+            "手机",
+            "遥控器"
+          ],
+          "retrieved": [
+            "手机",
+            "遥控器",
+            "扳手",
+            "钳子",
+            "螺丝刀"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 6.539583206176758
+        }
+      ]
+    },
+    "dual_path": {
+      "recall_at_1": 0.5166666666666666,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "precision_at_3": 0.6666666666666666,
+      "mrr": 0.95,
+      "latency_ms": 7.842087745666504,
+      "details": [
+        {
+          "query": "抓取杯子",
+          "ground_truth": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "玻璃水杯"
+          ],
+          "retrieved": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "玻璃水杯",
+            "钳子",
+            "扳手"
+          ],
+          "metrics": {
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.523298263549805
+        },
+        {
+          "query": "拿起工具",
+          "ground_truth": [
+            "螺丝刀",
+            "钳子",
+            "扳手"
+          ],
+          "retrieved": [
+            "钳子",
+            "扳手",
+            "螺丝刀",
+            "红色马克杯",
+            "金属罐"
+          ],
+          "metrics": {
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 1.0,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.654905319213867
+        },
+        {
+          "query": "抓取容器",
+          "ground_truth": [
+            "塑料瓶",
+            "金属罐"
+          ],
+          "retrieved": [
+            "金属罐",
+            "钳子",
+            "塑料瓶",
+            "扳手",
+            "红色马克杯"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 8.581876754760742
+        },
+        {
+          "query": "拿起食物",
+          "ground_truth": [
+            "苹果",
+            "香蕉"
+          ],
+          "retrieved": [
+            "苹果",
+            "香蕉",
+            "钳子",
+            "金属罐",
+            "白色咖啡杯"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.418394088745117
+        },
+        {
+          "query": "抓取电子设备",
+          "ground_truth": [
+            "手机",
+            "遥控器"
+          ],
+          "retrieved": [
+            "手机",
+            "遥控器",
+            "钳子",
+            "扳手",
+            "苹果"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.249355316162109
+        },
+        {
+          "query": "抓取有把手的杯子",
+          "ground_truth": [
+            "红色马克杯"
+          ],
+          "retrieved": [
+            "红色马克杯",
+            "白色咖啡杯",
+            "钳子",
+            "玻璃水杯",
+            "扳手"
+          ],
+          "metrics": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.787942886352539
+        },
+        {
+          "query": "抓取透明的容器",
+          "ground_truth": [
+            "玻璃水杯",
+            "塑料瓶"
+          ],
+          "retrieved": [
+            "塑料瓶",
+            "玻璃水杯",
+            "金属罐",
+            "钳子",
+            "苹果"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 8.238077163696289
+        },
+        {
+          "query": "拿起细长的工具",
+          "ground_truth": [
+            "螺丝刀",
+            "扳手"
+          ],
+          "retrieved": [
+            "钳子",
+            "螺丝刀",
+            "扳手",
+            "红色马克杯",
+            "金属罐"
+          ],
+          "metrics": {
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 0.5
+          },
+          "latency_ms": 7.817506790161133
+        },
+        {
+          "query": "抓取圆形水果",
+          "ground_truth": [
+            "苹果"
+          ],
+          "retrieved": [
+            "苹果",
+            "香蕉",
+            "钳子",
+            "扳手",
+            "手机"
+          ],
+          "metrics": {
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.3333333333333333,
+            "mrr": 1.0
+          },
+          "latency_ms": 7.545948028564453
+        },
+        {
+          "query": "拿起扁平的电子设备",
+          "ground_truth": [
+            "手机",
+            "遥控器"
+          ],
+          "retrieved": [
+            "手机",
+            "遥控器",
+            "扳手",
+            "钳子",
+            "螺丝刀"
+          ],
+          "metrics": {
+            "recall_at_1": 0.5,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "precision_at_3": 0.6666666666666666,
+            "mrr": 1.0
+          },
+          "latency_ms": 8.603572845458984
+        }
+      ]
+    }
+  }
+}

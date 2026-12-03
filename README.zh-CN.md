@@ -6,6 +6,20 @@
 
 [English](README.md) · [论文 PDF](paper/main_final.pdf) · [启动指南](docs/GETTING_STARTED.md) · [演示视频](examples/blupe/README.md)
 
+
+## 论文与复现材料
+
+| 材料 | 内容 |
+| --- | --- |
+| [论文与 LaTeX](paper/) | 论文 PDF、LaTeX 源文件与插图。 |
+| [历史源码和逐轮记录](historical_source/4f88288/) | 历史解析仿真的源代码、实验配置和主表逐轮结果。 |
+| [结果核验与复现入口](reproducibility/iros2026/) | 表 II 与表 IV 核验、可下载的 116 条解析经验，以及独立的 CLIP 和 Qwen 入口。核验脚本无需模型权重。 |
+| [补充实验归档](historical_source/lama-vlm-recovery/) | 恢复的旧版源码、配置、Chroma 数据库、仿真日志、结果、图表和视频。来源与脱敏情况见归档清单。 |
+| [IROS 展示材料](examples/iros2026/) | 汇报幻灯片、海报、录制视频和后续 VLABench 演示。 |
+| [当前工程验证](docs/VALIDATION.md) | 当前实现的 YAM/MuJoCo 验证与 BluPe 联调资料。 |
+
+论文表 II 的数值可从保存的逐轮记录重算。已恢复版本的 VLM-Only 分支使用固定参数，表 IV 的历史脚本使用种子生成的合成向量。核验页说明了这些实现与论文中 Qwen3-VL-8B、CLIP 描述的差异。补充仿真和会议展示在各自目录标明范围。归档不包含模型权重和打包的运行环境。
+
 ## 项目介绍
 
 框架通过“观察—检索与规划—执行—验证—监测—重规划”闭环完成机器人操作。VLM 负责语义识别与动作审查，知识库提供可供性兼容的经验，场景图把保护对象和空间关系转为执行约束，记忆模块复用已验证策略并清除失效经验。低层动作由 IK 和机器人技能生成。

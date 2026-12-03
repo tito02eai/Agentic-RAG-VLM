@@ -1,0 +1,5 @@
+assets: LOCAL_PATH/ct/LAMA-VLM/LIBERO/libero/libero/assets
+bddl_files: LOCAL_PATH/ct/LAMA-VLM/LIBERO/libero/libero/bddl_files
+benchmark_root: LOCAL_PATH/ct/LAMA-VLM/LIBERO/libero/libero
+datasets: LOCAL_PATH/ct/LAMA-VLM/LIBERO/datasets
+init_states: LOCAL_PATH/ct/LAMA-VLM/LIBERO/libero/libero/init_files

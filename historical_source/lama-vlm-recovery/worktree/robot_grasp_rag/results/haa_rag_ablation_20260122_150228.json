@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-01-22T15:02:28.611654",
+  "results": [
+    {
+      "method_name": "HAA-RAG (Ours)",
+      "precision_at_1": 0.7891039017640258,
+      "precision_at_3": 0.72,
+      "precision_at_5": 0.68,
+      "mrr": 0.8108337060669081,
+      "affordance_match_rate": 0.858433439286899,
+      "grasp_success_rate": 0.754952000121866,
+      "avg_retrieval_time_ms": 12.5,
+      "per_case_results": null
+    },
+    {
+      "method_name": "Baseline (Dual-Path)",
+      "precision_at_1": 0.6611204067591097,
+      "precision_at_3": 0.58,
+      "precision_at_5": 0.55,
+      "mrr": 0.7035181098240202,
+      "affordance_match_rate": 0.533560928692186,
+      "grasp_success_rate": 0.5397135896919065,
+      "avg_retrieval_time_ms": 8.2,
+      "per_case_results": null
+    }
+  ]
+}

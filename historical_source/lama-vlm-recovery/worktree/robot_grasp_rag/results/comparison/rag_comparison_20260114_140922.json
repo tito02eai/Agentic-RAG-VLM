@@ -1,0 +1,279 @@
+{
+  "timestamp": "2026-01-14T14:09:22.152377",
+  "config": {
+    "model_path": "LOCAL_PATH/ct/Qwen3-VL/models/Qwen3-VL-8B",
+    "num_few_shot": 3,
+    "max_tokens": 200
+  },
+  "summary": {
+    "baseline": {
+      "keyword_coverage": 0.30999999999999994,
+      "completeness": 0.9333333333333332,
+      "avg_latency": 1.3352049827575683,
+      "has_position_rate": 1.0,
+      "has_width_rate": 1.0,
+      "has_caution_rate": 0.8
+    },
+    "random_fewshot": {
+      "keyword_coverage": 0.35,
+      "completeness": 1.0,
+      "avg_latency": 1.3388751983642577,
+      "has_position_rate": 1.0,
+      "has_width_rate": 1.0,
+      "has_caution_rate": 1.0
+    },
+    "rag_fewshot": {
+      "keyword_coverage": 0.35,
+      "completeness": 1.0,
+      "avg_latency": 1.343205213546753,
+      "has_position_rate": 1.0,
+      "has_width_rate": 1.0,
+      "has_caution_rate": 1.0
+    }
+  },
+  "detailed_results": {
+    "baseline": {
+      "metrics": [
+        {
+          "keyword_coverage": 0.2,
+          "keyword_hits": 1,
+          "keyword_total": 5,
+          "response_length": 275,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": false,
+          "completeness": 0.6666666666666666,
+          "latency": 1.335972785949707
+        },
+        {
+          "keyword_coverage": 0.25,
+          "keyword_hits": 1,
+          "keyword_total": 4,
+          "response_length": 299,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3393316268920898
+        },
+        {
+          "keyword_coverage": 0.0,
+          "keyword_hits": 0,
+          "keyword_total": 4,
+          "response_length": 284,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3326852321624756
+        },
+        {
+          "keyword_coverage": 0.5,
+          "keyword_hits": 2,
+          "keyword_total": 4,
+          "response_length": 297,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3326749801635742
+        },
+        {
+          "keyword_coverage": 0.6,
+          "keyword_hits": 3,
+          "keyword_total": 5,
+          "response_length": 280,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3353602886199951
+        }
+      ],
+      "responses": [
+        {
+          "object": "玻璃杯",
+          "response": "作为机器人抓取规划专家，针对“透明玻璃水杯（高约12cm）”从桌面移动至托盘的任务，以下是专业抓取策略：\n\n—\n\n✅ 1. 最佳抓取位置：\n\n• 抓取点应位于杯身中上部（距杯底约4–6cm处），避开杯口和杯底。\n• 原因：\n  - 杯口易因接触产生滑移或倾倒风险；\n  - 杯底易因接触桌面产生摩擦力干扰抓取；\n  - 中上部结构稳定、重心适中，便于稳定抓取与搬运；\n  - 透明玻璃易因杯口边缘反光或视觉干扰，中上部更易被传感器识别。\n\n• 优选抓取区域：杯身外侧约1/3高度处（从杯底向上），避开杯壁最薄处（通常在杯口下方1–2cm）。\n\n—\n\n"
+        },
+        {
+          "object": "螺丝刀",
+          "response": "作为机器人抓取规划专家，针对“红色手柄的十字螺丝刀”这一目标物体，以下是专为“递给操作员使用”场景设计的抓取策略：\n\n—\n\n✅ 1. 最佳抓取位置：\n\n推荐抓取点：**红色手柄中部偏上位置（约手柄长度的 30%-40% 处）**\n\n理由：\n- 手柄是螺丝刀的“操作主体”，红色部分通常为防滑设计，结构稳定，不易滑脱；\n- 抓取中部偏上可提供最佳力矩平衡，避免抓取末端导致抓取不稳定或物体旋转；\n- 该位置离十字头较远，可避免夹爪干扰螺丝刀头部，便于后续精准传递；\n- 便于机器人手臂在传递过程中保持稳定姿态，减少因抓取点过低导致的重心偏移。\n\n—\n\n✅ 2. 夹爪宽度建议：\n\n推荐夹爪宽度：**手"
+        },
+        {
+          "object": "苹果",
+          "response": "作为机器人抓取规划专家，针对“放入水果篮”任务中的红色苹果（直径约8cm），以下是专业抓取策略：\n\n—\n\n✅ 1. 最佳抓取位置：\n\n• 抓取点应位于苹果的中上部或中下部，避开果柄（若有）和果蒂区域，避免损伤苹果或影响稳定性。\n• 推荐采用“对称双点抓取”：在苹果两侧约1/3处（从顶部向下）各选一个点，形成对称抓取姿态，确保力分布均匀，减少滑脱或压伤风险。\n• 若苹果表面有自然凹陷或瑕疵，可避开这些区域，选择光滑、平整的表面进行接触。\n\n—\n\n✅ 2. 夹爪宽度建议：\n\n• 建议夹爪开合宽度为：**8.5cm ~ 10cm**（即苹果直径 + 1.5cm 安全余"
+        },
+        {
+          "object": "手机",
+          "response": "作为机器人抓取规划专家，针对“将黑色智能手机（15cm x 7cm）放到充电座上”的任务，以下是详细抓取策略：\n\n—\n\n✅ 1. 最佳抓取位置：\n\n- **抓取点：手机背部中央偏上区域（约距顶部1cm处）**  \n  理由：  \n  - 手机背部通常为光滑平面，适合夹爪稳定抓取；  \n  - 避开摄像头/传感器区域（防止误触或遮挡）；  \n  - 中央偏上可确保重心稳定，便于后续平移和放置；  \n  - 若手机有金属边框，可选择非金属区域（如玻璃背板）以避免夹爪滑脱或损伤。\n\n- **备选抓取点：手机左侧边缘（距左上角约2cm处）**  \n  适用于需要侧向放置或避免正面遮挡充电座接口的"
+        },
+        {
+          "object": "马克杯",
+          "response": "作为机器人抓取规划专家，针对“带把手的红色陶瓷马克杯（内有液体）”的目标物体，以下是专为端给用户设计的抓取策略：\n\n—\n\n✅ 1. 最佳抓取位置：\n\n推荐抓取点：**杯身外侧靠近杯口下方的光滑区域（避开把手与杯身连接处）**\n\n理由：\n- 避开把手：避免因抓取时受力导致把手变形或杯体倾斜，同时防止夹爪误触把手造成抓取不稳定。\n- 杯身光滑区域：陶瓷表面易碎，避免抓取粗糙或有纹路的区域，减少滑脱或破损风险。\n- 杯口下方：重心稳定，抓取后不易倾倒，便于平稳端给用户。\n\n⚠️ 避免区域：\n- 杯口边缘（易滑脱或液体溢出）\n- 杯底（易因重心偏移导致倾倒）\n-"
+        }
+      ]
+    },
+    "random_fewshot": {
+      "metrics": [
+        {
+          "keyword_coverage": 0.4,
+          "keyword_hits": 2,
+          "keyword_total": 5,
+          "response_length": 275,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.341893196105957
+        },
+        {
+          "keyword_coverage": 0.25,
+          "keyword_hits": 1,
+          "keyword_total": 4,
+          "response_length": 280,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.333010196685791
+        },
+        {
+          "keyword_coverage": 0.25,
+          "keyword_hits": 1,
+          "keyword_total": 4,
+          "response_length": 272,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3381094932556152
+        },
+        {
+          "keyword_coverage": 0.25,
+          "keyword_hits": 1,
+          "keyword_total": 4,
+          "response_length": 302,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3409817218780518
+        },
+        {
+          "keyword_coverage": 0.6,
+          "keyword_hits": 3,
+          "keyword_total": 5,
+          "response_length": 298,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.340381383895874
+        }
+      ],
+      "responses": [
+        {
+          "object": "玻璃杯",
+          "response": "根据提供的抓取经验与目标物体“玻璃杯”（透明玻璃水杯，高约12cm），结合其类别为“cup”，可参考“白色咖啡杯”的抓取建议——“从杯身两侧抓取”。\n\n以下是针对该任务的抓取策略：\n\n---\n\n**1. 最佳抓取位置**  \n✅ 从杯身两侧抓取（即夹爪夹持杯身外侧，避开杯口和杯底）  \n→ 理由：杯身结构均匀、无突出部件，两侧抓取稳定不易打滑；避免抓取杯口（易倾倒）或杯底（易滑脱或压碎杯底）。\n\n---\n\n**2. 夹爪宽度建议**  \n📏 宽度应略大于杯身直径（约杯身直径的1.1~1.2倍）  \n→ 理由：确保夹持稳定，同时留有微小间隙防止夹"
+        },
+        {
+          "object": "螺丝刀",
+          "response": "根据提供的抓取经验与当前任务（递给操作员使用，目标物体为红色手柄的十字螺丝刀），抓取策略如下：\n\n1. 最佳抓取位置  \n→ 抓取手柄部分（根据经验：螺丝刀类别 → 抓取手柄部分）  \n→ 优先选择手柄中部或稍偏上位置，确保夹持稳定，避免抓取刀头部分（易导致刀头松动或损坏）  \n→ 若手柄为红色塑料/橡胶材质，可适当增加夹持力，但需避免压损表面\n\n2. 夹爪宽度建议  \n→ 宽度应略大于手柄直径（建议为手柄直径的1.2~1.5倍），确保夹持牢固但不挤压变形  \n→ 若手柄较粗（如直径约1.5cm），夹爪宽度建议在2.0~2.5cm之间  \n→ 若手柄较细"
+        },
+        {
+          "object": "苹果",
+          "response": "为抓取“红色苹果（直径约8cm）”并放入水果篮，结合抓取经验参考与苹果的物理特性（硬质、圆润、无易碎性但有表面光滑），制定如下抓取策略：\n\n---\n\n**1. 最佳抓取位置**  \n✅ **从苹果的中上部或中下部进行环抱式抓取**（非单点接触）  \n→ 原因：苹果为球形/近球形物体，无明确“瓶身”或“中部”结构，但中段最稳定、不易滑脱。  \n→ 可采用“夹持+环抱”方式，夹爪从苹果两侧对称靠近，避免从顶部或底部抓取（易滚动或失衡）。\n\n**可选方案**：  \n- 若使用双夹爪，建议夹持苹果的“赤道线”附近（即直径最大处的中点），夹持力均匀"
+        },
+        {
+          "object": "手机",
+          "response": "为抓取并放置黑色智能手机（15cm x 7cm）到充电座上，结合抓取经验与任务目标，策略如下：\n\n---\n\n**1. 最佳抓取位置**  \n✅ 从两侧边框抓取，避免触碰屏幕  \n→ 选择手机左右侧边框（非屏幕区域），夹爪应覆盖手机宽度方向（约7cm），从侧面夹持，确保稳定且不损伤屏幕。  \n→ 抓取点建议位于手机上部或中部边框，避开摄像头/传感器区域（若存在），以避免遮挡充电座触点。\n\n---\n\n**2. 夹爪宽度建议**  \n📏 宽度建议：7.5cm ~ 8.5cm  \n→ 为确保夹持稳定且不压损手机，夹爪宽度应略大于手机宽度（7cm），预留0.5cm安全余量。  \n→ 若夹爪可调节，建议设置为"
+        },
+        {
+          "object": "马克杯",
+          "response": "为抓取并端给用户一个“带把手的红色陶瓷马克杯（内有液体）”，结合抓取经验与任务目标，提供以下抓取策略：\n\n---\n\n**1. 最佳抓取位置**  \n✅ **从把手处抓取** —— 这是稳定抓取的关键。  \n- 把手提供天然的抓握点，可避免直接接触杯身导致倾倒或滑移。  \n- 抓取时夹爪应包裹把手外侧，同时轻触杯身底部（非接触杯内液体区域）以提供稳定支撑。  \n- 若为双夹爪系统，建议一夹爪夹住把手根部，另一夹爪轻触杯底边缘（非接触液体），形成“稳定三点支撑”。\n\n---\n\n**2. 夹爪宽度建议**  \n📏 **夹爪宽度应略大于把手宽度 + 杯底直径的1/3**  \n- 例如：若把手宽度约"
+        }
+      ]
+    },
+    "rag_fewshot": {
+      "metrics": [
+        {
+          "keyword_coverage": 0.4,
+          "keyword_hits": 2,
+          "keyword_total": 5,
+          "response_length": 277,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3455402851104736
+        },
+        {
+          "keyword_coverage": 0.25,
+          "keyword_hits": 1,
+          "keyword_total": 4,
+          "response_length": 272,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.344301462173462
+        },
+        {
+          "keyword_coverage": 0.0,
+          "keyword_hits": 0,
+          "keyword_total": 4,
+          "response_length": 296,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3411564826965332
+        },
+        {
+          "keyword_coverage": 0.5,
+          "keyword_hits": 2,
+          "keyword_total": 4,
+          "response_length": 304,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3414616584777832
+        },
+        {
+          "keyword_coverage": 0.6,
+          "keyword_hits": 3,
+          "keyword_total": 5,
+          "response_length": 283,
+          "has_position": true,
+          "has_width": true,
+          "has_caution": true,
+          "completeness": 1.0,
+          "latency": 1.3435661792755127
+        }
+      ],
+      "responses": [
+        {
+          "object": "玻璃杯",
+          "response": "针对目标物体“透明玻璃水杯（高约12cm）”，结合相似成功经验（玻璃水杯、白色陶瓷杯、塑料瓶），提供以下抓取策略：\n\n---\n\n**1. 最佳抓取位置：**\n\n✅ **从杯身两侧抓取（靠近杯口下方约3-5cm处）**  \n→ 参考“白色陶瓷咖啡杯”经验，从杯身两侧抓取可避免接触杯口或杯底，减少因重心偏移导致倾倒或破裂风险。  \n→ 对于玻璃材质，避免抓取杯口或杯底（易受力集中破裂），选择杯身中上部、结构较厚实的区域更安全。\n\n⚠️ 避免：  \n- 抓取杯口边缘（易滑脱或因受力不均导致破裂）  \n- 抓取杯底（易因重心不稳导致倾倒）  \n- 抓取杯身"
+        },
+        {
+          "object": "螺丝刀",
+          "response": "抓取策略（针对红色手柄的十字螺丝刀）：\n\n1. 最佳抓取位置：\n   抓取手柄部分 —— 根据历史经验，螺丝刀类工具的最佳抓取点为手柄区域，以确保稳定性和避免干扰刀头。建议夹持手柄中部或靠近尾端（非刀头侧），避免夹持刀头导致变形或误触。\n\n2. 夹爪宽度建议：\n   N/Am —— 参考历史经验中“螺丝刀”抓取案例未提供具体夹爪宽度，但鉴于其手柄通常较细（尤其红色手柄十字螺丝刀），建议采用“窄夹爪”或“自适应窄夹”模式，夹持宽度应略大于手柄直径（如约10-15mm），以确保稳定夹持而不滑脱。若系统支持，可设置为“最小夹持宽度+10%”的自"
+        },
+        {
+          "object": "苹果",
+          "response": "为抓取“红色苹果（直径约8cm）”并放入水果篮，结合已有成功经验（苹果、香蕉、红色马克杯），提供以下抓取策略：\n\n---\n\n**1. 最佳抓取位置**  \n✅ 从苹果两侧轻轻夹持，避开顶部或底部（避免因重心偏移导致滑落或压伤）。  \n→ 建议夹持位置：苹果中段偏上（约1/3处），使夹持力均匀分布，同时保留顶部空间便于放入篮中。  \n→ 避免从顶部或底部夹持，以防因苹果易滚动或变形导致抓取失败。\n\n---\n\n**2. 夹爪宽度建议**  \n✅ 参考经验：苹果抓取建议为“较小夹持力，从两侧轻轻夹住”，但未提供具体宽度。  \n→ 由于苹果直径约8cm，建议夹爪宽度设置为：**7.5cm ~ "
+        },
+        {
+          "object": "手机",
+          "response": "为抓取并放置黑色智能手机至充电座，结合相似经验（手机抓取）及物体尺寸（15cm x 7cm），提供以下抓取策略：\n\n---\n\n**1. 最佳抓取位置**  \n从手机**两侧边框**抓取，避开屏幕区域。  \n→ 建议夹爪对准手机**左侧边框与右侧边框**，夹持点位于手机顶部约1/3处（靠近听筒/摄像头区域上方），避免夹持底部或屏幕边缘，以防误触或刮花屏幕。\n\n---\n\n**2. 夹爪宽度建议**  \n夹爪宽度应略大于手机**最大宽度（15cm）**，但需留有安全间隙（建议夹爪开合宽度为 **15.5cm ~ 16.5cm**）。  \n→ 由于手机为长方形，夹爪需横向覆盖整个宽度，纵向夹持高度建议为手机中"
+        },
+        {
+          "object": "马克杯",
+          "response": "抓取策略（针对带把手的红色陶瓷马克杯，内有液体）：\n\n1. 最佳抓取位置：\n   从把手处抓取最稳定 —— 参考“红色马克杯”成功经验。由于杯子带把手，且内有液体，从把手处抓取可避免液体晃动导致倾倒，同时提供更稳定的支撑点，减少倾翻风险。\n\n2. 夹爪宽度建议：\n   N/Am —— 参考“红色马克杯”经验，该物体为带把手的陶瓷杯，夹爪宽度未指定但可推断需适配杯身直径。建议根据杯身外径测量，夹爪宽度应略大于杯身最大直径（含把手部分），确保稳定夹持而不压碎杯体。若无具体尺寸，可先使用“N/Am”默认值，实际部署时需根据目标杯体尺寸校准。\n\n3. 注意事项：\n  "
+        }
+      ]
+    }
+  }
+}

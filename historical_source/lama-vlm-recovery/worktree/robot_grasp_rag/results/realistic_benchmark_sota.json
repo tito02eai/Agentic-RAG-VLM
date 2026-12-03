@@ -1,0 +1,26 @@
+{
+  "config": {
+    "num_trials": 30,
+    "random_seed": 42,
+    "timeout_per_trial": 180.0,
+    "workspace_bounds": [
+      0.35,
+      0.55,
+      -0.2,
+      0.2,
+      0.02,
+      0.3
+    ],
+    "single_grasp_objects": 1,
+    "interactive_objects": 2,
+    "long_horizon_objects": [
+      3,
+      6
+    ]
+  },
+  "results": [
+    {
+      "trial_id": 0,
+      "task_id": "sg6",
+      "method": "GR-ConvNet",
+      "success": 

@@ -1,0 +1,9 @@
+Metrics over 5 Trials on libero_spatial:
+--------------------------------------------------------------------------------
+Model Configuration                      | Task Success Rate | Recovery Rate  
+--------------------------------------------------------------------------------
+Base pi0 (No Agentic Framework)          |           0.0% |           0.0%
+Agentic-VLA w/o Critic (No Reflection)   |           0.0% |           0.0%
+Agentic-VLA w/o Topo-Graph RAG           |           0.0% |           0.0%
+Agentic-VLA (Full Framework)             |           0.0% |           0.0%
+--------------------------------------------------------------------------------

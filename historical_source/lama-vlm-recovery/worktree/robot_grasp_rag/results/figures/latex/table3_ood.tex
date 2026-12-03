@@ -1,0 +1,18 @@
+
+\begin{table}[t]
+\centering
+\caption{Out-of-Distribution Generalization Performance}
+\label{tab:ood}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Method} & \textbf{In-Dist} & \textbf{Near-OOD} & \textbf{Far-OOD} & \textbf{Degradation} \\
+\midrule
+GR-ConvNet & 46.4 & 35.7 & 6.7 & 85.6\% \\
+AnyGrasp & 85.7 & 46.4 & 46.7 & 45.6\% \\
+CLIPort & 64.3 & 64.3 & 43.3 & 32.6\% \\
+VLM-Only & 75.0 & 39.3 & 36.7 & 51.1\% \\
+\midrule
+\textbf{Ours} & 71.4 & \textbf{78.6} & \textbf{66.7} & \textbf{6.7\%} \\
+\bottomrule
+\end{tabular}
+\end{table}

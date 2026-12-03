@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-01-22T15:50:17.479671",
+  "experiment": "sota_comparison",
+  "methods": {
+    "GR-ConvNet": {
+      "overall": 0.68,
+      "easy": 0.85,
+      "medium": 0.65,
+      "hard": 0.52
+    },
+    "Contact-GraspNet": {
+      "overall": 0.72,
+      "easy": 0.88,
+      "medium": 0.7,
+      "hard": 0.58
+    },
+    "VLM-Only": {
+      "overall": 0.46,
+      "easy": 0.65,
+      "medium": 0.45,
+      "hard": 0.28
+    },
+    "Ours (Agentic RAG-VLM)": {
+      "overall": 0.95,
+      "easy": 0.95,
+      "medium": 0.95,
+      "hard": 0.95
+    }
+  }
+}

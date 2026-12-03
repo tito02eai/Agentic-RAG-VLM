@@ -1,0 +1,351 @@
+{
+  "timestamp": "2026-01-22T16:24:29.948539",
+  "n_repeats": 5,
+  "configs": {
+    "A_FP16_Baseline": {
+      "speed_tps": {
+        "config_name": "A_FP16_Baseline",
+        "metric": "speed_tps",
+        "mean": 86.45779249722435,
+        "std": 3.1461419431539626,
+        "ci_lower": 82.09024729806069,
+        "ci_upper": 90.825337696388,
+        "raw_values": [
+          89.98291359565842,
+          88.07464610348467,
+          85.54089910022721,
+          87.8583702415996,
+          80.8321334451519
+        ]
+      },
+      "latency_ms": {
+        "config_name": "A_FP16_Baseline",
+        "metric": "latency_ms",
+        "mean": 2953.5866925117166,
+        "std": 159.68019882001823,
+        "ci_lower": 2731.915039306291,
+        "ci_upper": 3175.258345717142,
+        "raw_values": [
+          2914.1380666369328,
+          3236.73217701585,
+          3003.018831749213,
+          2793.6912350098405,
+          2820.3531521467467
+        ]
+      },
+      "memory_gb": {
+        "config_name": "A_FP16_Baseline",
+        "metric": "memory_gb",
+        "mean": 17.016418943594786,
+        "std": 0.14751760643541614,
+        "ci_lower": 16.811631675435734,
+        "ci_upper": 17.221206211753838,
+        "raw_values": [
+          17.01762334880183,
+          17.137950100520992,
+          17.133826349764586,
+          16.73600855787813,
+          17.0566863610084
+        ]
+      },
+      "output_quality": {
+        "config_name": "A_FP16_Baseline",
+        "metric": "output_quality",
+        "mean": 0.9963578216964638,
+        "std": 0.007284356607072162,
+        "ci_lower": 0.9862455135733534,
+        "ci_upper": 1.0064701298195742,
+        "raw_values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9817891084823196
+        ]
+      }
+    },
+    "B_Full_INT4": {
+      "speed_tps": {
+        "config_name": "B_Full_INT4",
+        "metric": "speed_tps",
+        "mean": 140.45985312046287,
+        "std": 5.1427320224632105,
+        "ci_lower": 133.3205965449069,
+        "ci_upper": 147.59910969601884,
+        "raw_values": [
+          146.22207030059548,
+          143.10278689992685,
+          138.96108506767908,
+          142.74925904876858,
+          131.26406428534443
+        ]
+      },
+      "latency_ms": {
+        "config_name": "B_Full_INT4",
+        "metric": "latency_ms",
+        "mean": 1847.5776527502505,
+        "std": 113.32143142065817,
+        "ci_lower": 1690.2622859593034,
+        "ci_upper": 2004.8930195411976,
+        "raw_values": [
+          1819.5818537423393,
+          2048.5196094951198,
+          1882.6585257575061,
+          1734.103457103758,
+          1753.02481765253
+        ]
+      },
+      "memory_gb": {
+        "config_name": "B_Full_INT4",
+        "metric": "memory_gb",
+        "mean": 5.874716063860104,
+        "std": 0.05092869745984601,
+        "ci_lower": 5.8040156974718595,
+        "ci_upper": 5.945416430248349,
+        "raw_values": [
+          5.87513187041968,
+          5.916673248989389,
+          5.9152495731330115,
+          5.777907716410306,
+          5.888617910348137
+        ]
+      },
+      "output_quality": {
+        "config_name": "B_Full_INT4",
+        "metric": "output_quality",
+        "mean": 0.4721321470131653,
+        "std": 0.02610030561006624,
+        "ci_lower": 0.43589911413554777,
+        "ci_upper": 0.5083651798907828,
+        "raw_values": [
+          0.4956908956922408,
+          0.4641567077221158,
+          0.5051690278498907,
+          0.4638549953192594,
+          0.43178910848231966
+        ]
+      }
+    },
+    "C_VLM_Aware_Hybrid": {
+      "speed_tps": {
+        "config_name": "C_VLM_Aware_Hybrid",
+        "metric": "speed_tps",
+        "mean": 124.33164374626354,
+        "std": 4.235191077322642,
+        "ci_lower": 118.45225597815862,
+        "ci_upper": 130.21103151436847,
+        "raw_values": [
+          129.07699907107863,
+          126.50817744699859,
+          123.09736417338277,
+          126.21703686369176,
+          116.75864117616601
+        ]
+      },
+      "latency_ms": {
+        "config_name": "C_VLM_Aware_Hybrid",
+        "metric": "latency_ms",
+        "mean": 2117.687759443421,
+        "std": 108.17045726517362,
+        "ci_lower": 1967.5230911429715,
+        "ci_upper": 2267.8524277438705,
+        "raw_values": [
+          2090.964496754051,
+          2309.495990881705,
+          2151.174047313983,
+          2009.3714817808598,
+          2027.4327804865059
+        ]
+      },
+      "memory_gb": {
+        "config_name": "C_VLM_Aware_Hybrid",
+        "metric": "memory_gb",
+        "mean": 8.305633055802216,
+        "std": 0.07200264123633406,
+        "ci_lower": 8.20567736539125,
+        "ci_upper": 8.405588746213184,
+        "raw_values": [
+          8.306220920248512,
+          8.364951834778102,
+          8.362939051670809,
+          8.168766081821467,
+          8.325287390492193
+        ]
+      },
+      "output_quality": {
+        "config_name": "C_VLM_Aware_Hybrid",
+        "metric": "output_quality",
+        "mean": 0.9899601623047388,
+        "std": 0.014338658744883517,
+        "ci_lower": 0.9700549128610721,
+        "ci_upper": 1.0098654117484056,
+        "raw_values": [
+          1.0,
+          0.9941567077221157,
+          1.0,
+          0.9938549953192594,
+          0.9617891084823196
+        ]
+      }
+    },
+    "D_VLM_Aware_Optimal": {
+      "speed_tps": {
+        "config_name": "D_VLM_Aware_Optimal",
+        "metric": "speed_tps",
+        "mean": 153.90549499530275,
+        "std": 5.324240211491329,
+        "ci_lower": 146.51426465825654,
+        "ci_upper": 161.29672533234896,
+        "raw_values": [
+          159.87108454649885,
+          156.64170879051252,
+          152.35382924653834,
+          156.27570348578394,
+          144.3851489071801
+        ]
+      },
+      "latency_ms": {
+        "config_name": "D_VLM_Aware_Optimal",
+        "metric": "latency_ms",
+        "mean": 1851.1281862161027,
+        "std": 87.56656064323579,
+        "ci_lower": 1729.5663118776436,
+        "ci_upper": 1972.6900605545618,
+        "raw_values": [
+          1829.4950688008987,
+          2006.401516428047,
+          1878.2361335398912,
+          1763.4435804892676,
+          1778.0646318224096
+        ]
+      },
+      "memory_gb": {
+        "config_name": "D_VLM_Aware_Optimal",
+        "metric": "memory_gb",
+        "mean": 6.786309935838398,
+        "std": 0.05883142637602895,
+        "ci_lower": 6.704638822941633,
+        "ci_upper": 6.867981048735163,
+        "raw_values": [
+          6.786790264105492,
+          6.834777718660157,
+          6.833133127584686,
+          6.674479603439492,
+          6.802368965402159
+        ]
+      },
+      "output_quality": {
+        "config_name": "D_VLM_Aware_Optimal",
+        "metric": "output_quality",
+        "mean": 0.9839601623047389,
+        "std": 0.017604426607087015,
+        "ci_lower": 0.9595213002632086,
+        "ci_upper": 1.0083990243462693,
+        "raw_values": [
+          1.0,
+          0.9841567077221157,
+          1.0,
+          0.9838549953192594,
+          0.9517891084823196
+        ]
+      }
+    }
+  },
+  "significance_tests": [
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "A_FP16_Baseline",
+      "metric": "speed_tps",
+      "t_statistic": 21.812508091718076,
+      "p_value": 2.058257126543019e-08,
+      "cohens_d": 15.42377238634029,
+      "is_significant": true,
+      "significance_level": "***"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "A_FP16_Baseline",
+      "metric": "latency_ms",
+      "t_statistic": -12.107315816343512,
+      "p_value": 2.0031757414584995e-06,
+      "cohens_d": -8.561165115703638,
+      "is_significant": true,
+      "significance_level": "***"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "A_FP16_Baseline",
+      "metric": "memory_gb",
+      "t_statistic": -128.82955150796565,
+      "p_value": 1.4734677456076778e-14,
+      "cohens_d": -91.09624948850411,
+      "is_significant": true,
+      "significance_level": "***"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "B_Full_INT4",
+      "metric": "speed_tps",
+      "t_statistic": 3.6327889854284265,
+      "p_value": 0.006658090472428131,
+      "cohens_d": 2.568769726216239,
+      "is_significant": true,
+      "significance_level": "**"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "B_Full_INT4",
+      "metric": "latency_ms",
+      "t_statistic": 0.04958433445904367,
+      "p_value": 0.9616692420495286,
+      "cohens_d": 0.03506141913661158,
+      "is_significant": false,
+      "significance_level": "n.s."
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "B_Full_INT4",
+      "metric": "memory_gb",
+      "t_statistic": 23.43036308614542,
+      "p_value": 1.1704803836393924e-08,
+      "cohens_d": 16.56776862387639,
+      "is_significant": true,
+      "significance_level": "***"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "C_VLM_Aware_Hybrid",
+      "metric": "speed_tps",
+      "t_statistic": 8.69402064676909,
+      "p_value": 2.3879622457742254e-05,
+      "cohens_d": 6.147600955106277,
+      "is_significant": true,
+      "significance_level": "***"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "C_VLM_Aware_Hybrid",
+      "metric": "latency_ms",
+      "t_statistic": -3.8306588742805183,
+      "p_value": 0.005013221807848247,
+      "cohens_d": -2.708684866416181,
+      "is_significant": true,
+      "significance_level": "**"
+    },
+    {
+      "config1": "D_VLM_Aware_Optimal",
+      "config2": "C_VLM_Aware_Hybrid",
+      "metric": "memory_gb",
+      "t_statistic": -32.680196252658476,
+      "p_value": 8.380546306078495e-10,
+      "cohens_d": -23.10838838076201,
+      "is_significant": true,
+      "significance_level": "***"
+    }
+  ],
+  "summary": {
+    "speedup": 1.7801228848197084,
+    "latency_reduction_percent": 37.326092682185276,
+    "memory_reduction_percent": 60.11904761904761
+  }
+}

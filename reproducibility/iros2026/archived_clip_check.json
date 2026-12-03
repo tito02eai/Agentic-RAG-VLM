@@ -1,0 +1,260 @@
+{
+  "scope": "YAM archived-image encoder and retrieval check; same-source queries",
+  "model": "openai/clip-vit-large-patch14@sha256:a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+  "new_encoder_inference": false,
+  "bank_entries": 10,
+  "cases": [
+    {
+      "image": "yam_observed_clip_sources/single_seed_10/initial.png",
+      "image_sha256": "2f2687e448435be25620636336c96cc61b9b8774f5bec8c0e612d2b36c8fdf0a",
+      "embedding_shape": [
+        768
+      ],
+      "cosine_to_archived": null,
+      "retrieval": {
+        "target": "observed_single_seed_10",
+        "selected_card_id": "observed_single_seed_10",
+        "strategy": {
+          "synergy": "power",
+          "force_n": 12.0,
+          "aperture_m": 0.075,
+          "approach": "top",
+          "base_force_n": 12.0,
+          "approach_height_delta_m": 0.0,
+          "velocity_scale": 1.0
+        },
+        "ranked_cards": [
+          {
+            "card_id": "observed_single_seed_10",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 1.0,
+            "unpenalized_score": 1.0,
+            "final_score": 1.0,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_10",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "6a369fce31f3f8261fe528adb2077bfec65a4013fbd0dff4be64a8218fd8eed7",
+              "image_sha256": "2f2687e448435be25620636336c96cc61b9b8774f5bec8c0e612d2b36c8fdf0a",
+              "observation_image": "yam_observed_clip_sources/single_seed_10/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_10/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          },
+          {
+            "card_id": "observed_single_seed_16",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 0.9961601951942213,
+            "unpenalized_score": 0.9984640780776886,
+            "final_score": 0.9984640780776886,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_16",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "86e8aeb62765497804dc2c5b6cdccbbbdf9322e73f4161dfb0b7e0a8c284b542",
+              "image_sha256": "1c64167aad657817a73ba5ca42eee84f6b0d392618d4a800b0b5c13c71cfb65b",
+              "observation_image": "yam_observed_clip_sources/single_seed_16/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_16/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          },
+          {
+            "card_id": "observed_single_seed_14",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 0.9960396334082782,
+            "unpenalized_score": 0.9984158533633114,
+            "final_score": 0.9984158533633114,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_14",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "89c8901fae2c8a2c7ed8e071c8fac2322fa679d83c6af462a78091e51d777306",
+              "image_sha256": "31eb892f6ae1e2001cdb0c89e08545ccfdbbfcf422c9342c09dfe21a87677937",
+              "observation_image": "yam_observed_clip_sources/single_seed_14/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_14/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          }
+        ],
+        "retrieval_enabled": true,
+        "stages": {
+          "store": 10,
+          "category_matches": 10,
+          "category_top30": 10,
+          "affordance_rejected": [],
+          "visual_ranked": 10,
+          "negative_examples": []
+        },
+        "visual_feature_space": "openai/clip-vit-large-patch14@sha256:a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+      }
+    },
+    {
+      "image": "yam_observed_clip_sources/single_seed_11/initial.png",
+      "image_sha256": "e7fa304d4395d2ec13ccfac7f6d4f38337f66b29903bb938f995c26c0bdaf3ae",
+      "embedding_shape": [
+        768
+      ],
+      "cosine_to_archived": null,
+      "retrieval": {
+        "target": "observed_single_seed_11",
+        "selected_card_id": "observed_single_seed_11",
+        "strategy": {
+          "synergy": "power",
+          "force_n": 12.0,
+          "aperture_m": 0.075,
+          "approach": "top",
+          "base_force_n": 12.0,
+          "approach_height_delta_m": 0.0,
+          "velocity_scale": 1.0
+        },
+        "ranked_cards": [
+          {
+            "card_id": "observed_single_seed_11",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 1.0,
+            "unpenalized_score": 1.0,
+            "final_score": 1.0,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_11",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "479c1be8f887726536343f111145da79edd2a36a9d46d8cd9653f1ae056497a7",
+              "image_sha256": "e7fa304d4395d2ec13ccfac7f6d4f38337f66b29903bb938f995c26c0bdaf3ae",
+              "observation_image": "yam_observed_clip_sources/single_seed_11/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_11/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          },
+          {
+            "card_id": "observed_single_seed_16",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 0.9931368832672918,
+            "unpenalized_score": 0.9972547533069168,
+            "final_score": 0.9972547533069168,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_16",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "86e8aeb62765497804dc2c5b6cdccbbbdf9322e73f4161dfb0b7e0a8c284b542",
+              "image_sha256": "1c64167aad657817a73ba5ca42eee84f6b0d392618d4a800b0b5c13c71cfb65b",
+              "observation_image": "yam_observed_clip_sources/single_seed_16/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_16/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          },
+          {
+            "card_id": "observed_single_seed_14",
+            "category_score": 1.0,
+            "affordance_score": 1.0,
+            "visual_score": 0.9923801720581115,
+            "unpenalized_score": 0.9969520688232447,
+            "final_score": 0.9969520688232447,
+            "outcome": 1,
+            "negative_example": false,
+            "strategy": {
+              "synergy": "power",
+              "force_n": 12.0,
+              "aperture_m": 0.075,
+              "approach": "top",
+              "base_force_n": 12.0,
+              "approach_height_delta_m": 0.0,
+              "velocity_scale": 1.0
+            },
+            "provenance": {
+              "domain": "mjlab_yam_top_grasp_v1",
+              "source_episode": "single_seed_14",
+              "evidence_kind": "mujoco_contact_dynamics",
+              "source_result_sha256": "89c8901fae2c8a2c7ed8e071c8fac2322fa679d83c6af462a78091e51d777306",
+              "image_sha256": "31eb892f6ae1e2001cdb0c89e08545ccfdbbfcf422c9342c09dfe21a87677937",
+              "observation_image": "yam_observed_clip_sources/single_seed_14/initial.png",
+              "source_result_path": "yam_observed_clip_sources/single_seed_14/result.json",
+              "label_scope": "verified_complete_grasp_place",
+              "force_semantics": "simulated actuator force cap; not calibrated fingertip force",
+              "original_paper_experience": false
+            }
+          }
+        ],
+        "retrieval_enabled": true,
+        "stages": {
+          "store": 10,
+          "category_matches": 10,
+          "category_top30": 10,
+          "affordance_rejected": [],
+          "visual_ranked": 10,
+          "negative_examples": []
+        },
+        "visual_feature_space": "openai/clip-vit-large-patch14@sha256:a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb"
+      }
+    }
+  ]
+}

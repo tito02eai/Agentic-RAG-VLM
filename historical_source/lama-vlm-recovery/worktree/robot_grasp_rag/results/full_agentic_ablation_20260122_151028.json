@@ -1,0 +1,31 @@
+{
+  "timestamp": "20260122_151028",
+  "n_scenarios": 50,
+  "experiments": [
+    {
+      "config": "A. Baseline",
+      "success_rate": 0.34,
+      "avg_retries": 0.0
+    },
+    {
+      "config": "B. + Reflection",
+      "success_rate": 0.14,
+      "avg_retries": 0.0
+    },
+    {
+      "config": "C. + Retry",
+      "success_rate": 0.22,
+      "avg_retries": 0.84
+    },
+    {
+      "config": "D. + HAA-RAG",
+      "success_rate": 0.32,
+      "avg_retries": 0.82
+    },
+    {
+      "config": "E. Full Agentic",
+      "success_rate": 0.18,
+      "avg_retries": 0.7
+    }
+  ]
+}

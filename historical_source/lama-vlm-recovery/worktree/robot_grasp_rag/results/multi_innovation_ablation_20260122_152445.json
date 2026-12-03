@@ -1,0 +1,83 @@
+{
+  "multimodal": {
+    "Text Only": {
+      "p_at_1": 0.4899071171108955,
+      "mrr": 0.4910025187657782,
+      "ndcg_at_5": 0.4903413641036565
+    },
+    "Image Only": {
+      "p_at_1": 0.5380963564052506,
+      "mrr": 0.5388346050380449,
+      "ndcg_at_5": 0.5387230081758572
+    },
+    "Text + Image": {
+      "p_at_1": 0.7079132408627337,
+      "mrr": 0.6868311781993439,
+      "ndcg_at_5": 0.6681990568042397
+    },
+    "Text + Image + Depth": {
+      "p_at_1": 0.83710966152624,
+      "mrr": 0.8042093712234457,
+      "ndcg_at_5": 0.7898410985855786
+    },
+    "Full (Early Fusion)": {
+      "p_at_1": 0.7836983948787862,
+      "mrr": 0.7563991476994927,
+      "ndcg_at_5": 0.7467612577462814
+    },
+    "Full (Late Fusion)": {
+      "p_at_1": 0.8323764144971619,
+      "mrr": 0.7978071564890441,
+      "ndcg_at_5": 0.7987593968886345
+    },
+    "Full (Adaptive)": {
+      "p_at_1": 0.8744292995030918,
+      "mrr": 0.8324810129440311,
+      "ndcg_at_5": 0.820636356363916
+    }
+  },
+  "scene_graph": {
+    "Baseline (无场景图)": {
+      "success_rate": 0.47,
+      "collision_avoid_rate": 0.52,
+      "constraint_satisfaction": 0.0
+    },
+    "+ Scene Graph": {
+      "success_rate": 0.65,
+      "collision_avoid_rate": 0.79,
+      "constraint_satisfaction": 0.0
+    },
+    "+ Constraint Analysis": {
+      "success_rate": 0.72,
+      "collision_avoid_rate": 0.93,
+      "constraint_satisfaction": 0.72
+    }
+  },
+  "unified": {
+    "A. Baseline": {
+      "success_rate": 0.36,
+      "avg_attempts": 1.0,
+      "retrieval_precision": 0.4911214321833979
+    },
+    "B. + HAA-RAG": {
+      "success_rate": 0.6,
+      "avg_attempts": 1.0,
+      "retrieval_precision": 0.6821982839834273
+    },
+    "C. + Multi-Modal": {
+      "success_rate": 0.54,
+      "avg_attempts": 1.0,
+      "retrieval_precision": 0.7708301631439001
+    },
+    "D. + Scene Graph": {
+      "success_rate": 0.56,
+      "avg_attempts": 1.0,
+      "retrieval_precision": 0.7989270903975426
+    },
+    "E. + Agentic Pipeline": {
+      "success_rate": 0.72,
+      "avg_attempts": 1.44,
+      "retrieval_precision": 0.8073508499468265
+    }
+  }
+}

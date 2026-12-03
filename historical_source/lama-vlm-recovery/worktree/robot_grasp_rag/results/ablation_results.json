@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-01-22T15:50:06.851096",
+  "experiment": "simulation_ablation",
+  "results": {
+    "Heuristic": {
+      "settings": {
+        "use_rag": false,
+        "use_agentic": false,
+        "use_retry": false
+      },
+      "easy_sr": 0.5,
+      "medium_sr": 0.9,
+      "hard_sr": 0.8,
+      "overall_sr": 0.7333333333333333
+    },
+    "RAG-Only": {
+      "settings": {
+        "use_rag": true,
+        "use_agentic": false,
+        "use_retry": false
+      },
+      "easy_sr": 0.8,
+      "medium_sr": 0.8,
+      "hard_sr": 0.8,
+      "overall_sr": 0.8
+    },
+    "RAG+Agentic": {
+      "settings": {
+        "use_rag": true,
+        "use_agentic": true,
+        "use_retry": false
+      },
+      "easy_sr": 0.8,
+      "medium_sr": 0.9,
+      "hard_sr": 0.7,
+      "overall_sr": 0.8
+    },
+    "Full-System": {
+      "settings": {
+        "use_rag": true,
+        "use_agentic": true,
+        "use_retry": true
+      },
+      "easy_sr": 1.0,
+      "medium_sr": 0.8,
+      "hard_sr": 0.9,
+      "overall_sr": 0.9
+    }
+  }
+}

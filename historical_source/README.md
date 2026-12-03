@@ -27,3 +27,7 @@ The archived per-trial data support recalculation of the seven Table II configur
 The main repository contains the current implementation. The [historical results index](../results/iros2026) maps the saved JSON files to the associated experiments. The historical code and results were archived as retrieved. No new experiment runs were used for this archive.
 
 Read the [IROS 2026 paper](https://arxiv.org/abs/2606.31200).
+
+## Supplemental materials
+
+See the [LAMA-VLM supplemental archive](lama-vlm-recovery/) for the recovered working tree, prototype Chroma databases and separately labelled experiment batches. The [IROS verification directory](../reproducibility/iros2026/) contains the checks against this historical snapshot.

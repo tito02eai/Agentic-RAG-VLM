@@ -1,0 +1,834 @@
+[Info] [carb] Logging to file: LOCAL_PATH/miniconda3/envs/isaaclab/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim Python/5.1/kit_20260312_130407.log
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: .conda] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/.conda' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/.conda/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: .git] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/.git' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/.git/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: .history] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/.history' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/.history/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: .venv] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/.venv' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/.venv/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: .vscode] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/.vscode' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/.vscode/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: cookbooks] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/cookbooks' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/cookbooks/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: docker] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/docker' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/docker/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: ieeeconf] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/ieeeconf' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/ieeeconf/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: evaluation] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/evaluation' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/evaluation/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: models] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/models' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/models/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: paper] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/paper' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/paper/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: qwen-vl-finetune] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/qwen-vl-finetune' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/qwen-vl-finetune/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: quantization] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/quantization' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/quantization/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: qwen-vl-utils] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/qwen-vl-utils' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/qwen-vl-utils/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: r[grasp_results_1773216842.json](http:] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/r[grasp_results_1773216842.json](http:' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/r[grasp_results_1773216842.json](http:/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: results] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/results' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/results/config'
+2026-03-12T05:04:07Z [9ms] [Warning] [omni.ext.plugin] [ext: robot_grasp_rag] Extensions config 'extension.toml' doesn't exist 'LOCAL_PATH/ct/Agentic-RAG-VLM/robot_grasp_rag' or 'LOCAL_PATH/ct/Agentic-RAG-VLM/robot_grasp_rag/config'
+[0.033s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.090s] [ext: omni.metrics.core-0.0.3] startup
+[0.090s] [ext: omni.client.lib-1.1.0] startup
+[0.098s] [ext: omni.blobkey-1.1.2] startup
+[0.098s] [ext: omni.stats-1.0.1] startup
+[0.099s] [ext: omni.datastore-0.0.0] startup
+[0.102s] [ext: omni.client-1.3.0] startup
+[0.105s] [ext: omni.ujitso.default-1.0.0] startup
+[0.106s] [ext: omni.hsscclient-1.1.2] startup
+[0.108s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[0.110s] [ext: omni.assets.plugins-0.0.0] startup
+[0.111s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.115s] [ext: carb.windowing.plugins-1.0.0] startup
+[0.119s] [ext: omni.kit.renderer.init-0.0.0] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.126.09    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32607   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | f5bdf0bb.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 6.8.0-101-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101004 (1.21.1.4)
+| Processor: Intel(R) Core(TM) i7-14700KF
+| Cores: 20 | Logical Cores: 28
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 64085 | Free Memory: 56643
+| Total Page/Swap (MB): 3905 | Free Page/Swap: 3905
+|---------------------------------------------------------------------------------------------|
+2026-03-12T05:04:07Z [489ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-03-12T05:04:07Z [501ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+[0.620s] [ext: omni.materialx.libs-1.0.7] startup
+[0.625s] [ext: omni.kit.telemetry-0.5.2] startup
+[0.637s] [ext: omni.usd.config-1.0.6] startup
+[0.640s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[0.640s] [ext: omni.usd.libs-1.0.1] startup
+[0.693s] [ext: omni.kit.loop-isaac-1.3.7] startup
+[0.694s] [ext: omni.kit.test-2.0.1] startup
+[0.727s] [ext: omni.mdl-56.0.3] startup
+[0.782s] [ext: omni.iray.libs-0.0.0] startup
+[0.787s] [ext: omni.mdl.neuraylib-0.2.12] startup
+[0.789s] [ext: omni.kit.usd.mdl-1.1.5] startup
+[0.852s] [ext: omni.kit.pipapi-0.0.0] startup
+[0.852s] [ext: omni.appwindow-1.1.10] startup
+[0.853s] [ext: omni.kit.renderer.core-1.1.0] startup
+[0.987s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[0.988s] [ext: omni.kit.renderer.imgui-2.0.5] startup
+[1.092s] [ext: omni.ui-2.27.1] startup
+[1.098s] [ext: omni.kit.mainwindow-1.0.3] startup
+[1.099s] [ext: carb.audio-0.1.0] startup
+[1.101s] [ext: omni.uiaudio-1.0.0] startup
+[1.101s] [ext: omni.kit.uiapp-0.0.0] startup
+[1.101s] [ext: omni.usd.schema.metrics.assembler-107.3.1] startup
+[1.102s] [ext: omni.usd.schema.physx-107.3.26] startup
+[1.121s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[1.123s] [ext: omni.usd.schema.audio-0.0.0] startup
+[1.125s] [ext: omni.usd.schema.anim-0.0.0] startup
+[1.136s] [ext: omni.usd.schema.flow-107.1.1] startup
+[1.136s] [ext: omni.usd_resolver-1.0.0] startup
+[1.139s] [ext: omni.usd.core-1.5.3] startup
+[1.140s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[1.153s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[1.155s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[1.157s] [ext: omni.usd.schema.omni_lens_distortion-0.0.0] startup
+[1.157s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[1.160s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[1.163s] [ext: omni.graph.exec-0.9.6] startup
+[1.163s] [ext: omni.kit.widget.nucleus_connector-2.0.1] startup
+[1.164s] [ext: omni.kit.usd_undo-0.1.8] startup
+[1.164s] [ext: omni.kit.exec.core-0.13.4] startup
+[1.165s] [ext: omni.kit.actions.core-1.0.0] startup
+[1.166s] [ext: omni.resourcemonitor-107.0.1] startup
+[1.168s] [ext: omni.activity.core-1.0.3] startup
+[1.168s] [ext: omni.timeline-1.0.14] startup
+[1.170s] [ext: omni.kit.commands-1.4.10] startup
+[1.171s] [ext: usdrt.scenegraph-7.6.1] startup
+[1.192s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[1.193s] [ext: omni.hydra.usdrt_delegate-7.5.1] startup
+[1.197s] [ext: omni.hydra.scene_delegate-0.3.4] startup
+[1.200s] [ext: omni.usd-1.13.10] startup
+[1.213s] [ext: omni.inspect-1.0.2] startup
+[1.213s] [ext: omni.kit.notification_manager-1.0.10] startup
+[1.214s] [ext: omni.graph.core-2.184.5] startup
+[1.216s] [ext: isaacsim.core.deprecation_manager-0.2.7] startup
+[1.216s] [ext: omni.anim.graph.schema-107.3.3] startup
+[1.220s] [ext: omni.usd.schema.isaac-3.0.5] startup
+[1.220s] [ext: omni.anim.navigation.schema-107.3.3] startup
+[1.221s] [ext: omni.kit.asset_converter-5.0.17] startup
+[1.228s] [ext: isaacsim.robot.schema-3.6.0] startup
+[1.233s] [ext: omni.usd.schema.render_settings.rtx-0.0.0] startup
+[1.233s] [ext: omni.kit.menu.core-1.1.2] startup
+[1.234s] [ext: omni.kit.widget.path_field-2.0.11] startup
+[1.234s] [ext: omni.kit.widget.context_menu-1.2.5] startup
+[1.235s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[1.235s] [ext: omni.kit.clipboard-1.0.5] startup
+[1.236s] [ext: omni.kit.numpy.common-0.1.3] startup
+[1.237s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[1.238s] [ext: omni.kit.helper.file_utils-0.1.9] startup
+[1.239s] [ext: omni.ui.scene-1.11.5] startup
+[1.242s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[1.242s] [ext: omni.kit.widget.filebrowser-2.12.3] startup
+[1.245s] [ext: omni.kit.usd.layers-2.2.11] startup
+[1.249s] [ext: omni.kit.window.filepicker-2.13.4] startup
+[1.257s] [ext: omni.kit.hotkeys.core-1.3.10] startup
+[1.258s] [ext: omni.kit.context_menu-1.8.6] startup
+[1.259s] [ext: omni.kit.property.adapter.core-1.0.2] startup
+[1.261s] [ext: omni.kit.window.file_exporter-1.0.33] startup
+[1.262s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[1.262s] [ext: omni.kit.widget.filter-1.1.4] startup
+[1.263s] [ext: omni.kit.widget.graph-2.0.0] startup
+[1.266s] [ext: omni.kit.widget.stage-3.1.4] startup
+[1.271s] [ext: omni.kit.property.adapter.usd-1.0.2] startup
+[1.272s] [ext: omni.kit.property.adapter.fabric-1.0.3] startup
+[1.273s] [ext: omni.kit.graph.delegate.default-1.2.3] startup
+[1.273s] [ext: omni.kit.window.file_importer-1.1.18] startup
+[1.273s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[1.274s] [ext: omni.kit.menu.utils-2.0.5] startup
+[1.276s] [ext: omni.kit.window.file-2.0.5] startup
+[1.278s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[1.278s] [ext: omni.kit.window.drop_support-1.0.5] startup
+[1.278s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[1.278s] [ext: omni.kit.window.property-1.12.1] startup
+[1.280s] [ext: omni.kit.window.content_browser-3.1.3] startup
+[1.286s] [ext: isaacsim.core.version-2.0.6] startup
+[1.287s] [ext: omni.kit.property.usd-4.5.12] startup
+[1.293s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[1.294s] [ext: omni.kit.material.library-2.0.7] startup
+[1.297s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[1.297s] [ext: omni.kvdb-107.3.26] startup
+[1.298s] [ext: omni.usdphysics-107.3.26] startup
+[1.299s] [ext: omni.physx.foundation-107.3.26] startup
+[1.300s] [ext: omni.localcache-107.3.26] startup
+[1.301s] [ext: omni.convexdecomposition-107.3.26] startup
+[1.303s] [ext: omni.physics-107.3.26] startup
+[1.304s] [ext: omni.physx.cooking-107.3.26] startup
+[1.306s] [ext: omni.physics.stageupdate-107.3.26] startup
+[1.307s] [ext: omni.physx-107.3.26] startup
+[1.313s] [ext: omni.index.libs-380600.8087.0] startup
+[1.313s] [ext: omni.physics.physx-107.3.26] startup
+2026-03-12T05:04:08Z [1,304ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+[1.314s] [ext: omni.index-1.0.1] startup
+[1.314s] [ext: omni.volume-0.5.2] startup
+[1.316s] [ext: omni.ujitso.client-0.0.0] startup
+[1.316s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[1.317s] [ext: omni.kit.widget.searchable_combobox-1.0.6] startup
+[1.317s] [ext: omni.hydra.rtx-1.0.0] startup
+2026-03-12T05:04:08Z [1,317ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+[1.337s] [ext: omni.kit.widget.settings-1.2.6] startup
+[1.338s] [ext: omni.kit.hydra_texture-1.4.6] startup
+[1.341s] [ext: omni.graph.tools-1.79.2] startup
+[1.354s] [ext: omni.kit.window.preferences-1.8.0] startup
+[1.356s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[1.357s] [ext: omni.graph-1.141.2] startup
+[1.380s] [ext: omni.kit.window.material_graph-1.9.1] startup
+[1.386s] [ext: omni.isaac.dynamic_control-2.0.7] startup
+2026-03-12T05:04:08Z [1,379ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+[1.389s] [ext: isaacsim.storage.native-1.5.1] startup
+[1.391s] [ext: omni.graph.scriptnode-1.50.0] startup
+[1.392s] [ext: omni.hydra.engine.stats-1.0.3] startup
+[1.395s] [ext: omni.kit.viewport.legacy_gizmos-1.0.19] startup
+[1.396s] [ext: omni.kit.raycast.query-1.1.0] startup
+[1.400s] [ext: omni.graph.action_core-1.1.7] startup
+[1.401s] [ext: omni.kit.viewport.scene_camera_model-1.0.6] startup
+[1.404s] [ext: omni.graph.image.core-0.6.1] startup
+[1.405s] [ext: omni.kit.widget.viewport-107.1.3] startup
+[1.411s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[1.412s] [ext: omni.usd.metrics.assembler-107.3.1] startup
+[1.414s] [ext: omni.kit.viewport.window-107.2.0] startup
+[1.425s] [ext: omni.kit.viewport.menubar.core-107.2.1] startup
+[1.433s] [ext: omni.graph.image.nodes-1.3.1] startup
+[1.433s] [ext: omni.usd.metrics.assembler.physics-107.3.26] startup
+[1.435s] [ext: omni.warp.core-1.8.2] startup
+[1.557s] [ext: omni.kit.viewport.utility-1.1.2] startup
+[1.558s] [ext: omni.physics.tensors-107.3.26] startup
+[1.562s] [ext: omni.syntheticdata-0.6.13] startup
+[1.576s] [ext: isaacsim.test.docstring-1.1.0] startup
+[1.581s] [ext: isaacsim.core.utils-3.5.1] startup
+[1.584s] [ext: omni.physx.tensors-107.3.26] startup
+[1.617s] [ext: omni.graph.nodes-1.170.10] startup
+[1.623s] [ext: omni.graph.action_nodes-1.50.4] startup
+[1.625s] [ext: omni.kit.primitive.mesh-1.0.17] startup
+[1.628s] [ext: isaacsim.core.simulation_manager-1.4.4] startup
+[2.497s] [ext: omni.graph.ui_nodes-1.50.5] startup
+[2.500s] [ext: omni.graph.action-1.130.0] startup
+[2.500s] [ext: omni.kit.stage_templates-2.0.0] startup
+2026-03-12T05:04:09Z [2,492ms] [Error] [omni.kit.stage_templates.new_stage] Failed to create directory LOCAL_PATH/Documents/Kit/apps/Isaac-Sim Python/scripts/new_stage
+[2.503s] [ext: isaacsim.core.prims-0.6.1] startup
+[2.521s] [ext: omni.warp-1.8.2] startup
+[2.525s] [ext: omni.videoencoding-0.1.2] startup
+[2.528s] [ext: isaacsim.core.api-4.8.0] startup
+[2.537s] [ext: isaacsim.core.experimental.utils-0.3.0] startup
+[2.540s] [ext: omni.replicator.core-1.12.27] startup
+2026-03-12T05:04:09Z [2,541ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-03-12T05:04:09Z [2,654ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-03-12T05:04:09Z [2,654ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-03-12T05:04:09Z [2,654ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[2.666s] [ext: isaacsim.core.experimental.prims-0.8.1] startup
+[2.696s] [ext: omni.kit.window.extensions-1.4.27] startup
+[2.703s] [ext: isaacsim.core.experimental.objects-0.4.0] startup
+[2.707s] [ext: omni.ui_query-1.1.8] startup
+[2.709s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[2.710s] [ext: isaacsim.robot.surface_gripper-3.3.1] startup
+[2.713s] [ext: omni.kit.ui_test-1.3.7] startup
+[2.715s] [ext: omni.graph.visualization.nodes-2.1.3] startup
+[2.723s] [ext: isaacsim.robot_motion.lula-4.0.8] startup
+[2.729s] [ext: isaacsim.core.nodes-3.4.3] startup
+[2.742s] [ext: isaacsim.gui.components-1.2.1] startup
+[2.753s] [ext: isaacsim.robot_motion.motion_generation-8.0.26] startup
+[2.767s] [ext: isaacsim.robot.manipulators-3.3.6] startup
+[2.775s] [ext: isaacsim.core.experimental.materials-0.4.0] startup
+[2.796s] [ext: isaacsim.robot.manipulators.examples-1.1.2] startup
+[2.800s] [ext: isaacsim.cortex.framework-1.0.12] startup
+[2.804s] [ext: isaacsim.cortex.behaviors-2.0.14] startup
+[2.809s] [ext: omni.isaac.cortex.sample_behaviors-2.0.5] startup
+2026-03-12T05:04:09Z [2,803ms] [Warning] [omni.isaac.cortex] omni.isaac.cortex has been deprecated in favor of isaacsim.cortex.framework. Please update your code accordingly.
+2026-03-12T05:04:09Z [2,803ms] [Warning] [omni.isaac.cortex.sample_behaviors] omni.isaac.cortex.sample_behaviors has been deprecated in favor of isaacsim.cortex.behaviors. Please update your code accordingly.
+[2.814s] [ext: omni.kit.widget.zoombar-1.0.6] startup
+[2.818s] [ext: isaacsim.gui.content_browser-0.1.11] startup
+[2.838s] [ext: omni.kit.browser.core-2.3.13] startup
+[2.892s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[2.896s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[2.918s] [ext: omni.kit.usd.collect-2.4.5] startup
+[2.932s] [ext: omni.kit.browser.folder.core-1.10.9] startup
+[2.956s] [ext: omni.kit.window.stage-2.6.1] startup
+[2.998s] [ext: omni.kit.usdz_export-1.0.9] startup
+[3.007s] [ext: omni.kit.tool.collect-2.2.18] startup
+[3.020s] [ext: omni.kit.menu.stage-1.2.7] startup
+[3.023s] [ext: omni.kit.tool.asset_importer-4.3.2] startup
+[3.060s] [ext: isaacsim.robot.wheeled_robots-4.0.24] startup
+[3.107s] [ext: isaacsim.examples.browser-0.2.1] startup
+[3.138s] [ext: isaacsim.asset.importer.urdf-2.4.30] startup
+[3.225s] [ext: omni.isaac.wheeled_robots-3.0.7] startup
+2026-03-12T05:04:10Z [3,216ms] [Warning] [omni.isaac.wheeled_robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,217ms] [Warning] [omni.isaac.wheeled_robots.controllers] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,217ms] [Warning] [omni.isaac.wheeled_robots.controllers.ackermann_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,217ms] [Warning] [omni.isaac.wheeled_robots.controllers.differential_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,217ms] [Warning] [omni.isaac.wheeled_robots.controllers.holonomic_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,218ms] [Warning] [omni.isaac.wheeled_robots.controllers.quintic_path_planner] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,219ms] [Warning] [omni.isaac.wheeled_robots.controllers.stanley_control] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,224ms] [Warning] [omni.isaac.wheeled_robots.controllers.wheel_base_pose_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,225ms] [Warning] [omni.isaac.wheeled_robots.impl] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,226ms] [Warning] [omni.isaac.wheeled_robots.robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,226ms] [Warning] [omni.isaac.wheeled_robots.robots.holonomic_robot_usd_setup] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,226ms] [Warning] [omni.isaac.wheeled_robots.robots.wheeled_robot] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+[3.237s] [ext: isaacsim.simulation_app-2.12.2] startup
+[3.240s] [ext: omni.isaac.franka-1.0.7] startup
+2026-03-12T05:04:10Z [3,231ms] [Warning] [omni.isaac.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,232ms] [Warning] [omni.isaac.franka.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,250ms] [Warning] [omni.isaac.franka.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+[3.260s] [ext: omni.isaac.kit-2.0.6] startup
+2026-03-12T05:04:10Z [3,252ms] [Warning] [omni.isaac.kit] omni.isaac.kit has been deprecated in favor of isaacsim.simulation_app. Please update your code accordingly.
+[3.263s] [ext: omni.kit.selection-0.1.6] startup
+[3.264s] [ext: omni.isaac.lula-4.0.6] startup
+2026-03-12T05:04:10Z [3,254ms] [Warning] [omni.isaac.lula] omni.isaac.lula has been deprecated in favor of isaacsim.robot_motion.lula. Please update your code accordingly.
+[3.264s] [ext: isaacsim.robot_motion.lula_test_widget-1.0.12] startup
+[3.266s] [ext: isaacsim.asset.browser-1.3.23] startup
+[3.314s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[3.317s] [ext: isaacsim.gui.menu-2.4.4] startup
+2026-03-12T05:04:10Z [3,310ms] [Error] [isaacsim.gui.menu.edit_menu.screenshot_page] Failed to create directory LOCAL_PATH/Documents/Kit/shared/screenshots/
+[3.321s] [ext: omni.isaac.manipulators-3.0.7] startup
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators.controllers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators.controllers.pick_place_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators.controllers.stacking_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators.grippers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,313ms] [Warning] [omni.isaac.manipulators.grippers.gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,314ms] [Warning] [omni.isaac.manipulators.grippers.parallel_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,314ms] [Warning] [omni.isaac.manipulators.grippers.surface_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,314ms] [Warning] [omni.isaac.manipulators.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,314ms] [Warning] [omni.isaac.manipulators.manipulators.single_manipulator] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+[3.324s] [ext: omni.isaac.lula_test_widget-1.0.6] startup
+2026-03-12T05:04:10Z [3,316ms] [Warning] [omni.isaac.lula_test_widget] omni.isaac.lula_test_widget has been deprecated in favor of isaacsim.robot_motion.lula_test_widget. Please update your code accordingly.
+[3.326s] [ext: omni.isaac.asset_browser-1.0.6] startup
+2026-03-12T05:04:10Z [3,317ms] [Warning] [omni.isaac.asset_browser] omni.isaac.asset_browser has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[3.328s] [ext: omni.kit.viewport.menubar.display-107.0.3] startup
+[3.332s] [ext: omni.isaac.menu-1.0.6] startup
+2026-03-12T05:04:10Z [3,322ms] [Warning] [omni.isaac.menu] omni.isaac.menu has been deprecated in favor of isaacsim.gui.menu. Please update your code accordingly.
+[3.333s] [ext: omni.isaac.motion_generation-8.0.7] startup
+2026-03-12T05:04:10Z [3,324ms] [Warning] [omni.isaac.motion_generation] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,324ms] [Warning] [omni.isaac.motion_generation.articulation_kinematics_solver] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,324ms] [Warning] [omni.isaac.motion_generation.articulation_motion_policy] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.articulation_trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.kinematics_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.lula] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.lula.kinematics] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.lula.motion_policies] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.lula.path_planners] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,325ms] [Warning] [omni.isaac.motion_generation.lula.trajectory_generator] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,326ms] [Warning] [omni.isaac.motion_generation.motion_policy_controller] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,326ms] [Warning] [omni.isaac.motion_generation.motion_policy_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,326ms] [Warning] [omni.isaac.motion_generation.path_planner_visualizer] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,327ms] [Warning] [omni.isaac.motion_generation.path_planning_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,328ms] [Warning] [omni.isaac.motion_generation.trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,328ms] [Warning] [omni.isaac.motion_generation.world_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+[3.338s] [ext: omni.isaac.assets_check-0.3.13] startup
+2026-03-12T05:04:10Z [3,329ms] [Warning] [omni.isaac.assets_check] omni.isaac.assets_check has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[3.339s] [ext: isaacsim.gui.sensors.icon-2.0.3] startup
+[3.348s] [ext: isaacsim.asset.importer.mjcf-2.5.13] startup
+[3.353s] [ext: omni.sensors.nv.common-3.0.0] startup
+[3.362s] [ext: isaacsim.sensors.physics-0.4.3] startup
+[3.368s] [ext: omni.sensors.net-1.0.0] startup
+[3.372s] [ext: omni.isaac.nucleus-1.0.6] startup
+2026-03-12T05:04:10Z [3,363ms] [Warning] [omni.isaac.nucleus] omni.isaac.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,363ms] [Warning] [omni.isaac.nucleus.nucleus] omni.isaac.nucleus.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+[3.373s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[3.376s] [ext: isaacsim.robot.policy.examples-4.1.11] startup
+[3.378s] [ext: omni.sensors.nv.wpm-3.0.0] startup
+[3.380s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[3.386s] [ext: isaacsim.util.debug_draw-3.1.0] startup
+[3.389s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[3.392s] [ext: omni.sensors.nv.ids-2.0.0] startup
+[3.393s] [ext: isaacsim.core.cloner-1.4.10] startup
+[3.395s] [ext: isaacsim.sensors.physx-2.3.2] startup
+[3.398s] [ext: isaacsim.sensors.rtx-15.8.4] startup
+[3.407s] [ext: isaacsim.sensors.camera-1.3.6] startup
+[3.423s] [ext: omni.isaac.quadruped-3.0.7] startup
+2026-03-12T05:04:10Z [3,415ms] [Warning] [omni.isaac.quadruped] omni.isaac.quadruped has been deprecated in favor of isaacsim.robot.policy.examples. Please update your code accordingly.
+[3.426s] [ext: omni.isaac.cloner-1.0.7] startup
+2026-03-12T05:04:10Z [3,418ms] [Warning] [omni.isaac.cloner] omni.isaac.cloner has been deprecated in favor of isaacsim.core.cloner. Please update your code accordingly.
+[3.429s] [ext: omni.isaac.range_sensor-4.0.6] startup
+2026-03-12T05:04:10Z [3,421ms] [Warning] [omni.isaac.range_sensor] omni.isaac.range_sensor has been deprecated in favor of isaacsim.sensors.physx. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,421ms] [Warning] [omni.isaac.range_sensor.commands] omni.isaac.range_sensor.commands has been deprecated in favor of isaacsim.sensors.physx.commands. Please update your code accordingly.
+[3.431s] [ext: omni.isaac.sensor-13.0.7] startup
+2026-03-12T05:04:10Z [3,422ms] [Warning] [omni.isaac.sensor] omni.isaac.sensor has been deprecated in favor of isaacsim.sensors.camera, isaacsim.sensors.physics, isaacsim.sensors.physx, and isaacsim.sensors.rtx. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,423ms] [Warning] [omni.isaac.sensor.camera] omni.isaac.sensor.camera has been deprecated in favor of isaacsim.sensors.camera.camera. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,425ms] [Warning] [omni.isaac.sensor.camera_view] omni.isaac.sensor.camera_view has been deprecated in favor of isaacsim.sensors.camera.camera_view. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,425ms] [Warning] [omni.isaac.sensor.commands] omni.isaac.sensor.commands has been deprecated in favor of isaacsim.sensors.physics.commands, isaacsim.sensors.physx.commands, and isaacsim.sensors.rtx.commands. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,426ms] [Warning] [omni.isaac.sensor.contact_sensor] omni.isaac.sensor.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.contact_sensor. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,426ms] [Warning] [omni.isaac.sensor.imu_sensor] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.imu_sensor. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,426ms] [Warning] [omni.isaac.sensor.lidar_rtx] omni.isaac.sensor.lidar_rtx has been deprecated in favor of isaacsim.sensors.rtx.lidar_rtx. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,426ms] [Warning] [omni.isaac.sensor.rotating_lidar_physX] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physix.rotating_lidar_physX. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,427ms] [Warning] [omni.isaac.sensor.scripts.samples.contact_sensor] omni.isaac.sensor.scripts.samples.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.contact_sensor. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,427ms] [Warning] [omni.isaac.sensor.scripts.samples.imu_sensor] omni.isaac.sensor.scripts.samples.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.imu_sensor. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,427ms] [Warning] [omni.isaac.sensor.scripts.samples.lightbeam_sensor] omni.isaac.sensor.scripts.samples.lightbeam_sensor has been deprecated in favor of isaacsim.sensors.physx.scripts.samples.lightbeam_sensor. Please update your code accordingly.
+[3.438s] [ext: omni.kit.menu.create-2.0.1] startup
+[3.446s] [ext: omni.kit.widget.toolbar-2.0.1] startup
+[3.450s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[3.453s] [ext: omni.isaac.core-4.0.7] startup
+2026-03-12T05:04:10Z [3,443ms] [Warning] [omni.isaac.core.physics_context.physics_context] omni.isaac.core.physics_context.physics_context has been deprecated in favor of isaacsim.core.api.physics_context.physics_context. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,444ms] [Warning] [omni.isaac.core.simulation_context.simulation_context] omni.isaac.core.simulation_context.simulation_context has been deprecated in favor of isaacsim.core.api.simulation_context.simulation_context. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,444ms] [Warning] [omni.isaac.core.world.world] omni.isaac.core.world.world has been deprecated in favor of isaacsim.core.api.world.world. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,444ms] [Warning] [omni.isaac.core] omni.isaac.core has been deprecated in favor of isaacsim.core.api. Please update your code accordingly.
+[3.454s] [ext: omni.kit.scripting-107.3.2] startup
+[3.458s] [ext: omni.kit.manipulator.tool.snap-1.5.13] startup
+[3.461s] [ext: omni.kit.manipulator.selector-1.1.3] startup
+[3.462s] [ext: isaacsim.app.about-2.0.11] startup
+[3.466s] [ext: isaacsim.replicator.behavior-1.1.16] startup
+[3.467s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[3.468s] [ext: omni.isaac.window.about-2.0.7] startup
+2026-03-12T05:04:10Z [3,459ms] [Warning] [omni.isaac.window.about] omni.isaac.window.about has been deprecated in favor of isaacsim.app.about. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,460ms] [Warning] [omni.isaac.window.about.about] omni.isaac.window.about.about has been deprecated in favor of isaacsim.app.about.about. Please update your code accordingly.
+[3.470s] [ext: omni.fabric.commands-1.1.6] startup
+[3.472s] [ext: omni.kit.manipulator.prim.core-107.0.8] startup
+[3.476s] [ext: omni.kit.property.audio-1.0.16] startup
+[3.477s] [ext: omni.kit.property.camera-1.0.10] startup
+[3.478s] [ext: omni.kit.property.geometry-2.0.4] startup
+[3.481s] [ext: omni.hydra.scene_api-0.1.2] startup
+[3.484s] [ext: omni.kit.property.light-1.0.12] startup
+[3.492s] [ext: omni.kit.manipulator.prim.fabric-107.0.4] startup
+[3.494s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[3.495s] [ext: omni.kit.property.material-1.11.9] startup
+[3.499s] [ext: omni.kit.property.render-1.2.1] startup
+[3.502s] [ext: omni.kit.property.transform-1.5.13] startup
+[3.506s] [ext: isaacsim.gui.property-1.1.3] startup
+[3.508s] [ext: omni.kit.manipulator.camera-106.0.4] startup
+[3.512s] [ext: omni.kit.manipulator.prim-107.0.0] startup
+[3.512s] [ext: omni.isaac.surface_gripper-2.0.6] startup
+2026-03-12T05:04:10Z [3,502ms] [Warning] [omni.isaac.surface_gripper] omni.isaac.surface_gripper has been deprecated in favor of isaacsim.robot.surface_gripper. Please update your code accordingly.
+[3.512s] [ext: omni.kit.manipulator.selection-106.0.1] startup
+[3.514s] [ext: omni.kit.property.bundle-1.4.1] startup
+[3.516s] [ext: omni.kit.property.isaac-1.0.6] startup
+2026-03-12T05:04:10Z [3,506ms] [Warning] [omni.kit.property.isaac] omni.kit.property.isaac has been deprecated in favor of isaacsim.gui.property. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,506ms] [Warning] [omni.kit.property.isaac.widgets] omni.kit.property.isaac.widgets has been deprecated in favor of isaacsim.gui.property.widgets. Please update your code accordingly.
+[3.517s] [ext: omni.isaac.universal_robots-1.0.6] startup
+2026-03-12T05:04:10Z [3,507ms] [Warning] [omni.isaac.universal_robots] omni.isaac.universal_robots has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,507ms] [Warning] [omni.isaac.universal_robots.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-03-12T05:04:10Z [3,508ms] [Warning] [omni.isaac.universal_robots.ur10] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+[3.518s] [ext: omni.isaac.core_nodes-2.0.6] startup
+2026-03-12T05:04:10Z [3,511ms] [Warning] [omni.isaac.core_nodes] omni.isaac.core_nodes has been deprecated in favor of isaacsim.core.nodes. Please update your code accordingly.
+[3.521s] [ext: omni.kit.viewport.menubar.camera-107.0.6] startup
+[3.528s] [ext: omni.kit.viewport.menubar.lighting-107.3.1] startup
+[3.533s] [ext: isaacsim.replicator.writers-1.0.17] startup
+[3.544s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[3.547s] [ext: omni.kit.viewport.menubar.settings-107.0.3] startup
+[3.552s] [ext: omni.kit.window.console-1.1.4] startup
+[3.557s] [ext: isaacsim.replicator.domain_randomization-1.0.16] startup
+[3.559s] [ext: isaacsim.replicator.examples-1.3.6] startup
+[3.560s] [ext: omni.ocio-0.1.1] startup
+[3.562s] [ext: omni.rtx.window.settings-0.6.19] startup
+[3.568s] [ext: omni.kit.window.status_bar-0.1.9] startup
+[3.571s] [ext: omni.kit.window.toolbar-2.0.0] startup
+[3.578s] [ext: omni.replicator.isaac-2.0.8] startup
+2026-03-12T05:04:10Z [3,569ms] [Warning] [omni.replicator.isaac] omni.replicator.isaac has been deprecated in favor of isaacsim.replicator.domain_randomization, isaacsim.replicator.examples, isaacsim.replicator.writers. Please update your code accordingly.
+[3.579s] [ext: omni.replicator.replicator_yaml-2.0.11] startup
+[3.596s] [ext: omni.rtx.settings.core-0.6.5] startup
+[3.599s] [ext: omni.usd.metrics.assembler.ui-107.3.1] startup
+[3.607s] [ext: omni.isaac.utils-2.0.6] startup
+[3.608s] [ext: semantics.schema.editor-2.0.2] startup
+[3.612s] [ext: omni.kit.ui.actions-1.0.5] startup
+[3.613s] [ext: semantics.schema.property-2.0.1] startup
+[3.615s] [ext: omni.isaac.version-2.0.7] startup
+2026-03-12T05:04:10Z [3,605ms] [Warning] [omni.isaac.version] omni.isaac.version has been deprecated in favor of isaacsim.core.version. Please update your code accordingly.
+[3.615s] [ext: omni.isaac.cortex-1.0.5] startup
+[3.616s] [ext: omni.anim.curve.core-1.3.1] startup
+[3.624s] [ext: isaacsim.core.throttling-2.2.2] startup
+[3.626s] [ext: omni.kit.menu.common-2.0.1] startup
+[3.628s] [ext: isaacsim.exp.base-5.1.0] startup
+[3.628s] [ext: isaacsim.exp.base.python-5.1.0] startup
+[3.629s] Simulation App Starting
+2026-03-12T05:04:10Z [3,915ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 9
+
+[3.950s] app ready
+2026-03-12T05:04:11Z [3,989ms] [Error] [rtx.neuraylib.plugin] Cannot find `Documents/Kit/shared` directory.
+[5.601s] Simulation App Startup Complete
+2026-03-12T05:04:12Z [5,591ms] [Warning] [omni.isaac.core.utils.nucleus] omni.isaac.core.utils.nucleus has been deprecated in favor of isaacsim.core.utils.nucleus. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,591ms] [Warning] [omni.isaac.core.objects.capsule] omni.isaac.core.objects.capsule has been deprecated in favor of isaacsim.core.api.objects.capsule. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,591ms] [Warning] [omni.isaac.core.objects.cone] omni.isaac.core.objects.cone has been deprecated in favor of isaacsim.core.api.objects.cone. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.objects.cuboid] omni.isaac.core.objects.cuboid has been deprecated in favor of isaacsim.core.api.objects.cuboid. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.objects.cylinder] omni.isaac.core.objects.cylinder has been deprecated in favor of isaacsim.core.api.objects.cylinder. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.objects.ground_plane] omni.isaac.core.objects.ground_plane has been deprecated in favor of isaacsim.core.api.objects.ground_plane. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.objects.sphere] omni.isaac.core.objects.sphere has been deprecated in favor of isaacsim.core.api.objects.sphere. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.utils.prims] omni.isaac.core.utils.prims has been deprecated in favor of isaacsim.core.utils.prims. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.utils.rotations] omni.isaac.core.utils.rotations has been deprecated in favor of isaacsim.core.utils.rotations. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.core.utils.stage] omni.isaac.core.utils.stage has been deprecated in favor of isaacsim.core.utils.stage. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.franka.controllers] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,592ms] [Warning] [omni.isaac.franka.controllers.pick_place_controller] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,593ms] [Warning] [omni.isaac.franka.controllers.rmpflow_controller] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,593ms] [Warning] [omni.isaac.franka.controllers.stacking_controller] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-03-12T05:04:12Z [5,595ms] [Warning] [isaac_env] [Ablation] mode=no_recovery | RAG=True SG=True Mem=True Rec=False
+2026-03-12T05:04:13Z [6,748ms] [Warning] [isaacsim.core.utils.nucleus] Deprecation warning: this function has been moved to isaacsim.storage.native
+2026-03-12T05:04:15Z [8,034ms] [Warning] [isaac_env] [Scene] Loading 'kitchen' layout (10 objects)
+2026-03-12T05:04:15Z [8,094ms] [Warning] [isaacsim.sensors.camera.camera] 'verticalAperture' (1.5290800094604493) and 'horizontalAperture' (2.0954999923706055) are inconsistent with the pixel resolution aspect ratio (1.3333333333333333). Setting 'verticalAperture' to 1.571624994277954 to ensure square pixels.
+2026-03-12T05:04:16Z [9,352ms] [Warning] [isaac_env] Warming up physics (dropping objects)...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:16Z [9,740ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:16Z [9,865ms] [Warning] [isaac_env] [Physics] screwdriver at [0.32  0.22  0.505]
+2026-03-12T05:04:16Z [9,866ms] [Warning] [isaac_env] [Physics] banana at [ 0.34 -0.1   0.51]
+2026-03-12T05:04:16Z [9,866ms] [Warning] [isaac_env] [Physics] apple at [ 0.425 -0.005  0.473]
+2026-03-12T05:04:16Z [9,866ms] [Warning] [isaac_env] [Physics] mug_A at [0.485 0.102 0.465]
+2026-03-12T05:04:16Z [9,866ms] [Warning] [isaac_env] [Physics] wine_glass at [0.5   0.2   0.495]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] [Physics] cup at [0.549 0.079 0.462]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] [Physics] plate at [ 0.5  -0.08  0.49]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] [Physics] bowl at [ 0.5  -0.08  0.45]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] [Physics] toy_block at [ 0.4   -0.22   0.445]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] [Physics] mug_B at [ 0.56  -0.2    0.465]
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] Scene setup complete!
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] 
+================================================================================
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env]   KITCHEN COUNTER CLEARING — 10-STEP LONG-HORIZON EXPERIMENT
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env]   Ablation: [no_recovery] | RAG=True SG=True Mem=True Rec=False
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env]   Causal chain: HAA-RAG → SG → Recovery → Memory (cascading)
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] ================================================================================
+
+2026-03-12T05:04:16Z [9,867ms] [Warning] [isaac_env] 
+[Step 1/10] [HAA-RAG:Tool_Handle] → screwdriver
+2026-03-12T05:04:17Z [9,974ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (320, 240) is below minimal input resolution of 300.
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:17Z [10,029ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:17Z [10,030ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:17Z [10,031ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:17Z [10,583ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[ 0.421 -0.     0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:17Z [10,584ms] [Warning] [isaac_env] [Target] screwdriver actual_pos=[0.32  0.22  0.505]
+2026-03-12T05:04:17Z [10,698ms] [Warning] [isaac_env] [IK] Solver error for [0.32 0.22 0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:17Z [10,700ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:18Z [11,529ms] [Warning] [isaac_env] [IK] target=[0.32 0.22 0.65] hand=[0.32  0.221 0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:18Z [11,530ms] [Warning] [isaac_env] [IK] Solver error for [0.32  0.22  0.655], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:18Z [11,531ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:19Z [12,259ms] [Warning] [isaac_env] [IK] target=[0.32  0.22  0.655] hand=[0.32  0.221 0.754] xy_err=0.001 ws=yes
+2026-03-12T05:04:19Z [12,259ms] [Warning] [isaac_env] [IK] Solver error for [0.32  0.22  0.505], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:19Z [12,261ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:19Z [12,849ms] [Warning] [isaac_env] [IK] target=[0.32  0.22  0.505] hand=[0.322 0.221 0.606] xy_err=0.002 ws=yes
+2026-03-12T05:04:20Z [13,170ms] [Warning] [isaac_env] [Grip] screwdriver finger_pos=[0. 0.] (0=closed, 0.04=open)
+2026-03-12T05:04:20Z [13,170ms] [Warning] [isaac_env] [Weld] hand_pos=[0.32  0.22  0.604], target=[0.32  0.22  0.505], xy_dist=0.000, z_gap=0.099
+2026-03-12T05:04:20Z [13,171ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/screwdriver_joint
+2026-03-12T05:04:20Z [13,174ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/screwdriver_joint
+2026-03-12T05:04:20Z [13,197ms] [Warning] [isaac_env] [IK] Solver error for [0.32  0.22  0.655], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:20Z [13,200ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:20Z [13,687ms] [Warning] [isaac_env] [IK] target=[0.32  0.22  0.655] hand=[0.319 0.224 0.754] xy_err=0.004 ws=yes
+2026-03-12T05:04:20Z [13,687ms] [Warning] [isaac_env] [Diag] screwdriver world_z=0.7242 (need>0.580)
+2026-03-12T05:04:20Z [13,687ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/screwdriver_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:20Z [13,733ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:20Z [13,735ms] [Warning] [isaac_env] 
+[Step 2/10] [Baseline:Wrappable] → banana
+2026-03-12T05:04:20Z [13,825ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:20Z [13,836ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:20Z [13,837ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:20Z [13,838ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:21Z [14,419ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:21Z [14,419ms] [Warning] [isaac_env] [Target] banana actual_pos=[ 0.34 -0.1   0.51]
+2026-03-12T05:04:21Z [14,536ms] [Warning] [isaac_env] [IK] Solver error for [ 0.34 -0.1   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:21Z [14,538ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:22Z [15,351ms] [Warning] [isaac_env] [IK] target=[ 0.34 -0.1   0.65] hand=[ 0.341 -0.1    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:22Z [15,351ms] [Warning] [isaac_env] [IK] Solver error for [ 0.34 -0.1   0.66], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:22Z [15,353ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:23Z [16,040ms] [Warning] [isaac_env] [IK] target=[ 0.34 -0.1   0.66] hand=[ 0.341 -0.1    0.759] xy_err=0.001 ws=yes
+2026-03-12T05:04:23Z [16,040ms] [Warning] [isaac_env] [IK] Solver error for [ 0.34 -0.1   0.51], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:23Z [16,041ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:23Z [16,617ms] [Warning] [isaac_env] [IK] target=[ 0.34 -0.1   0.51] hand=[ 0.379 -0.105  0.666] xy_err=0.039 ws=yes
+2026-03-12T05:04:24Z [16,982ms] [Warning] [isaac_env] [Grip] banana finger_pos=[0.018  0.0181] (0=closed, 0.04=open)
+2026-03-12T05:04:24Z [16,983ms] [Warning] [isaac_env] [Weld] hand_pos=[ 0.379 -0.106  0.666], target=[ 0.34 -0.1   0.51], xy_dist=0.039, z_gap=0.156
+2026-03-12T05:04:24Z [16,983ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/banana_joint
+2026-03-12T05:04:24Z [16,986ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/banana_joint
+2026-03-12T05:04:24Z [17,006ms] [Warning] [isaac_env] [IK] Solver error for [ 0.34 -0.1   0.66], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:24Z [17,008ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:24Z [17,499ms] [Warning] [isaac_env] [IK] target=[ 0.34 -0.1   0.66] hand=[ 0.238 -0.081  1.006] xy_err=0.103 ws=yes
+2026-03-12T05:04:24Z [17,499ms] [Warning] [isaac_env] [Diag] banana world_z=1.0081 (need>0.580)
+2026-03-12T05:04:24Z [17,500ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/banana_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:24Z [17,546ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:24Z [17,549ms] [Warning] [isaac_env] 
+[Step 3/10] [Baseline:MemorySeed] → apple
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:24Z [17,668ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:24Z [17,668ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:24Z [17,669ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:25Z [18,223ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:25Z [18,223ms] [Warning] [isaac_env] [Target] apple actual_pos=[ 0.157 -0.436  0.038]
+2026-03-12T05:04:25Z [18,370ms] [Warning] [isaac_env] [IK] Solver error for [ 0.157 -0.436  0.65 ], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:25Z [18,372ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:26Z [19,205ms] [Warning] [isaac_env] [IK] target=[ 0.157 -0.436  0.65 ] hand=[ 0.156 -0.437  0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:26Z [19,205ms] [Warning] [isaac_env] [IK] Solver error for [ 0.157 -0.436  0.188], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:26Z [19,207ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:26Z [19,830ms] [Warning] [isaac_env] [IK] target=[ 0.157 -0.436  0.188] hand=[ 0.091 -0.491  0.482] xy_err=0.086 ws=yes
+2026-03-12T05:04:26Z [19,830ms] [Warning] [isaac_env] [IK] Solver error for [ 0.157 -0.436  0.038], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:26Z [19,832ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:27Z [20,482ms] [Warning] [isaac_env] [IK] target=[ 0.157 -0.436  0.038] hand=[ 0.129 -0.485  0.487] xy_err=0.056 ws=yes
+2026-03-12T05:04:27Z [20,863ms] [Warning] [isaac_env] [Grip] apple finger_pos=[0.0392 0.04  ] (0=closed, 0.04=open)
+2026-03-12T05:04:27Z [20,863ms] [Warning] [isaac_env] [Weld] hand_pos=[ 0.121 -0.489  0.488], target=[ 0.157 -0.436  0.038], xy_dist=0.063, z_gap=0.450
+2026-03-12T05:04:27Z [20,863ms] [Warning] [isaac_env] [Weld] Too far, skip weld (xy_dist=0.063, z_gap=0.450)
+2026-03-12T05:04:27Z [20,894ms] [Warning] [isaac_env] [IK] Solver error for [ 0.157 -0.436  0.188], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:27Z [20,896ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:28Z [21,353ms] [Warning] [isaac_env] [IK] target=[ 0.157 -0.436  0.188] hand=[ 0.109 -0.482  0.487] xy_err=0.066 ws=yes
+2026-03-12T05:04:28Z [21,353ms] [Warning] [isaac_env] [Diag] apple world_z=0.0380 (need>0.545)
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:28Z [21,396ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:28Z [21,398ms] [Warning] [isaac_env] [✗] FAILED! Type: unknown | Attempt: 1/3
+2026-03-12T05:04:28Z [21,842ms] [Warning] [isaac_env] [SeqBreak] Continuous sequence broken at step 3
+2026-03-12T05:04:28Z [21,843ms] [Warning] [isaac_env] 
+[Step 4/10] [SceneGraph:FragileNeighbor] → mug_A
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:29Z [21,990ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:29Z [21,990ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:29Z [21,992ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:29Z [22,496ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[ 0.421 -0.     0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:29Z [22,497ms] [Warning] [isaac_env] [Target] mug_A actual_pos=[0.498 0.311 0.455]
+2026-03-12T05:04:29Z [22,609ms] [Warning] [isaac_env] [IK] Solver error for [0.498 0.311 0.65 ], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:29Z [22,611ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:29Z [22,616ms] [Warning] [isaac_env] [IK] Lula IK did not converge for pos=[0.498 0.311 0.65 ], using fallback
+2026-03-12T05:04:30Z [23,535ms] [Warning] [isaac_env] [IK] Solver error for [0.498 0.311 0.605], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:30Z [23,537ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:31Z [24,179ms] [Warning] [isaac_env] [IK] target=[0.498 0.311 0.605] hand=[0.499 0.313 0.702] xy_err=0.002 ws=yes
+2026-03-12T05:04:31Z [24,179ms] [Warning] [isaac_env] [IK] Solver error for [0.498 0.311 0.455], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:31Z [24,180ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:31Z [24,769ms] [Warning] [isaac_env] [IK] target=[0.498 0.311 0.455] hand=[0.497 0.313 0.553] xy_err=0.003 ws=yes
+2026-03-12T05:04:32Z [25,170ms] [Warning] [isaac_env] [Grip] mug_A finger_pos=[0. 0.] (0=closed, 0.04=open)
+2026-03-12T05:04:32Z [25,170ms] [Warning] [isaac_env] [Weld] hand_pos=[0.497 0.313 0.553], target=[0.498 0.311 0.455], xy_dist=0.003, z_gap=0.098
+2026-03-12T05:04:32Z [25,171ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/mug_A_joint
+2026-03-12T05:04:32Z [25,173ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/mug_A_joint
+2026-03-12T05:04:32Z [25,201ms] [Warning] [isaac_env] [IK] Solver error for [0.498 0.311 0.605], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:32Z [25,204ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:32Z [25,721ms] [Warning] [isaac_env] [IK] target=[0.498 0.311 0.605] hand=[0.508 0.297 0.703] xy_err=0.017 ws=yes
+2026-03-12T05:04:32Z [25,721ms] [Warning] [isaac_env] [Diag] mug_A world_z=0.6675 (need>0.540)
+2026-03-12T05:04:32Z [25,721ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/mug_A_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:32Z [25,766ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:32Z [25,768ms] [Warning] [isaac_env] 
+[Step 5/10] [HAA-RAG:Fragile] → wine_glass
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:32Z [25,886ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:32Z [25,886ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:32Z [25,887ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:33Z [26,391ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[ 0.421 -0.     0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:33Z [26,392ms] [Warning] [isaac_env] [Target] wine_glass actual_pos=[0.5   0.2   0.495]
+2026-03-12T05:04:33Z [26,527ms] [Warning] [isaac_env] [IK] Solver error for [0.5  0.2  0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:33Z [26,530ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:34Z [27,372ms] [Warning] [isaac_env] [IK] target=[0.5  0.2  0.65] hand=[0.5   0.204 0.748] xy_err=0.004 ws=yes
+2026-03-12T05:04:34Z [27,373ms] [Warning] [isaac_env] [IK] Solver error for [0.5   0.2   0.645], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:34Z [27,374ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:35Z [28,015ms] [Warning] [isaac_env] [IK] target=[0.5   0.2   0.645] hand=[0.5   0.204 0.743] xy_err=0.004 ws=yes
+2026-03-12T05:04:35Z [28,015ms] [Warning] [isaac_env] [IK] Solver error for [0.5   0.2   0.495], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:35Z [28,017ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:35Z [28,649ms] [Warning] [isaac_env] [IK] target=[0.5   0.2   0.495] hand=[0.546 0.163 0.635] xy_err=0.058 ws=yes
+2026-03-12T05:04:36Z [29,038ms] [Warning] [isaac_env] [Grip] wine_glass finger_pos=[0.0276 0.0277] (0=closed, 0.04=open)
+2026-03-12T05:04:36Z [29,038ms] [Warning] [isaac_env] [Weld] hand_pos=[0.545 0.167 0.635], target=[0.5   0.2   0.495], xy_dist=0.055, z_gap=0.140
+2026-03-12T05:04:36Z [29,038ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/wine_glass_joint
+2026-03-12T05:04:36Z [29,041ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/wine_glass_joint
+2026-03-12T05:04:36Z [29,061ms] [Warning] [isaac_env] [IK] Solver error for [0.5   0.2   0.645], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:36Z [29,062ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:36Z [29,523ms] [Warning] [isaac_env] [IK] target=[0.5   0.2   0.645] hand=[0.541 0.226 0.891] xy_err=0.048 ws=yes
+2026-03-12T05:04:36Z [29,523ms] [Warning] [isaac_env] [Diag] wine_glass world_z=0.8707 (need>0.570)
+2026-03-12T05:04:36Z [29,523ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/wine_glass_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:36Z [29,567ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:36Z [29,569ms] [Warning] [isaac_env] 
+[Step 6/10] [Memory:HandleTransfer] → cup
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:36Z [29,676ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:36Z [29,677ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:36Z [29,679ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:37Z [30,155ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:37Z [30,156ms] [Warning] [isaac_env] [Target] cup actual_pos=[0.54  0.08  0.462]
+2026-03-12T05:04:37Z [30,268ms] [Warning] [isaac_env] [IK] Solver error for [0.54 0.08 0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:37Z [30,269ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:38Z [31,097ms] [Warning] [isaac_env] [IK] target=[0.54 0.08 0.65] hand=[0.542 0.079 0.748] xy_err=0.002 ws=yes
+2026-03-12T05:04:38Z [31,098ms] [Warning] [isaac_env] [IK] Solver error for [0.54  0.08  0.612], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:38Z [31,100ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:38Z [31,711ms] [Warning] [isaac_env] [IK] target=[0.54  0.08  0.612] hand=[0.542 0.077 0.71 ] xy_err=0.003 ws=yes
+2026-03-12T05:04:38Z [31,711ms] [Warning] [isaac_env] [IK] Solver error for [0.54  0.08  0.462], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:38Z [31,713ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:39Z [32,375ms] [Warning] [isaac_env] [IK] target=[0.54  0.08  0.462] hand=[0.54  0.082 0.569] xy_err=0.002 ws=yes
+2026-03-12T05:04:39Z [32,802ms] [Warning] [isaac_env] [Grip] cup finger_pos=[0.0353 0.0353] (0=closed, 0.04=open)
+2026-03-12T05:04:39Z [32,802ms] [Warning] [isaac_env] [Weld] hand_pos=[0.54  0.083 0.569], target=[0.54  0.08  0.462], xy_dist=0.003, z_gap=0.107
+2026-03-12T05:04:39Z [32,803ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/cup_joint
+2026-03-12T05:04:39Z [32,806ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/cup_joint
+2026-03-12T05:04:39Z [32,824ms] [Warning] [isaac_env] [IK] Solver error for [0.54  0.08  0.612], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:39Z [32,826ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:40Z [33,295ms] [Warning] [isaac_env] [IK] target=[0.54  0.08  0.612] hand=[0.566 0.027 0.732] xy_err=0.059 ws=yes
+2026-03-12T05:04:40Z [33,295ms] [Warning] [isaac_env] [Diag] cup world_z=0.7181 (need>0.539)
+2026-03-12T05:04:40Z [33,295ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/cup_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:40Z [33,334ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:40Z [33,337ms] [Warning] [isaac_env] 
+[Step 7/10] [SceneGraph:SupportDep] → plate
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:40Z [33,443ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:40Z [33,443ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:40Z [33,445ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:40Z [33,934ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:40Z [33,934ms] [Warning] [isaac_env] [Target] plate actual_pos=[ 0.5  -0.08  0.43]
+2026-03-12T05:04:41Z [34,049ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:41Z [34,052ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:41Z [34,888ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.65] hand=[0.505 0.051 0.748] xy_err=0.131 ws=yes
+2026-03-12T05:04:41Z [34,889ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.58], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:41Z [34,891ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:42Z [35,520ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.58] hand=[ 0.5   -0.083  0.678] xy_err=0.003 ws=yes
+2026-03-12T05:04:42Z [35,520ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.43], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:42Z [35,522ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:43Z [36,105ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.43] hand=[ 0.497 -0.085  0.552] xy_err=0.006 ws=yes
+2026-03-12T05:04:43Z [36,533ms] [Warning] [isaac_env] [Grip] plate finger_pos=[0.04 0.04] (0=closed, 0.04=open)
+2026-03-12T05:04:43Z [36,533ms] [Warning] [isaac_env] [Weld] hand_pos=[ 0.497 -0.085  0.552], target=[ 0.5  -0.08  0.43], xy_dist=0.006, z_gap=0.122
+2026-03-12T05:04:43Z [36,534ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/plate_joint
+2026-03-12T05:04:43Z [36,536ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/plate_joint
+2026-03-12T05:04:43Z [36,556ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.58], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:43Z [36,558ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:44Z [36,974ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.58] hand=[ 0.501 -0.082  0.678] xy_err=0.002 ws=yes
+2026-03-12T05:04:44Z [36,974ms] [Warning] [isaac_env] [Diag] plate world_z=0.6683 (need>0.555)
+2026-03-12T05:04:44Z [36,975ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/plate_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:44Z [37,028ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:44Z [37,032ms] [Warning] [isaac_env] 
+[Step 8/10] [Recovery:Width_Mismatch] → bowl
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:44Z [37,203ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:44Z [37,203ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:44Z [37,205ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:44Z [37,835ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[ 0.421 -0.     0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:44Z [37,835ms] [Warning] [isaac_env] [Target] bowl actual_pos=[ 0.5  -0.08  0.45]
+2026-03-12T05:04:45Z [37,964ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:45Z [37,966ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:45Z [38,877ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.65] hand=[ 0.504 -0.06   0.748] xy_err=0.020 ws=yes
+2026-03-12T05:04:45Z [38,877ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.6 ], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:45Z [38,879ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:46Z [39,501ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.6 ] hand=[ 0.501 -0.081  0.698] xy_err=0.002 ws=yes
+2026-03-12T05:04:46Z [39,501ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.45], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:46Z [39,503ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:47Z [40,077ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.45] hand=[ 0.492 -0.082  0.592] xy_err=0.008 ws=yes
+2026-03-12T05:04:47Z [40,531ms] [Warning] [isaac_env] [Grip] bowl finger_pos=[0.0341 0.0344] (0=closed, 0.04=open)
+2026-03-12T05:04:47Z [40,531ms] [Warning] [isaac_env] [ForceFirstFail] bowl attempt=1: skipping weld to simulate Width_Mismatch → Recovery
+2026-03-12T05:04:47Z [40,553ms] [Warning] [isaac_env] [IK] Solver error for [ 0.5  -0.08  0.6 ], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:47Z [40,555ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:48Z [41,077ms] [Warning] [isaac_env] [IK] target=[ 0.5  -0.08  0.6 ] hand=[ 0.501 -0.081  0.698] xy_err=0.001 ws=yes
+2026-03-12T05:04:48Z [41,077ms] [Warning] [isaac_env] [Diag] bowl world_z=0.4500 (need>0.525)
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:48Z [41,116ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:48Z [41,118ms] [Warning] [isaac_env] [✗] FAILED! Type: slip | Attempt: 1/3
+2026-03-12T05:04:48Z [41,606ms] [Warning] [isaac_env] 
+[Step 9/10] [OOD:CubeTransfer] → toy_block
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:48Z [41,749ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:48Z [41,749ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:48Z [41,751ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:49Z [42,259ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:49Z [42,259ms] [Warning] [isaac_env] [Target] toy_block actual_pos=[ 0.4   -0.22   0.445]
+2026-03-12T05:04:49Z [42,384ms] [Warning] [isaac_env] [IK] Solver error for [ 0.4  -0.22  0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:49Z [42,387ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:50Z [43,283ms] [Warning] [isaac_env] [IK] target=[ 0.4  -0.22  0.65] hand=[ 0.4   -0.222  0.749] xy_err=0.002 ws=yes
+2026-03-12T05:04:50Z [43,283ms] [Warning] [isaac_env] [IK] Solver error for [ 0.4   -0.22   0.595], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:50Z [43,285ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:50Z [43,939ms] [Warning] [isaac_env] [IK] target=[ 0.4   -0.22   0.595] hand=[ 0.4   -0.221  0.694] xy_err=0.001 ws=yes
+2026-03-12T05:04:50Z [43,939ms] [Warning] [isaac_env] [IK] Solver error for [ 0.4   -0.22   0.445], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:50Z [43,940ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:51Z [44,541ms] [Warning] [isaac_env] [IK] target=[ 0.4   -0.22   0.445] hand=[ 0.4   -0.221  0.544] xy_err=0.001 ws=yes
+2026-03-12T05:04:51Z [44,902ms] [Warning] [isaac_env] [Grip] toy_block finger_pos=[0.0251 0.0251] (0=closed, 0.04=open)
+2026-03-12T05:04:51Z [44,902ms] [Warning] [isaac_env] [Weld] hand_pos=[ 0.4   -0.221  0.544], target=[ 0.4   -0.22   0.445], xy_dist=0.001, z_gap=0.099
+2026-03-12T05:04:51Z [44,902ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/toy_block_joint
+2026-03-12T05:04:51Z [44,905ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/toy_block_joint
+2026-03-12T05:04:51Z [44,928ms] [Warning] [isaac_env] [IK] Solver error for [ 0.4   -0.22   0.595], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:51Z [44,930ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:52Z [45,368ms] [Warning] [isaac_env] [IK] target=[ 0.4   -0.22   0.595] hand=[ 0.399 -0.218  0.694] xy_err=0.002 ws=yes
+2026-03-12T05:04:52Z [45,368ms] [Warning] [isaac_env] [Diag] toy_block world_z=0.6750 (need>0.520)
+2026-03-12T05:04:52Z [45,368ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/toy_block_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:52Z [45,407ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:52Z [45,409ms] [Warning] [isaac_env] 
+[Step 10/10] [Memory:TripleHit] → mug_B
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:52Z [45,523ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:52Z [45,523ms] [Warning] [isaac_env] [IK] Solver error for [0.42 0.   0.65], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:52Z [45,524ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:53Z [46,045ms] [Warning] [isaac_env] [IK] target=[0.42 0.   0.65] hand=[0.421 0.    0.749] xy_err=0.001 ws=yes
+2026-03-12T05:04:53Z [46,046ms] [Warning] [isaac_env] [Target] mug_B actual_pos=[ 0.559 -0.199  0.465]
+2026-03-12T05:04:53Z [46,151ms] [Warning] [isaac_env] [IK] Solver error for [ 0.559 -0.199  0.65 ], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:53Z [46,153ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:53Z [46,158ms] [Warning] [isaac_env] [IK] Lula IK did not converge for pos=[ 0.559 -0.199  0.65 ], using fallback
+2026-03-12T05:04:54Z [47,022ms] [Warning] [isaac_env] [IK] Solver error for [ 0.559 -0.199  0.615], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:54Z [47,023ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:54Z [47,765ms] [Warning] [isaac_env] [IK] target=[ 0.559 -0.199  0.615] hand=[ 0.535 -0.169  0.762] xy_err=0.039 ws=yes
+2026-03-12T05:04:54Z [47,765ms] [Warning] [isaac_env] [IK] Solver error for [ 0.559 -0.199  0.465], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:54Z [47,767ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:55Z [48,350ms] [Warning] [isaac_env] [IK] target=[ 0.559 -0.199  0.465] hand=[ 0.56  -0.198  0.563] xy_err=0.002 ws=yes
+2026-03-12T05:04:55Z [48,634ms] [Warning] [isaac_env] [Grip] mug_B finger_pos=[0. 0.] (0=closed, 0.04=open)
+2026-03-12T05:04:55Z [48,635ms] [Warning] [isaac_env] [Weld] hand_pos=[ 0.56  -0.198  0.563], target=[ 0.559 -0.199  0.465], xy_dist=0.002, z_gap=0.098
+2026-03-12T05:04:55Z [48,635ms] [Warning] [isaac_env] [Weld] FixedJoint created → /World/GraspJoints/mug_B_joint
+2026-03-12T05:04:55Z [48,638ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/GraspJoints/mug_B_joint
+2026-03-12T05:04:55Z [48,658ms] [Warning] [isaac_env] [IK] Solver error for [ 0.559 -0.199  0.615], re-initializing...
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:55Z [48,660ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:56Z [49,115ms] [Warning] [isaac_env] [IK] target=[ 0.559 -0.199  0.615] hand=[ 0.542 -0.181  0.754] xy_err=0.026 ws=yes
+2026-03-12T05:04:56Z [49,115ms] [Warning] [isaac_env] [Diag] mug_B world_z=0.7093 (need>0.540)
+2026-03-12T05:04:56Z [49,115ms] [Warning] [isaac_env] [Weld] Released: /World/GraspJoints/mug_B_joint
+[93m[Lula] Joint 'panda_finger_joint2' is specified as a mimic joint, but its control chain ['panda_finger_joint2' -> 'panda_finger_joint1'] terminates with a joint ['panda_finger_joint1'] that is not a c-space coordinate. Mimic attributes will be ignored.
+[0m2026-03-12T05:04:56Z [49,160ms] [Warning] [isaac_env] [IK] Lula KinematicsSolver initialized (EE=right_gripper)
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env] 
+===============================================================================================
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   KITCHEN COUNTER CLEARING — 6-DIMENSION EVALUATION
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   Ablation: no_recovery
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env] ===============================================================================================
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   Step   Object         Mechanism                    Result        Att   Time Constraint                     Memory
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   --------------------------------------------------------------------------------------------
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   1      screwdriver    HAA-RAG:Tool_Handle          ✓               1   3.9s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   2      banana         Baseline:Wrappable           ✓               1   3.8s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   3      apple          Baseline:MemorySeed          ✗               1   4.3s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   4      mug_A          SceneGraph:FragileNeighbor   ✓               1   3.9s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   5      wine_glass     HAA-RAG:Fragile              ✓               1   3.8s -                              -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   6      cup            Memory:HandleTransfer        ✓               1   3.8s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   7      plate          SceneGraph:SupportDep        ✓               1   3.7s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   8      bowl           Recovery:Width_Mismatch      ✗               1   4.6s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   9      toy_block      OOD:CubeTransfer             ✓               1   3.8s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   10     mug_B          Memory:TripleHit             ✓               1   3.8s FragileNeighbor(wine_glass):   -
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   --------------------------------------------------------------------------------------------
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   TSR  (Task Success Rate):         80.0%  (8/10)
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   SCR  (Sequence Completion):        20.0%  (2 consecutive)
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   CSR  (Constraint Satisfaction):    66.7%  (2/3 SG steps)
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   ME   (Memory Efficiency):          0.0%  (mem_att=1.00 vs non=1.00)
+2026-03-12T05:04:56Z [49,163ms] [Warning] [isaac_env]   RR   (Recovery Rate):              0.0%  (0/1 forced-fail steps)
+2026-03-12T05:04:56Z [49,164ms] [Warning] [isaac_env]   TE   (Time Efficiency):            3.9 s/step
+2026-03-12T05:04:56Z [49,164ms] [Warning] [isaac_env] ===============================================================================================
+
+2026-03-12T05:04:56Z [49,164ms] [Warning] [isaac_env]   Results saved: LOCAL_PATH/ct/Agentic-RAG-VLM/results/isaac_sim/kitchen_no_recovery_1773291896.json
+[50.371s] Simulation App Shutting Down

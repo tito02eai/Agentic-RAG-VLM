@@ -1,0 +1,38 @@
+{
+  "config": {
+    "num_trials": 100,
+    "max_attempts": 3,
+    "random_seed": 42
+  },
+  "statistics": {
+    "baseline": {
+      "success_rate": 0.44,
+      "first_success_rate": 0.44,
+      "avg_attempts": 1.0,
+      "avg_time_ms": 0.0025177001953125,
+      "total_trials": 100
+    },
+    "random_retry": {
+      "success_rate": 0.88,
+      "first_success_rate": 0.38,
+      "avg_attempts": 1.9,
+      "avg_time_ms": 0.0041961669921875,
+      "total_trials": 100
+    },
+    "simple_retry": {
+      "success_rate": 0.96,
+      "first_success_rate": 0.54,
+      "avg_attempts": 1.67,
+      "avg_time_ms": 0.0027990341186523438,
+      "total_trials": 100
+    },
+    "agentic": {
+      "success_rate": 0.9,
+      "first_success_rate": 0.7,
+      "avg_attempts": 1.21,
+      "avg_time_ms": 0.04870176315307617,
+      "total_trials": 100
+    }
+  },
+  "improvement_over_baseline": 104.54545454545455
+}
