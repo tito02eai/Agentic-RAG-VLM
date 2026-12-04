@@ -1,0 +1,34 @@
+{
+  "history_ref": "refs/heads/paper-history",
+  "commits": [
+    "eaf968f60d38e2525b375afb24ade25b0f53d39e\t9ad11f1af24346c050893d0cf506c09b86cdfe38\t2026-03-26T16:46:05+08:00\tInitial commit: Agentic RAG-VLM",
+    "c808f0fb806eb8a0d1f4f7fd77a0b6da9daca27d\t831c7d10d310aea58230d2a3349c939b78dfa170\t2026-03-26T17:09:14+08:00\tfix: 修复 README.md 中的乱码问题",
+    "22f4e4d633be9846b2342e34eaad3e3bcaba7be2\t78594662e704671d38ad224f826eb0ba39f66bd4\t2026-03-26T17:11:59+08:00\tUpdate README.md",
+    "4f8828876cc325d312a652bc48b4554cc3d3820b\t218bff6b04f1f86d99208b9d7f1796b40ea3fa8f\t2026-04-14T15:28:40+08:00\tDelete paper directory"
+  ],
+  "diff_snapshot_to_archived_commit": [
+    "M\tREADME.md",
+    "D\tpaper/IROS_SUBMISSION_GUIDE.md",
+    "D\tpaper/fig1_standalone.tex",
+    "D\tpaper/figures/fig.1.png",
+    "D\tpaper/figures/fig.2.png",
+    "D\tpaper/figures/fig.3.png",
+    "D\tpaper/figures/fig.4.png",
+    "D\tpaper/figures/fig.5.png",
+    "D\tpaper/figures/fig_agentic_loop.tex",
+    "D\tpaper/figures/fig_haarag_pipeline.tex",
+    "D\tpaper/figures/fig_qualitative.tex",
+    "D\tpaper/figures/fig_scene_graph.tex",
+    "D\tpaper/figures/fig_system_overview.aux",
+    "D\tpaper/figures/fig_system_overview.log",
+    "D\tpaper/figures/fig_system_overview.pdf",
+    "D\tpaper/figures/fig_system_overview.png",
+    "D\tpaper/figures/fig_system_overview.tex",
+    "D\tpaper/figures/system_figure.tex",
+    "D\tpaper/ieeeconf.cls",
+    "D\tpaper/main.tex",
+    "D\tpaper/references.bib",
+    "D\tpaper/supplementary.tex",
+    "D\tpaper/verify_paper.py"
+  ]
+}

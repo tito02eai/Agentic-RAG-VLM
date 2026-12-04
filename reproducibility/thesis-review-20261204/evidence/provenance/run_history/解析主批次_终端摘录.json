@@ -1,0 +1,713 @@
+{
+  "scope": "从编辑器保存的同次工具调用和返回值中摘出实验命令与数字。仅涵盖历史解析实验；这些数据不能验证真实模型逐轮推理、实际机器人或表III时长。",
+  "source": {
+    "path_on_original_machine": "%APPDATA%/Code/User/workspaceStorage/3bb48ea8acef5cccc1a4e492b535691b/chatSessions/be34f84a-b77d-4237-b7ce-64c9588df76b.jsonl",
+    "bytes": 56304562,
+    "sha256": "d2344431b29139f9ef8930a92d1707da3c902c99594c5418780efb4b32b44c1a",
+    "jsonl_line": 1,
+    "array_indices_zero_based": true,
+    "source_command_json_pointer": "/v/requests/25/result/metadata/toolCallRounds/24/toolCalls/0/arguments",
+    "source_state_json_pointer": "/v/requests/25/response/74/toolSpecificData/terminalCommandState",
+    "source_stdout_json_pointer": "/v/requests/25/result/metadata/toolCallResults/toolu_bdrk_01Qxok3xB5ET9nMwche7ihUS__vscode-1771990986521/content/0/value",
+    "source_stdout_decoded_utf8_sha256": "7ccdbedb0fb6b8ea5547d31456353d0658726c5c8e4aa31ca2ff385564ce5630",
+    "line_numbering": "终端文本摘录的每一行对应上述value字符串 splitlines() 后按1起算。已略去PowerShell提示符与工作目录，扔掉行尾空格。"
+  },
+  "historical_command": "python run_full_experiments.py --experiment ablation scene_graph retrieval --trials 30",
+  "command_state_timestamp": "2026-02-25T16:28:57.649+08:00",
+  "ui_invocation_is_complete": true,
+  "recorded_process_exit_code": null,
+  "exit_code_note": "此条终端状态仅有时间戳，未记录退出码。终端实际返回列出三个文件已保存及全部实验完成。其余工作区前后命令的退出码不能归到本命令。",
+  "crosscheck": "84组(7配置×12任务)终端分子/分母已逐一与原 ablation_results.json 的 success 布尔计数核对。检索和场景图只能核对打印的汇总。以下数值、改动说明原样取自历史会话。",
+  "historical_code_changes_before_run": [
+    {
+      "source_request_index": 24,
+      "tool_call_round": 10,
+      "timestamp": "2026-02-25T16:02:33.607+08:00",
+      "target": "run_full_experiments.py",
+      "tool_description_as_logged": "Apply all experiment code changes: (1) tighter interactive task placement for SG impact, (2) stronger SG constraints with lateral offset, (3) plan_from_experience handles new constraints, (4) run_sota_experiment+ablation accept use_heuristic, (5) retrieval visual_only mode, (6) CLIP-Only baseline",
+      "number_of_proposed_replacements": 10,
+      "tool_result_record_present": true
+    },
+    {
+      "source_request_index": 25,
+      "tool_call_round": 7,
+      "timestamp": "2026-02-25T16:20:07.942+08:00",
+      "target": "run_full_experiments.py",
+      "tool_description_as_logged": "Fix critical bugs: (1) LH heuristic branch was not applied, (2) revert IT placements to originals, (3) fix SG constraints to use approach_direction not position offset",
+      "number_of_proposed_replacements": 5,
+      "tool_result_record_present": true
+    },
+    {
+      "source_request_index": 25,
+      "tool_call_round": 17,
+      "timestamp": "2026-02-25T16:23:30.633+08:00",
+      "target": "run_full_experiments.py",
+      "tool_description_as_logged": "Fix (1) approach direction sign error in SG constraints, (2) KB experience params to be object-appropriate for successful grasps, (3) grasp_type to match affordance for successful experiences",
+      "number_of_proposed_replacements": 2,
+      "tool_result_record_present": true
+    },
+    {
+      "source_request_index": 25,
+      "tool_call_round": 23,
+      "timestamp": "2026-02-25T16:28:46.072+08:00",
+      "target": "run_full_experiments.py",
+      "tool_description_as_logged": "Final fix: (1) tighten IT placements to cause collision, (2) SG constraint adds lateral offset + approach direction, (3) _plan_from_experience applies lateral_offset, (4) fix force 0.85→0.9",
+      "number_of_proposed_replacements": 4,
+      "tool_result_record_present": true
+    }
+  ],
+  "redacted_terminal_excerpt": [
+    {
+      "line_in_terminal_output": 5,
+      "text": "EXPERIMENT: Ablation Study"
+    },
+    {
+      "line_in_terminal_output": 9,
+      "text": "EXPERIMENT: SOTA Comparison [Full System]"
+    },
+    {
+      "line_in_terminal_output": 10,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 11,
+      "text": "Config: RAG=True, Recovery=True, Memory=True, SG=True, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 15,
+      "text": "  => SG_red_cup: 90.0% (27/30)"
+    },
+    {
+      "line_in_terminal_output": 18,
+      "text": "  => SG_green_apple: 60.0% (18/30)"
+    },
+    {
+      "line_in_terminal_output": 21,
+      "text": "  => SG_blue_bottle: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 24,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 27,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 30,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 33,
+      "text": "  => IT_cup_near_vase: 83.3% (25/30)"
+    },
+    {
+      "line_in_terminal_output": 36,
+      "text": "  => IT_apple_near_glass: 63.3% (19/30)"
+    },
+    {
+      "line_in_terminal_output": 39,
+      "text": "  => IT_ball_behind_box: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 42,
+      "text": "  => IT_phone_near_vase: 10.0% (3/30)"
+    },
+    {
+      "line_in_terminal_output": 45,
+      "text": "  => LH_all_fruits: 56.7% (17/30)"
+    },
+    {
+      "line_in_terminal_output": 48,
+      "text": "  => LH_clear_table: 76.7% (23/30)"
+    },
+    {
+      "line_in_terminal_output": 50,
+      "text": "  SUMMARY [Full System]:"
+    },
+    {
+      "line_in_terminal_output": 51,
+      "text": "    single_grasp: 91.7% ± 14.6%"
+    },
+    {
+      "line_in_terminal_output": 52,
+      "text": "    interactive: 64.2% ± 33.9%"
+    },
+    {
+      "line_in_terminal_output": 53,
+      "text": "    long_horizon: 66.7% ± 10.0%"
+    },
+    {
+      "line_in_terminal_output": 54,
+      "text": "    Overall: 78.3% ± 26.2%"
+    },
+    {
+      "line_in_terminal_output": 55,
+      "text": "    Avg attempts: 2.48, Recovery rate: 53.3%"
+    },
+    {
+      "line_in_terminal_output": 58,
+      "text": "EXPERIMENT: SOTA Comparison [w/o Recovery]"
+    },
+    {
+      "line_in_terminal_output": 59,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 60,
+      "text": "Config: RAG=True, Recovery=False, Memory=True, SG=True, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 64,
+      "text": "  => SG_red_cup: 36.7% (11/30)"
+    },
+    {
+      "line_in_terminal_output": 67,
+      "text": "  => SG_green_apple: 10.0% (3/30)"
+    },
+    {
+      "line_in_terminal_output": 70,
+      "text": "  => SG_blue_bottle: 90.0% (27/30)"
+    },
+    {
+      "line_in_terminal_output": 73,
+      "text": "  => SG_banana: 63.3% (19/30)"
+    },
+    {
+      "line_in_terminal_output": 76,
+      "text": "  => SG_white_bowl: 80.0% (24/30)"
+    },
+    {
+      "line_in_terminal_output": 79,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 82,
+      "text": "  => IT_cup_near_vase: 33.3% (10/30)"
+    },
+    {
+      "line_in_terminal_output": 85,
+      "text": "  => IT_apple_near_glass: 13.3% (4/30)"
+    },
+    {
+      "line_in_terminal_output": 88,
+      "text": "  => IT_ball_behind_box: 80.0% (24/30)"
+    },
+    {
+      "line_in_terminal_output": 91,
+      "text": "  => IT_phone_near_vase: 6.7% (2/30)"
+    },
+    {
+      "line_in_terminal_output": 94,
+      "text": "  => LH_all_fruits: 10.0% (3/30)"
+    },
+    {
+      "line_in_terminal_output": 97,
+      "text": "  => LH_clear_table: 36.7% (11/30)"
+    },
+    {
+      "line_in_terminal_output": 99,
+      "text": "  SUMMARY [w/o Recovery]:"
+    },
+    {
+      "line_in_terminal_output": 100,
+      "text": "    single_grasp: 63.3% ± 31.3%"
+    },
+    {
+      "line_in_terminal_output": 101,
+      "text": "    interactive: 33.3% ± 28.7%"
+    },
+    {
+      "line_in_terminal_output": 102,
+      "text": "    long_horizon: 23.3% ± 13.3%"
+    },
+    {
+      "line_in_terminal_output": 103,
+      "text": "    Overall: 46.7% ± 32.9%"
+    },
+    {
+      "line_in_terminal_output": 104,
+      "text": "    Avg attempts: 1.33, Recovery rate: 0.0%"
+    },
+    {
+      "line_in_terminal_output": 107,
+      "text": "EXPERIMENT: SOTA Comparison [w/o Memory]"
+    },
+    {
+      "line_in_terminal_output": 108,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 109,
+      "text": "Config: RAG=True, Recovery=True, Memory=False, SG=True, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 113,
+      "text": "  => SG_red_cup: 90.0% (27/30)"
+    },
+    {
+      "line_in_terminal_output": 116,
+      "text": "  => SG_green_apple: 60.0% (18/30)"
+    },
+    {
+      "line_in_terminal_output": 119,
+      "text": "  => SG_blue_bottle: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 122,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 125,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 128,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 131,
+      "text": "  => IT_cup_near_vase: 83.3% (25/30)"
+    },
+    {
+      "line_in_terminal_output": 134,
+      "text": "  => IT_apple_near_glass: 63.3% (19/30)"
+    },
+    {
+      "line_in_terminal_output": 137,
+      "text": "  => IT_ball_behind_box: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 140,
+      "text": "  => IT_phone_near_vase: 10.0% (3/30)"
+    },
+    {
+      "line_in_terminal_output": 143,
+      "text": "  => LH_all_fruits: 33.3% (10/30)"
+    },
+    {
+      "line_in_terminal_output": 146,
+      "text": "  => LH_clear_table: 76.7% (23/30)"
+    },
+    {
+      "line_in_terminal_output": 148,
+      "text": "  SUMMARY [w/o Memory]:"
+    },
+    {
+      "line_in_terminal_output": 149,
+      "text": "    single_grasp: 91.7% ± 14.6%"
+    },
+    {
+      "line_in_terminal_output": 150,
+      "text": "    interactive: 64.2% ± 33.9%"
+    },
+    {
+      "line_in_terminal_output": 151,
+      "text": "    long_horizon: 55.0% ± 21.7%"
+    },
+    {
+      "line_in_terminal_output": 152,
+      "text": "    Overall: 76.4% ± 28.5%"
+    },
+    {
+      "line_in_terminal_output": 153,
+      "text": "    Avg attempts: 2.53, Recovery rate: 54.2%"
+    },
+    {
+      "line_in_terminal_output": 156,
+      "text": "EXPERIMENT: SOTA Comparison [w/o RAG]"
+    },
+    {
+      "line_in_terminal_output": 157,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 158,
+      "text": "Config: RAG=False, Recovery=True, Memory=True, SG=False, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 162,
+      "text": "  => SG_red_cup: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 165,
+      "text": "  => SG_green_apple: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 168,
+      "text": "  => SG_blue_bottle: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 171,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 174,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 177,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 180,
+      "text": "  => IT_cup_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 183,
+      "text": "  => IT_apple_near_glass: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 186,
+      "text": "  => IT_ball_behind_box: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 189,
+      "text": "  => IT_phone_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 192,
+      "text": "  => LH_all_fruits: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 195,
+      "text": "  => LH_clear_table: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 197,
+      "text": "  SUMMARY [w/o RAG]:"
+    },
+    {
+      "line_in_terminal_output": 198,
+      "text": "    single_grasp: 50.0% ± 50.0%"
+    },
+    {
+      "line_in_terminal_output": 199,
+      "text": "    interactive: 0.0% ± 0.0%"
+    },
+    {
+      "line_in_terminal_output": 200,
+      "text": "    long_horizon: 0.0% ± 0.0%"
+    },
+    {
+      "line_in_terminal_output": 201,
+      "text": "    Overall: 25.0% ± 43.3%"
+    },
+    {
+      "line_in_terminal_output": 202,
+      "text": "    Avg attempts: 1.33, Recovery rate: 0.0%"
+    },
+    {
+      "line_in_terminal_output": 205,
+      "text": "EXPERIMENT: SOTA Comparison [w/o Scene Graph]"
+    },
+    {
+      "line_in_terminal_output": 206,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 207,
+      "text": "Config: RAG=True, Recovery=True, Memory=True, SG=False, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 211,
+      "text": "  => SG_red_cup: 90.0% (27/30)"
+    },
+    {
+      "line_in_terminal_output": 214,
+      "text": "  => SG_green_apple: 60.0% (18/30)"
+    },
+    {
+      "line_in_terminal_output": 217,
+      "text": "  => SG_blue_bottle: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 220,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 223,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 226,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 229,
+      "text": "  => IT_cup_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 232,
+      "text": "  => IT_apple_near_glass: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 235,
+      "text": "  => IT_ball_behind_box: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 238,
+      "text": "  => IT_phone_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 241,
+      "text": "  => LH_all_fruits: 56.7% (17/30)"
+    },
+    {
+      "line_in_terminal_output": 244,
+      "text": "  => LH_clear_table: 76.7% (23/30)"
+    },
+    {
+      "line_in_terminal_output": 246,
+      "text": "  SUMMARY [w/o Scene Graph]:"
+    },
+    {
+      "line_in_terminal_output": 247,
+      "text": "    single_grasp: 91.7% ± 14.6%"
+    },
+    {
+      "line_in_terminal_output": 248,
+      "text": "    interactive: 25.0% ± 43.3%"
+    },
+    {
+      "line_in_terminal_output": 249,
+      "text": "    long_horizon: 66.7% ± 10.0%"
+    },
+    {
+      "line_in_terminal_output": 250,
+      "text": "    Overall: 65.3% ± 40.5%"
+    },
+    {
+      "line_in_terminal_output": 251,
+      "text": "    Avg attempts: 2.78, Recovery rate: 57.8%"
+    },
+    {
+      "line_in_terminal_output": 254,
+      "text": "EXPERIMENT: SOTA Comparison [Heuristic]"
+    },
+    {
+      "line_in_terminal_output": 255,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 256,
+      "text": "Config: RAG=False, Recovery=True, Memory=False, SG=False, Heuristic=True"
+    },
+    {
+      "line_in_terminal_output": 260,
+      "text": "  => SG_red_cup: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 263,
+      "text": "  => SG_green_apple: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 266,
+      "text": "  => SG_blue_bottle: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 269,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 272,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 275,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 278,
+      "text": "  => IT_cup_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 281,
+      "text": "  => IT_apple_near_glass: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 284,
+      "text": "  => IT_ball_behind_box: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 287,
+      "text": "  => IT_phone_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 290,
+      "text": "  => LH_all_fruits: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 293,
+      "text": "  => LH_clear_table: 96.7% (29/30)"
+    },
+    {
+      "line_in_terminal_output": 295,
+      "text": "  SUMMARY [Heuristic]:"
+    },
+    {
+      "line_in_terminal_output": 296,
+      "text": "    single_grasp: 100.0% ± 0.0%"
+    },
+    {
+      "line_in_terminal_output": 297,
+      "text": "    interactive: 25.0% ± 43.3%"
+    },
+    {
+      "line_in_terminal_output": 298,
+      "text": "    long_horizon: 98.3% ± 1.7%"
+    },
+    {
+      "line_in_terminal_output": 299,
+      "text": "    Overall: 74.7% ± 43.2%"
+    },
+    {
+      "line_in_terminal_output": 300,
+      "text": "    Avg attempts: 1.33, Recovery rate: 0.0%"
+    },
+    {
+      "line_in_terminal_output": 303,
+      "text": "EXPERIMENT: SOTA Comparison [VLM-Only]"
+    },
+    {
+      "line_in_terminal_output": 304,
+      "text": "Trials per task: 30"
+    },
+    {
+      "line_in_terminal_output": 305,
+      "text": "Config: RAG=False, Recovery=False, Memory=False, SG=False, Heuristic=False"
+    },
+    {
+      "line_in_terminal_output": 309,
+      "text": "  => SG_red_cup: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 312,
+      "text": "  => SG_green_apple: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 315,
+      "text": "  => SG_blue_bottle: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 318,
+      "text": "  => SG_banana: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 321,
+      "text": "  => SG_white_bowl: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 324,
+      "text": "  => SG_small_cube: 100.0% (30/30)"
+    },
+    {
+      "line_in_terminal_output": 327,
+      "text": "  => IT_cup_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 330,
+      "text": "  => IT_apple_near_glass: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 333,
+      "text": "  => IT_ball_behind_box: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 336,
+      "text": "  => IT_phone_near_vase: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 339,
+      "text": "  => LH_all_fruits: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 342,
+      "text": "  => LH_clear_table: 0.0% (0/30)"
+    },
+    {
+      "line_in_terminal_output": 344,
+      "text": "  SUMMARY [VLM-Only]:"
+    },
+    {
+      "line_in_terminal_output": 345,
+      "text": "    single_grasp: 50.0% ± 50.0%"
+    },
+    {
+      "line_in_terminal_output": 346,
+      "text": "    interactive: 0.0% ± 0.0%"
+    },
+    {
+      "line_in_terminal_output": 347,
+      "text": "    long_horizon: 0.0% ± 0.0%"
+    },
+    {
+      "line_in_terminal_output": 348,
+      "text": "    Overall: 25.0% ± 43.3%"
+    },
+    {
+      "line_in_terminal_output": 349,
+      "text": "    Avg attempts: 1.33, Recovery rate: 0.0%"
+    },
+    {
+      "line_in_terminal_output": 351,
+      "text": "  [ablation] completed in 8.9s"
+    },
+    {
+      "line_in_terminal_output": 354,
+      "text": "EXPERIMENT: Scene Graph Constraint Evaluation"
+    },
+    {
+      "line_in_terminal_output": 357,
+      "text": "  No Scene Graph: SR=25.0%, ColAvoid=25.0%, ConstSat=0.0%"
+    },
+    {
+      "line_in_terminal_output": 359,
+      "text": "  + Scene Graph: SR=58.3%, ColAvoid=25.0%, ConstSat=0.0%"
+    },
+    {
+      "line_in_terminal_output": 361,
+      "text": "  + Constraints: SR=58.3%, ColAvoid=25.0%, ConstSat=75.0%"
+    },
+    {
+      "line_in_terminal_output": 363,
+      "text": "  [scene_graph] completed in 1.9s"
+    },
+    {
+      "line_in_terminal_output": 366,
+      "text": "EXPERIMENT: HAA-RAG Retrieval Evaluation"
+    },
+    {
+      "line_in_terminal_output": 369,
+      "text": "  HAA-RAG: P@1=0.917, MRR=0.917, AffMatch=0.917"
+    },
+    {
+      "line_in_terminal_output": 370,
+      "text": "  Dual-Path: P@1=0.917, MRR=0.917, AffMatch=0.917"
+    },
+    {
+      "line_in_terminal_output": 371,
+      "text": "  CLIP-Only: P@1=0.667, MRR=0.729, AffMatch=0.633"
+    },
+    {
+      "line_in_terminal_output": 373,
+      "text": "  [retrieval] completed in 0.0s"
+    },
+    {
+      "line_in_terminal_output": 383,
+      "text": "  Saved: results\\iros2026\\ablation_results.json"
+    },
+    {
+      "line_in_terminal_output": 384,
+      "text": "  Saved: results\\iros2026\\scene_graph_results.json"
+    },
+    {
+      "line_in_terminal_output": 385,
+      "text": "  Saved: results\\iros2026\\retrieval_results.json"
+    },
+    {
+      "line_in_terminal_output": 388,
+      "text": "ALL EXPERIMENTS COMPLETE — Total time: 10.9s (0.2 min)"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "目的": "说明论文表 III 恢复对照汇总的产生过程及六个平均耗时的来源边界。",
+  "核验日期": "2026-12-04",
+  "材料类别": "历史编辑记录和终端命令摘录，由审核包整理时只读提取。",
+  "早期汇总": {
+    "file": "Qle1.json",
+    "local_source": "%APPDATA%/Code/User/History/3c300c31/Qle1.json",
+    "source_and_copy_sha256": "e4628a62f605fbc1f7580c529735962fae3e75bd8dde008f9d8fac1eed6f3806",
+    "editor_index": "%APPDATA%/Code/User/History/3c300c31/entries.json",
+    "editor_index_sha256": "07a511e165c533e306a69773620632164f1006ddf6c9ee66d52e8b689b08c079",
+    "editor_resource": "file:///d%3A/trae_proj/Agentic-RAG-VLM/results/iros2026/recovery_effectiveness.json",
+    "editor_saved_UTC_plus_8": "2026-02-24T20:46:06.692+08:00",
+    "creation": {
+      "local_source": "%APPDATA%/Code/User/workspaceStorage/3bb48ea8acef5cccc1a4e492b535691b/chatSessions/71a122f5-2762-4785-b71f-484800acdb9e.jsonl",
+      "source_file_sha256": "07797e6b69fdc4e3500c3e7106caf5e29a2e0ddd9efb2720b38e8fa8cf573e7a",
+      "jsonl_line_number": 528,
+      "source_line_sha256_including_terminator": "94bf33e07bb0ccd7319e5057930c6e5ee69dbf03ff4b4b79642c2851c979ef7b",
+      "tool_name": "create_file",
+      "tool_call_id": "toolu_vrtx_017zfSShFbtSMgfnGG9upnda__vscode-1771916784757",
+      "recorded_round_time_UTC_plus_8": "2026-02-24T20:46:04.416+08:00"
+    },
+    "creation_tool_content_utf8_sha256": "712648d6720698d757b0fc472646f2f09ebe32b318ae8479825932772faed5c1",
+    "comparison": "编辑历史副本保留原 CRLF 字节，与创建文件工具的 content 参数按 LF 归一化后相同。创建工具参数直接列出六组耗时均值。"
+  },
+  "更新汇总": {
+    "file": "update_command.txt",
+    "encoding": "UTF-8，无 BOM，保留原命令，不附加换行。为避免覆盖结果仅以文本提供。",
+    "command_utf8_sha256": "beee671969aec15e4798aeb01e4364cd05c72694a797b892f1c18a76a8614dbd",
+    "record": {
+      "local_source": "%APPDATA%/Code/User/workspaceStorage/3bb48ea8acef5cccc1a4e492b535691b/chatSessions/be34f84a-b77d-4237-b7ce-64c9588df76b.jsonl",
+      "source_file_sha256": "d2344431b29139f9ef8930a92d1707da3c902c99594c5418780efb4b32b44c1a",
+      "jsonl_line_number": 1,
+      "source_line_sha256_including_terminator": "a23bfef7b29f72fb2e967c2a3888c77ac1bbaa7903ca7f60d230691bdd7c6e75",
+      "tool_name": "run_in_terminal",
+      "tool_call_id": "toolu_bdrk_019VWEE8hLVRaPSrAGZsQSGD__vscode-1771990986597",
+      "recorded_round_time_UTC_plus_8": "2026-02-25T17:04:31.257+08:00"
+    },
+    "recorded_terminal_output": "Done: 28.3 30.8 43.3",
+    "archive": "historical_source/results/iros2026/recovery_effectiveness.json",
+    "archived_LF_sha256": "a50a7e7ce8ad6e47e09ed27a6b1a3b8fd648f20dc245809e128212ebba670f6f",
+    "操作": "从 ablation_results.json 两组的 summary 读出分类成功率并计算差值，将预置的六项平均耗时随新成功率一同写进 JSON。"
+  },
+  "两版对照": [
+    {
+      "configuration": "without_recovery",
+      "category": "SG",
+      "early_success_pct": 63.3,
+      "archived_success_pct": 63.3,
+      "exec_time_mean_s_in_both_versions": 1.7
+    },
+    {
+      "configuration": "without_recovery",
+      "category": "IT",
+      "early_success_pct": 29.2,
+      "archived_success_pct": 33.3,
+      "exec_time_mean_s_in_both_versions": 2.5
+    },
+    {
+      "configuration": "without_recovery",
+      "category": "LH",
+      "early_success_pct": 26.7,
+      "archived_success_pct": 23.3,
+      "exec_time_mean_s_in_both_versions": 5.8
+    },
+    {
+      "configuration": "with_recovery",
+      "category": "SG",
+      "early_success_pct": 83.9,
+      "archived_success_pct": 91.7,
+      "exec_time_mean_s_in_both_versions": 2.3
+    },
+    {
+      "configuration": "with_recovery",
+      "category": "IT",
+      "early_success_pct": 57.5,
+      "archived_success_pct": 64.2,
+      "exec_time_mean_s_in_both_versions": 3.5
+    },
+    {
+      "configuration": "with_recovery",
+      "category": "LH",
+      "early_success_pct": 51.7,
+      "archived_success_pct": 66.7,
+      "exec_time_mean_s_in_both_versions": 9.1
+    }
+  ],
+  "核验范围": "时间列存在于两份历史汇总。生成和更新记录没有读取、测量或统计逐轮运行时间，本次找到的材料无法核实六项秒数的测量来源。核对成功率时可追至消融逐轮数据。",
+  "提取方式": "按上述行号解析工作区 JSONL，定位指定工具调用 ID，从 arguments 中读取 create_file 参数 content 和 run_in_terminal 参数 command。逐字节复制编辑器快照和更新命令，并核对归档汇总。目录内不含整份会话日志。"
+}

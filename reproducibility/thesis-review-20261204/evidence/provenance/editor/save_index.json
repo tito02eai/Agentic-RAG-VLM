@@ -1,0 +1,131 @@
+{
+  "source": "VS Code local file history, group -ec23e19. Each saved .py file is an original byte copy. Times come from the editor entries.json; working copies may contain incomplete edits.",
+  "entries": [
+    {
+      "id": "xHJI.py",
+      "editor_save_utc8": "2026-02-24T16:10:17.519+08:00",
+      "sha256_on_disk": "6581158f81e68148eb55d28393e4894f4544495ae6002f380439540d8b60f93e",
+      "sha256_with_lf": "7c019efe629e6bd16f7a16e84eb1f074f08aba558c54326ae60bb5d873cd17b2"
+    },
+    {
+      "id": "slnm.py",
+      "editor_save_utc8": "2026-02-24T16:10:57.613+08:00",
+      "sha256_on_disk": "a7929291e4e5b0430f11384c19fb5e3a2b26e19646d481cbab80f76677936d7c",
+      "sha256_with_lf": "98aaaa3a8f34bc8fb4a6b6c0f7b06e437b43b6e6396937f5d261d4d5d0ff2fc0"
+    },
+    {
+      "id": "4l6Z.py",
+      "editor_save_utc8": "2026-02-24T16:15:51.408+08:00",
+      "sha256_on_disk": "1a4e590b60ab758bd33085ccbcbcb9bd77a99e57baeece8ad009989710728f3a",
+      "sha256_with_lf": "489af47fd424f0bb2d147dae0d744fe3e3a896101e1a0351930a6e66c32f43bb"
+    },
+    {
+      "id": "bgTW.py",
+      "editor_save_utc8": "2026-02-24T16:21:45.810+08:00",
+      "sha256_on_disk": "1ba69c010d5674d916ce1f2a23919ce368055025425530c528737a2f7b42a850",
+      "sha256_with_lf": "a102099436896981c4b78a68e35f112bb9f06994be054a73da774d643d1796b8"
+    },
+    {
+      "id": "Tlj3.py",
+      "editor_save_utc8": "2026-02-24T16:22:02.780+08:00",
+      "sha256_on_disk": "76a845460d6e3540c07e1dc3e7de07114eb7335000bb0c0f6bb17e930fbd30a6",
+      "sha256_with_lf": "5858793eccd8969e08bf8859c5654dec6e43f2f7769073c6e70417e249e2fc70"
+    },
+    {
+      "id": "i02U.py",
+      "editor_save_utc8": "2026-02-24T16:24:33.499+08:00",
+      "sha256_on_disk": "6b63926462cd40bc746f712efe8dc7d97d1db0fe1aff4039041b64a31c78e3eb",
+      "sha256_with_lf": "a36632bea656a794fef479d9dfd17a6844220f23c9274604a1d8565c6e484d1c"
+    },
+    {
+      "id": "yQzD.py",
+      "editor_save_utc8": "2026-02-24T16:24:54.404+08:00",
+      "sha256_on_disk": "66081958792951dbf8652f2bbff192e6ffb97f9fd9b31b7387b1be593b309dab",
+      "sha256_with_lf": "035e9ca56a2d1c2fa17c0fe9c1c7fa88dcf1664b646a81fb7f07f6d501da6d21"
+    },
+    {
+      "id": "Zs4a.py",
+      "editor_save_utc8": "2026-02-24T16:25:09.196+08:00",
+      "sha256_on_disk": "f3e0c1985f86ee40f5571f5776901fd355dd691b2a52e23b6a47f320aed97932",
+      "sha256_with_lf": "e3115115ed4c1c3e5e187bfd5a8226f94093afbac39b75231986b5b23b8cea66"
+    },
+    {
+      "id": "Skrz.py",
+      "editor_save_utc8": "2026-02-24T16:25:30.909+08:00",
+      "sha256_on_disk": "274cc7fdb54341c619587799062177421cd40e3132f8f3087372fe9a066cc0c9",
+      "sha256_with_lf": "d0464cb21c27fd477fbb0f92c308508b5833dd6354798053b0d9f752e6649fe0"
+    },
+    {
+      "id": "mPJc.py",
+      "editor_save_utc8": "2026-02-24T16:25:41.323+08:00",
+      "sha256_on_disk": "95dfd85e698efbeb8bc35da3a9d172a4b67ca944a634586b08b78e40691dd348",
+      "sha256_with_lf": "cf78250e99e7a6abf67c920daf2dde05fadfee946096ea231f0d34b62e41dedf"
+    },
+    {
+      "id": "Ywsj.py",
+      "editor_save_utc8": "2026-02-25T15:52:11.426+08:00",
+      "sha256_on_disk": "5a7f03d60f9bb64dcb223e84fdbf3afc0a3d9ac9999de07b6a87efab11ad5b8c",
+      "sha256_with_lf": "ff3af2bced6358e4badd4c8ff8c770dcb9721a42ab5e7aff65fd6220a120b215"
+    },
+    {
+      "id": "sGw2.py",
+      "editor_save_utc8": "2026-02-25T15:52:37.102+08:00",
+      "sha256_on_disk": "65c805a2e5a2d9426c0f382863985202ee1e899eb35381446571420ccef9e062",
+      "sha256_with_lf": "779f56c2d464c6b32fc34583ea159b9a67dd721ddc1b2b7ef7631e3780569c66"
+    },
+    {
+      "id": "X3YX.py",
+      "editor_save_utc8": "2026-02-25T15:52:56.690+08:00",
+      "sha256_on_disk": "c0e2f01c3bdacb0421825ec0034224b1f85274e6bc3f9b2b5cea24851eba74c7",
+      "sha256_with_lf": "c2821ce4e1cd572d7ed9248f42cee33e23e67c073e20e947c3f83984cf99ef69"
+    },
+    {
+      "id": "btRK.py",
+      "editor_save_utc8": "2026-02-25T15:53:04.969+08:00",
+      "sha256_on_disk": "95dfd85e698efbeb8bc35da3a9d172a4b67ca944a634586b08b78e40691dd348",
+      "sha256_with_lf": "cf78250e99e7a6abf67c920daf2dde05fadfee946096ea231f0d34b62e41dedf"
+    },
+    {
+      "id": "dRRV.py",
+      "editor_save_utc8": "2026-02-25T15:53:05.158+08:00",
+      "sha256_on_disk": "161e06fc5c9868458e2d43b9e2f48d7a27c14cb54d9c20e6b2f32512bbc344ba",
+      "sha256_with_lf": "de21fb851f9a170152b86171b92e5452c33eebbbb70fb158d16211cce7c8d851"
+    },
+    {
+      "id": "rhRD.py",
+      "editor_save_utc8": "2026-02-25T15:53:11.165+08:00",
+      "sha256_on_disk": "65c805a2e5a2d9426c0f382863985202ee1e899eb35381446571420ccef9e062",
+      "sha256_with_lf": "779f56c2d464c6b32fc34583ea159b9a67dd721ddc1b2b7ef7631e3780569c66"
+    },
+    {
+      "id": "fzB5.py",
+      "editor_save_utc8": "2026-02-25T16:02:34.377+08:00",
+      "sha256_on_disk": "dac4a84e2cd87658fe5a122cdbd19e85586076d7627ba4df30deda819952f306",
+      "sha256_with_lf": "a8660c4b1c8f79af98ce59311b73145e3e492a23413e6d4eea652f0533608ba1"
+    },
+    {
+      "id": "QR6L.py",
+      "editor_save_utc8": "2026-02-25T16:20:08.466+08:00",
+      "sha256_on_disk": "02c4e2be97dd57d8ee1d711869de585bdba66af1250955c1d345f873cf8debe5",
+      "sha256_with_lf": "85380245819efaa0da948ae8c14be5d14a65998e4a03a4e899b9fac42e91d17d"
+    },
+    {
+      "id": "tv2j.py",
+      "editor_save_utc8": "2026-02-25T16:20:27.811+08:00",
+      "sha256_on_disk": "0375e505ce5472499fa4e5afade5406c43553764115e65f07a8e4ef0b88dbd3a",
+      "sha256_with_lf": "ef35cd4feff13cacda59676b4ec30df9e9de91371c3d02a8346fdc488fc1381c"
+    },
+    {
+      "id": "Yppx.py",
+      "editor_save_utc8": "2026-02-25T16:23:30.972+08:00",
+      "sha256_on_disk": "a25f798852c282c2932d3848f2087f46564bba0c3e1e83a2a6dcb08721468ad2",
+      "sha256_with_lf": "9f9359db888d20b18bd02c1593b178d0d2c4c38a5dba8671a9f6f5dfbcd36c75"
+    },
+    {
+      "id": "IX67.py",
+      "editor_save_utc8": "2026-02-25T16:28:46.702+08:00",
+      "sha256_on_disk": "260db434facc9be9269b0d22d63d4bff089483c4fcd5d6ba41c6526009554b0d",
+      "sha256_with_lf": "cb95c570452abe0343766fb25aae95d651965f24519d66d1d1cd7e50bc3f2740"
+    }
+  ]
+}

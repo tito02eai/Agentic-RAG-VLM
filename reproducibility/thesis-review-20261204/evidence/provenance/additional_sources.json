@@ -1,0 +1,130 @@
+{
+  "snapshot_export_date": "2026-12-04",
+  "additional_files": [
+    {
+      "file": "paper_reference/IROS_manuscript.pdf",
+      "source": "本地六月 IROS 论文归档 / Agentic RAG-VLM.pdf",
+      "sha256": "d5bd896d3d183e9df937b3c494b4e10d3f1d8fbe1fdc0f46920e2d90bfd00480"
+    },
+    {
+      "file": "paper_reference/arxiv_source.zip",
+      "source": "论文原稿 / Agentic-RAG-VLM_arxiv_source.zip",
+      "sha256": "72f314b5e8f290d7580a385ccfa88f8c8560dd84d62dd1c543ef951f253671c4"
+    },
+    {
+      "file": "paper_reference/Agentic-RAG-VLM.tex",
+      "source": "arxiv_source.zip / Agentic-RAG-VLM.tex",
+      "sha256": "1535ae52248e5e6e8cf64f0a6fe43b8c01f97f10dc8ff41e68c11d269f499314"
+    },
+    {
+      "file": "later_reconstruction/experience_bank/experience_bank_seed42.json",
+      "source": "2026-12-03 按历史代码重建 / experience_bank_seed42.json",
+      "sha256": "5019168b93cd85967e3713dd724232a0eb73f47059a73aded035dd874dd34294"
+    },
+    {
+      "file": "later_reconstruction/experience_bank/verification.json",
+      "source": "2026-12-03 按历史代码重建 / verification.json",
+      "sha256": "2dcdcfeff84641b3a3602c4cd9c49fb2fc183ff2a294541d09fc6c72d020f8b8"
+    },
+    {
+      "file": "later_reconstruction/experience_bank/verify_and_export_kb.py",
+      "source": "2026-12-03 恢复 / verify_and_export_kb.py",
+      "sha256": "6566d0bac3fe5f553c8211fdda2d34d3f26cdb1aad14283cb454a5e595e44301"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/run_clip_retrieval.py",
+      "source": "2026-12-03 按原论文重建 / run_clip_retrieval.py",
+      "sha256": "bdcfe5bb6221509784bb04f4de0e09e9846761b3611cd0d9ca4f3d38eac30adc"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/run_qwen_only.py",
+      "source": "2026-12-03 按原论文重建 / run_qwen_only.py",
+      "sha256": "753029369a15b9c80ff7c4fc4aa7ab4b96243f806257060883e9f6854368efa0"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/paper_protocol.json",
+      "source": "2026-12-03 按原论文重建 / paper_protocol.json",
+      "sha256": "0890182914a9a8071dd2dc1f7ef7310f85758e88afde17c5498fe5f23d50ac65"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/__init__.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/__init__.py",
+      "sha256": "595d86398eaf58affc1117fe706aa7763f37858f4a6a843e8cc94bfcc6949938"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/constraints.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/constraints.py",
+      "sha256": "1983385a5e4f7b232c18f8dea72c2c9a08c733fb9cce4d55b6d1d61b208a23c4"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/experience.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/experience.py",
+      "sha256": "d166530745641575d9c7ecde834e999eed152772bcfdbaf292861a545950f2fd"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/memory.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/memory.py",
+      "sha256": "15d6c22d04660670de9951bed0d81aafec67c913e7ac68dc3c02141f800a89df"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/observation.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/observation.py",
+      "sha256": "7c584e0a1102ca19ef50be7fcfd6d755c36820bc9a35579fa7c23a9714b6725b"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/pipeline.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/pipeline.py",
+      "sha256": "4917b88d3f877a4917277d957d23a10457b1a6a035582cd0035a72d5cecd1d01"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/quality.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/quality.py",
+      "sha256": "7291ab016f8770e789281173192113584a1edc1e584c5a2e4e741169662ac0c9"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/qwen_adapter.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/qwen_adapter.py",
+      "sha256": "d1d18b2ad036eade56976849acf9fa00910b6297a5c93132a75acf2f236ba0ba"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/recovery.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/recovery.py",
+      "sha256": "4fe1ed0b5c5a1a26811ed169ed73f88e6e6155b36e64744dcbb33802c31d20b4"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/retrieval.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/retrieval.py",
+      "sha256": "77aae3e0252dda6c0e64e8a5da727aeca10e89f28f8deb43c16e95c6175d1236"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/runtime.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/runtime.py",
+      "sha256": "5df7f11572c80c866375f3c70f19e8da5ee313df9b486bcad99d5431bca88d7e"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/scene.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/scene.py",
+      "sha256": "5a618a26d756891e79f19d726907131611d38889783560ff3ef35c58ee09feb4"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/agentic_rag_vlm/visual.py",
+      "source": "2026-12-03 按原论文重建 / implementation / agentic_rag_vlm/visual.py",
+      "sha256": "7d71bd72bffcfd0777f8f2c76c8e0380096602806c8c78be27ba0058b768315a"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/LICENSE",
+      "source": "2026-12-03 按原论文重建 / implementation / LICENSE",
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/scripts/__init__.py",
+      "source": "2026-12-03 按原论文重建 / implementation / scripts/__init__.py",
+      "sha256": "c6517d5fa5250fc5e4800c7a8ad181de5fdc60847bd8f5cc07375a00416131e1"
+    },
+    {
+      "file": "later_reconstruction/model_interfaces/implementation/scripts/agentic_framework.py",
+      "source": "2026-12-03 按原论文重建 / implementation / scripts/agentic_framework.py",
+      "sha256": "af97b89e89107638a67a0010af46beb0d65684f0e6e483dd49bffb84c06be220"
+    }
+  ]
+}

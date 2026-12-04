@@ -1,0 +1,143 @@
+{
+  "source": "https://arxiv.org/html/2606.31200v1#S5.SS1",
+  "scope": "Published protocol reconstruction. Historical results remain frozen.",
+  "simulator": "Franka Panda analytical simulator",
+  "observation": "RGB-D plus instruction",
+  "models": {
+    "visual_encoder": "openai/clip-vit-large-patch14",
+    "vlm": "Qwen3-VL-8B",
+    "paper_gpu": "NVIDIA RTX 5090 32GB",
+    "paper_precision": "BitsAndBytes INT4 with reported FP8 KV cache"
+  },
+  "evaluation": {
+    "trials_per_task": 30,
+    "formal_configurations": [
+      "Full",
+      "w/o Recovery",
+      "w/o Episodic Memory",
+      "w/o Scene Graph",
+      "Heuristic",
+      "w/o HAA-RAG",
+      "VLM-Only"
+    ],
+    "repetitions": 5,
+    "initial_states": "Pair the same predeclared initial states across compared configurations. Historical per-trial observation inputs and seed logs remain to be located."
+  },
+  "retrieval": {
+    "database_size": 116,
+    "queries": 12,
+    "category_top_k": 30,
+    "affordance_threshold": 0.3,
+    "output_top_k": 3,
+    "score_weights": {
+      "category": 0.2,
+      "affordance": 0.4,
+      "visual_cosine": 0.4
+    },
+    "failed_example_score_multiplier": 0.7
+  },
+  "tasks": [
+    {
+      "id": "SG_cup",
+      "group": "SG",
+      "instruction": "Pick up the ceramic cup.",
+      "historical": "SG_red_cup",
+      "status": "corresponding object"
+    },
+    {
+      "id": "SG_apple",
+      "group": "SG",
+      "instruction": "Pick up the apple.",
+      "historical": "SG_green_apple",
+      "status": "corresponding object"
+    },
+    {
+      "id": "SG_bottle",
+      "group": "SG",
+      "instruction": "Pick up the plastic bottle.",
+      "historical": "SG_blue_bottle",
+      "status": "corresponding object"
+    },
+    {
+      "id": "SG_banana",
+      "group": "SG",
+      "instruction": "Pick up the banana.",
+      "historical": "SG_banana",
+      "status": "corresponding object"
+    },
+    {
+      "id": "SG_bowl",
+      "group": "SG",
+      "instruction": "Pick up the ceramic bowl.",
+      "historical": "SG_white_bowl",
+      "status": "corresponding object"
+    },
+    {
+      "id": "SG_cube",
+      "group": "SG",
+      "instruction": "Pick up the wood cube.",
+      "historical": "SG_small_cube",
+      "status": "corresponding object"
+    },
+    {
+      "id": "IT_cup_near_vase",
+      "group": "IT",
+      "instruction": "Pick up the cup and avoid the adjacent fragile vase.",
+      "historical": "IT_cup_near_vase",
+      "status": "corresponding interaction"
+    },
+    {
+      "id": "IT_ball_behind_box",
+      "group": "IT",
+      "instruction": "Pick up the ball while accounting for the occluding box.",
+      "historical": "IT_ball_behind_box",
+      "status": "corresponding interaction"
+    },
+    {
+      "id": "IT_phone_near_wine_glass",
+      "group": "IT",
+      "instruction": "Pick up the phone beside the wine glass without disturbing the glass.",
+      "historical": "IT_phone_near_vase",
+      "status": "historical neighbor is a vase"
+    },
+    {
+      "id": "IT_screwdriver_side",
+      "group": "IT",
+      "instruction": "Pick up the screwdriver using a side approach suitable for its handle.",
+      "historical": null,
+      "status": "no matching historical task; the historical suite instead has apple near wine glass"
+    },
+    {
+      "id": "LH_clear_table",
+      "group": "LH",
+      "instruction": "Clear the cup, apple and cube from the table in sequence.",
+      "historical": "LH_clear_table",
+      "status": "historical objects are cup, bottle and bowl"
+    },
+    {
+      "id": "LH_sort_fragility",
+      "group": "LH",
+      "instruction": "Sort three objects by fragility.",
+      "historical": null,
+      "status": "no matching historical task; the historical suite instead has all fruits"
+    }
+  ],
+  "analytical_scoring": {
+    "source": "https://arxiv.org/html/2606.31200v1#S4.SS4",
+    "tabletop_dimensions_m": [
+      0.6,
+      0.8
+    ],
+    "gripper_max_aperture_m": 0.08,
+    "max_retries": 3,
+    "weights": {
+      "position_accuracy": 0.2,
+      "width_compatibility": 0.15,
+      "force_appropriateness": 0.1,
+      "grasp_type_matching": 0.15,
+      "approach_clearance": 0.15,
+      "object_difficulty": 0.1,
+      "grip_security": 0.15
+    }
+  }
+}

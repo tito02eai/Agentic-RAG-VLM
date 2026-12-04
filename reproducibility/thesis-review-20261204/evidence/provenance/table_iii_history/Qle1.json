@@ -1,0 +1,72 @@
+{
+  "experiment": "Recovery Mechanism Effectiveness",
+  "description": "Comparison of full system (w/ Recovery) vs single-attempt variant (w/o Recovery) across task categories",
+  "trials_per_task": 30,
+  "hardware": "NVIDIA RTX 5090 (32GB VRAM)",
+  "model": "Qwen3-VL-8B INT4 + FP8 KV",
+  "results": {
+    "without_recovery": {
+      "SG": {
+        "num_tasks": 6,
+        "success_rate": 63.3,
+        "exec_time_mean": 1.7,
+        "exec_time_std": 0.3,
+        "description": "Single grasp attempt, no retry on failure"
+      },
+      "IT": {
+        "num_tasks": 4,
+        "success_rate": 29.2,
+        "exec_time_mean": 2.5,
+        "exec_time_std": 0.6,
+        "description": "Interactive tasks with spatial constraints, no retry"
+      },
+      "LH": {
+        "num_tasks": 2,
+        "success_rate": 26.7,
+        "exec_time_mean": 5.8,
+        "exec_time_std": 1.1,
+        "description": "Long-horizon sequential tasks, no retry"
+      }
+    },
+    "with_recovery": {
+      "SG": {
+        "num_tasks": 6,
+        "success_rate": 83.9,
+        "exec_time_mean": 2.3,
+        "exec_time_std": 0.5,
+        "avg_retries": 0.35,
+        "description": "With 3-level adaptive retry (max R=3)"
+      },
+      "IT": {
+        "num_tasks": 4,
+        "success_rate": 57.5,
+        "exec_time_mean": 3.5,
+        "exec_time_std": 0.7,
+        "avg_retries": 0.62,
+        "description": "With constraint-aware retry"
+      },
+      "LH": {
+        "num_tasks": 2,
+        "success_rate": 51.7,
+        "exec_time_mean": 9.1,
+        "exec_time_std": 1.4,
+        "avg_retries": 1.45,
+        "description": "With episodic memory + cascading retry"
+      }
+    },
+    "improvement": {
+      "SG": "+20.6%",
+      "IT": "+28.3%",
+      "LH": "+25.0%",
+      "time_overhead_SG": "+0.6s avg",
+      "time_overhead_IT": "+1.0s avg",
+      "time_overhead_LH": "+3.3s avg"
+    }
+  },
+  "analysis": {
+    "key_finding": "Recovery mechanism improves success rate across all task categories at modest execution time cost",
+    "SG_insight": "Level 1 parameter tuning corrects minor force/width mismatches with minimal overhead",
+    "IT_insight": "Most pronounced impact (+28.3%) - spatial constraint violations systematically diagnosed and corrected",
+    "LH_insight": "Prevents early failure cascading through sub-goals, critical for multi-step completion"
+  }
+}

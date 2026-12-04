@@ -1,0 +1,13 @@
+archived_category	archived_task_id	trials_each	Full System	w/o Recovery	w/o Memory	w/o Scene Graph	Heuristic	w/o RAG	VLM-Only
+single_grasp	SG_red_cup	30	27	11	27	27	30	0	0
+single_grasp	SG_green_apple	30	18	3	18	18	30	0	0
+single_grasp	SG_blue_bottle	30	30	27	30	30	30	0	0
+single_grasp	SG_banana	30	30	19	30	30	30	30	30
+single_grasp	SG_white_bowl	30	30	24	30	30	30	30	30
+single_grasp	SG_small_cube	30	30	30	30	30	30	30	30
+interactive	IT_cup_near_vase	30	25	10	25	0	0	0	0
+interactive	IT_apple_near_glass	30	19	4	19	0	0	0	0
+interactive	IT_ball_behind_box	30	30	24	30	30	30	0	0
+interactive	IT_phone_near_vase	30	3	2	3	0	0	0	0
+long_horizon	LH_all_fruits	30	17	3	10	17	30	0	0
+long_horizon	LH_clear_table	30	23	11	23	23	29	0	0
