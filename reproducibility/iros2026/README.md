@@ -21,6 +21,7 @@ python reproducibility/iros2026/verify_historical_retrieval.py --output local/ir
 
 ## 论文与已恢复版本的差异
 
+- **表 II 的完整组（Full System，282/360）。** 在四月版解析评测中，[规划函数](../../historical_source/4f88288/run_full_experiments.py#L864)根据仿真对象属性检索经验，结合成功抓取的记忆和场景约束确定抓法、夹爪开距和力度，失败后[按规则调整并重试](../../historical_source/4f88288/run_full_experiments.py#L1100)；这条执行路径没有调用 Qwen，也没有读取预先生成的模型回答。
 - **表 II 的模型基线。** 归档中名为 VLM-Only 的组成功 90/360。已恢复的[执行分支](../../historical_source/4f88288/run_full_experiments.py#L1417)使用固定抓取参数。论文 `V-A 描述 Qwen3-VL-8B，目前归档缺少能与该表逐轮关联的模型响应及原始观测。90/360 对应归档的固定参数基线。
 - **表 IV 的视觉特征。** 历史检索脚本使用种子控制的 64 维合成视觉向量和 128 维合成文本向量。论文 `III-A 描述 CLIP ViT-L/14 视觉编码，目前缺少该批 116 条经验及 12 个查询的对应原始 RGB。
 - **任务与初态。** [论文协议](paper_protocol.json)标注手机的邻近物体、侧向抓取任务和长程任务在论文与归档版本之间的差异。归档可逐组核对任务编号与试次。历史代码利用 Python `hash(task_id)` 派生试次种子，逐轮结果未单独保存派生种子或完整初态。
