@@ -28,6 +28,8 @@ python reproducibility/iros2026/verify_historical_retrieval.py --output local/ir
 
 ## 后续独立复现入口
 
+**2026-12-06 更新：** [原论文对应实现补充](PAPER_COMPLETION.md)整理本次补齐的 12 任务、模型驱动 Full/基线、单模块消融、Panda FK/IK、执行后约束评价、真实阶段计时与统一入口。所有补充代码和既有原件分别保存；本次只做软件检查及已有记录核验，没有重跑实验。
+
 [论文协议](paper_protocol.json)记录 Franka Panda 解析仿真设定、12 个任务、7 组对照、重试预算、检索超参数及评分权重。复现入口复用仓库现有模型接口，使用新文件记录输入和输出。
 
 [模型接口完善说明](MODEL_RECONSTRUCTION.md)记录 2026 年 12 月 5 日补齐的动作评价链路、CLIP 排名记录、输入要求及离线检查命令。

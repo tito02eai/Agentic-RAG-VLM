@@ -7,7 +7,15 @@
     "prepared_on": "2026-12-05",
     "code_role": "Later implementation of the paper's model-backed interfaces",
     "qwen_execution_scope": "Single-grasp and interactive one-attempt VLM-only analytical evaluation",
-    "long_horizon_status": "Requires fresh observations after each execution and a declared sorting goal",
+    "long_horizon_status": "Supplemental adapter-based runner available; requires real fresh observations, declared sorting goals and execution receipts; no new trial has been run",
+    "supplemental_implementation": {
+      "prepared_on": "2026-12-06",
+      "guide": "PAPER_COMPLETION.md",
+      "entrypoint": "run_paper_completion.py",
+      "scope": "Dated code completion and software tests, not historical results",
+      "components": ["task bindings", "model-backed Full and VLM-only", "single-module ablations", "Panda FK/IK", "post-execution constraints", "disjoint phase timing"],
+      "execution_requires": ["public observations and actual CLIP features", "robot base/TCP transforms", "task-specific environment adapter", "post-execution measurements and placement receipts"]
+    },
     "implementation_choices": {
       "qwen_temperature": 0.0,
       "contact_coordinates": "Original RGB pixel coordinates",
@@ -30,6 +38,399 @@
     "vlm": "Qwen3-VL-8B",
     "paper_gpu": "NVIDIA RTX 5090 32GB",
     "paper_precision": "BitsAndBytes INT4 with reported FP8 KV cache"
+  },
+  "objects": [
+    {
+      "id": "ceramic_cup",
+      "label": "Ceramic cup",
+      "affordance_type": "graspable_handle",
+      "material": "ceramic",
+      "dimensions_cm": {
+        "axes": [
+          8,
+          8,
+          9
+        ]
+      },
+      "fragility": 0.3,
+      "category_aliases": [
+        "cup",
+        "mug"
+      ]
+    },
+    {
+      "id": "apple",
+      "label": "Apple",
+      "affordance_type": "wrappable",
+      "material": "organic",
+      "dimensions_cm": {
+        "diameter": 8
+      },
+      "fragility": 0.1,
+      "category_aliases": [
+        "apple",
+        "fruit"
+      ]
+    },
+    {
+      "id": "plastic_bottle",
+      "label": "Plastic bottle",
+      "affordance_type": "graspable_body",
+      "material": "plastic",
+      "dimensions_cm": {
+        "axes": [
+          7,
+          7,
+          22
+        ]
+      },
+      "fragility": 0.1,
+      "category_aliases": [
+        "bottle",
+        "plastic_bottle"
+      ]
+    },
+    {
+      "id": "banana",
+      "label": "Banana",
+      "affordance_type": "wrappable",
+      "material": "organic",
+      "dimensions_cm": {
+        "axes": [
+          4,
+          4,
+          18
+        ]
+      },
+      "fragility": 0.2,
+      "category_aliases": [
+        "banana",
+        "fruit"
+      ]
+    },
+    {
+      "id": "ceramic_bowl",
+      "label": "Ceramic bowl",
+      "affordance_type": "graspable_edge",
+      "material": "ceramic",
+      "dimensions_cm": {
+        "diameter": 12,
+        "height": 6
+      },
+      "fragility": 0.3,
+      "category_aliases": [
+        "bowl"
+      ]
+    },
+    {
+      "id": "wood_cube",
+      "label": "Wood cube",
+      "affordance_type": "graspable_body",
+      "material": "wood",
+      "dimensions_cm": {
+        "axes": [
+          5,
+          5,
+          5
+        ]
+      },
+      "fragility": 0,
+      "category_aliases": [
+        "cube",
+        "block"
+      ]
+    },
+    {
+      "id": "glass_vase",
+      "label": "Glass vase",
+      "affordance_type": "fragile",
+      "material": "glass",
+      "dimensions_cm": {
+        "axes": [
+          8,
+          8,
+          15
+        ]
+      },
+      "fragility": 0.8,
+      "category_aliases": [
+        "vase",
+        "glass_vase"
+      ]
+    },
+    {
+      "id": "wine_glass",
+      "label": "Wine glass",
+      "affordance_type": "fragile",
+      "material": "glass",
+      "dimensions_cm": {
+        "axes": [
+          7,
+          7,
+          20
+        ]
+      },
+      "fragility": 0.9,
+      "category_aliases": [
+        "glass",
+        "wine_glass",
+        "goblet"
+      ]
+    },
+    {
+      "id": "screwdriver",
+      "label": "Screwdriver",
+      "affordance_type": "tool_handle",
+      "material": "metal",
+      "dimensions_cm": {
+        "axes": [
+          3,
+          3,
+          20
+        ]
+      },
+      "fragility": 0,
+      "category_aliases": [
+        "tool",
+        "screwdriver"
+      ]
+    },
+    {
+      "id": "smartphone",
+      "label": "Smartphone",
+      "affordance_type": "clampable",
+      "material": "mixed",
+      "dimensions_cm": {
+        "axes": [
+          7,
+          1,
+          15
+        ]
+      },
+      "fragility": 0.5,
+      "category_aliases": [
+        "phone",
+        "smartphone",
+        "electronics"
+      ]
+    },
+    {
+      "id": "tennis_ball",
+      "label": "Tennis ball",
+      "affordance_type": "wrappable",
+      "material": "fabric",
+      "dimensions_cm": {
+        "diameter": 6.5
+      },
+      "fragility": 0,
+      "category_aliases": [
+        "ball",
+        "sphere",
+        "tennis_ball"
+      ]
+    },
+    {
+      "id": "toy_block",
+      "label": "Toy block",
+      "affordance_type": "graspable_body",
+      "material": "plastic",
+      "dimensions_cm": {
+        "axes": [
+          4,
+          4,
+          4
+        ]
+      },
+      "fragility": 0,
+      "category_aliases": [
+        "block",
+        "toy",
+        "cube"
+      ]
+    }
+  ],
+  "object_catalogue_notes": {
+    "source": "Paper Table I, manuscript lines 389-400",
+    "category_aliases": "Reconstruction aliases for matching observed semantic categories; the paper does not enumerate the complete category taxonomy.",
+    "dimensions": "Literal centimetre dimensions from Table I; no pose, initial location or camera configuration is implied.",
+    "additional_task_roles": {
+      "occluding_box": {
+        "label": "Occluding box",
+        "category_aliases": [
+          "box"
+        ],
+        "source": "Task suite IT(b); dimensions and physical properties are not specified in Table I."
+      }
+    }
+  },
+  "task_requirements": {
+    "SG_cup": {
+      "required_roles": [
+        "ceramic_cup"
+      ],
+      "target_roles": [
+        "ceramic_cup"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "SG_apple": {
+      "required_roles": [
+        "apple"
+      ],
+      "target_roles": [
+        "apple"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "SG_bottle": {
+      "required_roles": [
+        "plastic_bottle"
+      ],
+      "target_roles": [
+        "plastic_bottle"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "SG_banana": {
+      "required_roles": [
+        "banana"
+      ],
+      "target_roles": [
+        "banana"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "SG_bowl": {
+      "required_roles": [
+        "ceramic_bowl"
+      ],
+      "target_roles": [
+        "ceramic_bowl"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "SG_cube": {
+      "required_roles": [
+        "wood_cube"
+      ],
+      "target_roles": [
+        "wood_cube"
+      ],
+      "protected_roles": [],
+      "scene_kind": "uncluttered_single_target"
+    },
+    "IT_cup_near_vase": {
+      "required_roles": [
+        "ceramic_cup",
+        "glass_vase"
+      ],
+      "target_roles": [
+        "ceramic_cup"
+      ],
+      "protected_roles": [
+        "glass_vase"
+      ],
+      "relation_options": [
+        {
+          "source": "ceramic_cup",
+          "target": "glass_vase",
+          "relation": "adjacent_to"
+        },
+        {
+          "source": "glass_vase",
+          "target": "ceramic_cup",
+          "relation": "adjacent_to"
+        }
+      ]
+    },
+    "IT_ball_behind_box": {
+      "required_roles": [
+        "tennis_ball",
+        "occluding_box"
+      ],
+      "target_roles": [
+        "tennis_ball"
+      ],
+      "protected_roles": [],
+      "relation_options": [
+        {
+          "source": "tennis_ball",
+          "target": "occluding_box",
+          "relation": "behind"
+        },
+        {
+          "source": "occluding_box",
+          "target": "tennis_ball",
+          "relation": "occludes"
+        }
+      ],
+      "occlusion_resolution": {
+        "target_role": "tennis_ball",
+        "occluder_role": "occluding_box"
+      }
+    },
+    "IT_phone_near_wine_glass": {
+      "required_roles": [
+        "smartphone",
+        "wine_glass"
+      ],
+      "target_roles": [
+        "smartphone"
+      ],
+      "protected_roles": [
+        "wine_glass"
+      ],
+      "relation_options": [
+        {
+          "source": "smartphone",
+          "target": "wine_glass",
+          "relation": "adjacent_to"
+        },
+        {
+          "source": "wine_glass",
+          "target": "smartphone",
+          "relation": "adjacent_to"
+        }
+      ]
+    },
+    "IT_screwdriver_side": {
+      "required_roles": [
+        "screwdriver"
+      ],
+      "target_roles": [
+        "screwdriver"
+      ],
+      "protected_roles": [],
+      "required_approach": "side"
+    },
+    "LH_clear_table": {
+      "required_roles": [
+        "ceramic_cup",
+        "apple",
+        "wood_cube"
+      ],
+      "target_roles": [
+        "ceramic_cup",
+        "apple",
+        "wood_cube"
+      ],
+      "protected_roles": [],
+      "scene_kind": "three_object_clearing",
+      "reorderable": true
+    },
+    "LH_sort_fragility": {
+      "required_roles": [],
+      "target_roles": [],
+      "protected_roles": [],
+      "requires_declared_sorting_targets": 3,
+      "requires_declared_sort_order": true,
+      "requires_declared_destinations": true
+    }
   },
   "evaluation": {
     "trials_per_task": 30,
