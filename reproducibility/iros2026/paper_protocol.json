@@ -3,6 +3,28 @@
   "scope": "Published protocol reconstruction. Historical results remain frozen.",
   "simulator": "Franka Panda analytical simulator",
   "observation": "RGB-D plus instruction",
+  "reconstruction": {
+    "prepared_on": "2026-12-05",
+    "code_role": "Later implementation of the paper's model-backed interfaces",
+    "qwen_execution_scope": "Single-grasp and interactive one-attempt VLM-only analytical evaluation",
+    "long_horizon_status": "Requires fresh observations after each execution and a declared sorting goal",
+    "implementation_choices": {
+      "qwen_temperature": 0.0,
+      "contact_coordinates": "Original RGB pixel coordinates",
+      "camera_coordinates": "OpenCV optical convention: x right, y down, z forward",
+      "depth": "Registered metric depth with an explicit scale_to_m",
+      "approach_direction": "Unit vector in the evaluator world frame",
+      "retrieval_query_attributes": "Supplied in the input manifest",
+      "retrieval_mrr_cutoff": 3,
+      "retrieval_mrr_relevance": "Affordance type matches and stored success label is positive"
+    },
+    "unspecified_by_manuscript": [
+      "Exact Qwen prompt, checkpoint revision and sampling settings",
+      "Camera calibration, depth encoding and pixel-to-world conversion",
+      "Retrieval relevance annotations and MRR cutoff",
+      "Complete long-horizon sorting objects, destinations and observation updates"
+    ]
+  },
   "models": {
     "visual_encoder": "openai/clip-vit-large-patch14",
     "vlm": "Qwen3-VL-8B",
@@ -29,6 +51,12 @@
     "category_top_k": 30,
     "affordance_threshold": 0.3,
     "output_top_k": 3,
+    "affordance_score_weights": {
+      "type": 0.5,
+      "material": 0.2,
+      "fragility": 0.15,
+      "region": 0.15
+    },
     "score_weights": {
       "category": 0.2,
       "affordance": 0.4,

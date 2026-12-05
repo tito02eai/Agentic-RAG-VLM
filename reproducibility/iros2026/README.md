@@ -30,10 +30,12 @@ python reproducibility/iros2026/verify_historical_retrieval.py --output local/ir
 
 [论文协议](paper_protocol.json)记录 Franka Panda 解析仿真设定、12 个任务、7 组对照、重试预算、检索超参数及评分权重。复现入口复用仓库现有模型接口，使用新文件记录输入和输出。
 
+[模型接口完善说明](MODEL_RECONSTRUCTION.md)记录 2026 年 12 月 5 日补齐的动作评价链路、CLIP 排名记录、输入要求及离线检查命令。
+
 | 脚本 | 输入 | 输出 |
 | --- | --- | --- |
-| [CLIP 检索](run_clip_retrieval.py) | 上述历史验证脚本导出的 `experience_bank_seed42.json`、对应 116 条记录的 RGB 清单、12 张独立查询图、完整 CLIP ViT-L/14 权重 | 新图像输入上的检索指标和排名 |
-| [Qwen3-VL-8B 调用](run_qwen_only.py) | 论文任务的配准 RGB-D 清单、本地兼容模型接口 | 观测哈希、模型回复和动作建议。解析评分和多轮任务执行尚未接入这个入口。 |
+| [CLIP 检索](run_clip_retrieval.py) | 上述历史验证脚本导出的 `experience_bank_seed42.json`、对应 116 条记录的 RGB 清单、12 张独立查询图、完整 CLIP ViT-L/14 权重 | 新图像输入上的检索指标、逐级得分、排名与图像来源。可选择编码设备和批量。 |
+| [Qwen3-VL-8B 调用](run_qwen_only.py) | 论文任务的配准 RGB-D 清单、兼容模型接口。评价模式另需数值深度、相机内外参和场景状态。 | 观测哈希、模型回复和动作建议。`--evaluate` 将单抓与交互任务的模型动作转换到世界坐标，并送入历史解析评分器。 |
 
 两份入口均支持 `--help` 和 `--check-inputs`。CLIP 图像清单包含 `reference_images` 和 `queries`，参考图提供 `exp_id`、`rgb`、`sha256`、`superclass` 和 `origin`，查询另需 `id`、`category`、`affordance_type`、`material`、`fragility` 和 `region`。Qwen 清单是包含 `task_id`、`trial_id`、`origin`、`rgb`、`depth` 的 JSON 数组，`depth` 为同尺寸配准的深度可视化。两份清单中的文件路径相对清单目录，`origin` 可填 `archived`、`new_render` 或 `new_capture`。
 
