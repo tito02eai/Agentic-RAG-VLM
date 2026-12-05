@@ -1,0 +1,11 @@
+{
+  "protocol":"116_card_new_queries_v1",
+  "source_bank":"all 96 existing source trials; exclude all old queries",
+  "addition":"first 5 of 12 catalog ids sorted by sha256('116_card_new_queries_v1/'+id), four existing skills per object, all failures retained",
+  "bank_c":{"xyzh_scale":[0.97,1.02,1.05],"yaw_deg":-32,"xy_m":[0.505,0.018],"color_scale":0.94},
+  "held_out":{"xyzh_scale":[1.025,0.985,0.975],"yaw_deg":9,"xy_m":[0.53,-0.016],"color_scale":1.02},
+  "query_labels":"physical lift and hold success of each skill on the new held_out scene; lock labels before ranking; retain all 12",
+  "methods":["HAA","CLIP","CLIP+outcome"],
+  "exposure":"new poses, previously studied proxy families, not 12 unseen categories",
+  "scope":"separate cardinality-matched retrieval experiment; no replacement of 96-card system sweep"
+}

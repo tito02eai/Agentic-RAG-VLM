@@ -1,0 +1,22 @@
+{
+  "schema": "agentic_rag_vlm.identity_review.v1",
+  "initial_labels": {
+    "candidate_0": "cube",
+    "candidate_1": "vase",
+    "candidate_2": "cube2",
+    "candidate_3": "cube3"
+  },
+  "effective_labels": {
+    "candidate_0": "cube",
+    "candidate_1": "vase",
+    "candidate_2": "cube2",
+    "candidate_3": "cube3"
+  },
+  "review_calls": 0,
+  "call_files": [],
+  "unresolved_candidates": [],
+  "initial_response_sha256": "7c129273af42861e6ce109215d9628b8f63a70112f64bc5106c6de1ac9cbaff1",
+  "identity_source": "actual_single_crop_vlm_reinspection; no geometry/color identity override",
+  "max_rounds": 2,
+  "max_calls": 6
+}

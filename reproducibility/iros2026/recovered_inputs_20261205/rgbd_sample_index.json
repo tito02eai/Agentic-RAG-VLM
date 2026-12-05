@@ -1,0 +1,107 @@
+{
+  "assembled_on": "2026-12-05",
+  "dataset_role": "Existing YAM MuJoCo engineering RGB-D sample",
+  "original_paper_trial": false,
+  "observation_id": "recovery_disabled_seed_600/observation_001",
+  "source_task": "extended_600 / stacked_sort",
+  "files": {
+    "rgb": {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/top.png",
+      "sha256": "38da9aaf3c43a2da1dc4dc7854109959321b724af78c9bef5c5a88f7487bc424"
+    },
+    "metric_depth": {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/depth_m.npy",
+      "sha256": "586e14c8e0fb44d5c9d05786279c06eeec28db032bc7164bc7486813da08b34b"
+    },
+    "result": {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/result.json",
+      "sha256": "d28311acb991e1e32cc1d0cb76bd31d7f25b36b321583ce2fb7aabfd22c0cdba"
+    },
+    "calibration": {
+      "path": "later_source/local/output/organized_first_grasp/calibration.json",
+      "sha256": "97209787c72eef77c89e09ff53eb047c80bc7689b967d71bfe65a8293c725ab1"
+    },
+    "camera_source": {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/yam.py",
+      "sha256": "9dd90e1039eb0912c48c871d8fd25ab61929f3ab5f75c4a99bbe56e2b160c2d7"
+    }
+  },
+  "depth": {
+    "shape": [
+      480,
+      640
+    ],
+    "dtype": "float32",
+    "scale_to_m": 1.0,
+    "units": "metres along the optical z axis",
+    "all_finite": true,
+    "minimum_m": 0.6461014747619629,
+    "maximum_m": 1.8499878644943237
+  },
+  "camera": {
+    "image_size": [
+      640,
+      480
+    ],
+    "intrinsics": [
+      [
+        579.4112549695428,
+        0,
+        319.5
+      ],
+      [
+        0,
+        579.4112549695428,
+        239.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "camera_to_world": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.3
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        1.1
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "optical_axes": "x right, y down, z forward",
+    "distortion": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "saved_calibration_id": "local-mujoco-74308da3bc7e37df"
+  },
+  "calibration_relationship": "Separate saved calibration configuration; matched to the archived static camera definition and verified against four recorded RGB-D candidate positions",
+  "geometry_check": {
+    "source_candidates_pointer": "/receipts/0/payload/receipt/rgbd_candidates",
+    "selection_rule": "Archived red, green, yellow and purple foreground masks inside each stored bbox; pixel counts must match before projection",
+    "candidate_count": 4,
+    "maximum_coordinate_error_m": 0.0
+  },
+  "paper_domain_relationship": "YAM engineering observation; independent of the Franka analytical paper trials"
+}

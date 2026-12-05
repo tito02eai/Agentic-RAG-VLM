@@ -12,6 +12,7 @@
 | 材料 | 内容 |
 | --- | --- |
 | [毕设源码审核材料与完整下载](reproducibility/thesis-review-20261204/) | 在线查看源码、逐轮记录与逐表核对说明，或下载完整审核包离线核验。 |
+| [已找回的图像、RGB-D 与相机资料](reproducibility/iros2026/recovered_inputs_20261205/) | 历史图像经验关联、后期独立验证原件、数值深度及相机参数，附来源指纹与离线检查入口。 |
 | [论文与 LaTeX](paper/) | 论文 PDF、LaTeX 源文件与插图。 |
 | [历史源码和逐轮记录](historical_source/4f88288/) | 历史解析仿真的源代码、实验配置和主表逐轮结果。 |
 | [结果核验与复现入口](reproducibility/iros2026/) | 表 II 与表 IV 核验、可下载的 116 条解析经验，以及独立的 CLIP 和 Qwen 入口。核验脚本无需模型权重。 |

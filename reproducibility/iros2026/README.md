@@ -32,6 +32,8 @@ python reproducibility/iros2026/verify_historical_retrieval.py --output local/ir
 
 [模型接口完善说明](MODEL_RECONSTRUCTION.md)记录 2026 年 12 月 5 日补齐的动作评价链路、CLIP 排名记录、输入要求及离线检查命令。
 
+[已找回的图像、RGB-D 与相机资料](recovered_inputs_20261205/README.md)提供历史图像经验的关联索引、后期检索与整系统原文件，以及配套 RGB-D 样本的离线检查。
+
 | 脚本 | 输入 | 输出 |
 | --- | --- | --- |
 | [CLIP 检索](run_clip_retrieval.py) | 上述历史验证脚本导出的 `experience_bank_seed42.json`、对应 116 条记录的 RGB 清单、12 张独立查询图、完整 CLIP ViT-L/14 权重 | 新图像输入上的检索指标、逐级得分、排名与图像来源。可选择编码设备和批量。 |

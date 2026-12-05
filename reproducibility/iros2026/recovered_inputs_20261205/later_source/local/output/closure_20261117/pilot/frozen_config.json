@@ -1,0 +1,38 @@
+{
+  "purpose": "Current-code two-arm recovery demonstration on one exposed development state; not original paper trials or statistical evaluation",
+  "study": "recovery_completion_pilot",
+  "seeds": [600],
+  "record_seeds": [600],
+  "iteration_order": "paired_seed",
+  "model_health_required": true,
+  "knowledge_store": "knowledge_base/yam_retention_observed.json",
+  "conditions": [
+    {
+      "name": "recovery_enabled",
+      "mode": "stacked_sort",
+      "friction": 0.7,
+      "memory": true,
+      "recovery": true,
+      "controller_profile": "robust",
+      "recovery_policy": "force_ladder",
+      "scene_variation": "mixed_contact",
+      "mixed_shapes": true,
+      "grounding_repair": true
+    },
+    {
+      "name": "recovery_disabled",
+      "mode": "stacked_sort",
+      "friction": 0.7,
+      "memory": true,
+      "recovery": false,
+      "controller_profile": "robust",
+      "recovery_policy": "force_ladder",
+      "scene_variation": "mixed_contact",
+      "mixed_shapes": true,
+      "grounding_repair": true
+    }
+  ],
+  "claim_boundary": "Existing current dedicated MuJoCo contact path; not official SDK recovery qualification, not hardware, and not VLM-generated force corrections",
+  "policy_authority": "Existing deterministic bounded force adaptation; real VLM perception, review and reflection unchanged",
+  "stop_rule": "Run each declared case at most once; normal failures retained; no prompt, force, budget or seed tuning inside this pilot"
+}

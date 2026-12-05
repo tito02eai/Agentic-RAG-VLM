@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "evidence_kind": "transcribed_published_summary",
+  "raw_trials_recovered": false,
+  "experiments_rerun_for_this_archive": false,
+  "source": {
+    "pdf": "../main_final.pdf",
+    "pdf_sha256": "d5bd896d3d183e9df937b3c494b4e10d3f1d8fbe1fdc0f46920e2d90bfd00480",
+    "tex": "../main_final.tex",
+    "tex_sha256": "7fee48093f4eb3ee7a899d9e8720c4c7adbbbf8df677359b413be0b9ce4d7342",
+    "pdf_pages_are_one_based": true
+  },
+  "protocol_as_reported": {
+    "section": "V-A",
+    "evaluation": "analytical_simulation",
+    "robot": "Franka Emika Panda 7-DoF",
+    "tabletop_m": [0.6, 0.8],
+    "gripper_aperture_mm": [0, 80],
+    "vlm": "Qwen3-VL-8B",
+    "hardware": "NVIDIA RTX 5090 (32 GB)",
+    "weights_precision_as_reported": "INT4 via BitsAndBytes",
+    "kv_cache_precision_as_reported": "FP8",
+    "tasks": {
+      "SG": [
+        "Pick cup",
+        "Pick apple",
+        "Pick bottle",
+        "Pick banana",
+        "Pick bowl",
+        "Pick cube"
+      ],
+      "IT": [
+        "Cup near a fragile glass vase",
+        "Ball behind a box",
+        "Phone near a wine glass",
+        "Screwdriver with a tool-appropriate side grasp"
+      ],
+      "LH": [
+        "Clear a table with cup, apple and cube",
+        "Sort three objects by fragility level"
+      ]
+    },
+    "trials_per_task_as_reported": 30,
+    "trials_per_configuration_as_reported": 360,
+    "separate_complete_repetitions_for_statistics_as_reported": 5,
+    "retrieval_queries_as_reported": 12,
+    "retrieval_experience_records_as_reported": 116,
+    "interactive_trials_table_v_caption_as_reported": 120
+  },
+  "tables": [
+    {
+      "table": "I",
+      "tex_label": "tab:objects",
+      "pdf_page": 5,
+      "columns": ["object", "affordance", "material", "dimensions_cm_as_printed", "fragility"],
+      "rows": [
+        ["Ceramic cup", "Handle", "Ceramic", "8 x 8 x 9", 0.3],
+        ["Apple", "Wrappable", "Organic", "8 (dia.)", 0.1],
+        ["Plastic bottle", "Body", "Plastic", "7 x 7 x 22", 0.1],
+        ["Banana", "Wrappable", "Organic", "4 x 4 x 18", 0.2],
+        ["Ceramic bowl", "Edge", "Ceramic", "12 (dia.) x 6", 0.3],
+        ["Wood cube", "Body", "Wood", "5 x 5 x 5", 0.0],
+        ["Glass vase", "Fragile", "Glass", "8 x 8 x 15", 0.8],
+        ["Wine glass", "Fragile", "Glass", "7 x 7 x 20", 0.9],
+        ["Screwdriver", "Tool handle", "Metal", "3 x 3 x 20", 0.0],
+        ["Smartphone", "Clampable", "Mixed", "7 x 1 x 15", 0.5],
+        ["Tennis ball", "Wrappable", "Fabric", "6.5 (dia.)", 0.0],
+        ["Toy block", "Body", "Plastic", "4 x 4 x 4", 0.0]
+      ]
+    },
+    {
+      "table": "II",
+      "tex_label": "tab:sota",
+      "pdf_page": 6,
+      "columns": ["configuration", "SG_success_pct", "IT_success_pct", "LH_success_pct", "overall_success_pct", "delta_vs_full_pp"],
+      "rows": [
+        ["Ours (Full)", 91.7, 64.2, 66.7, 78.3, null],
+        ["w/o Recovery", 63.3, 33.3, 23.3, 46.7, -31.6],
+        ["w/o Episodic Memory", 91.7, 64.2, 55.0, 76.4, -1.9],
+        ["w/o Scene Graph", 91.7, 25.0, 66.7, 65.3, -13.0],
+        ["Heuristic Baseline", 100.0, 25.0, 98.3, 74.7, -3.6],
+        ["w/o HAA-RAG", 50.0, 0.0, 0.0, 25.0, -53.3],
+        ["VLM-Only", 50.0, 0.0, 0.0, 25.0, -53.3]
+      ]
+    },
+    {
+      "table": "III",
+      "tex_label": "tab:recovery",
+      "pdf_page": 6,
+      "columns": ["method", "category", "success_pct", "mean_time_s"],
+      "rows": [
+        ["w/o Recovery", "SG (6 tasks)", 63.3, 1.7],
+        ["w/o Recovery", "IT (4 tasks)", 33.3, 2.5],
+        ["w/o Recovery", "LH (2 tasks)", 23.3, 5.8],
+        ["w/ Recovery", "SG (6 tasks)", 91.7, 2.3],
+        ["w/ Recovery", "IT (4 tasks)", 64.2, 3.5],
+        ["w/ Recovery", "LH (2 tasks)", 66.7, 9.1]
+      ]
+    },
+    {
+      "table": "IV",
+      "tex_label": "tab:haarag",
+      "pdf_page": 6,
+      "columns": ["method", "P_at_1_pct", "P_at_3_pct", "MRR", "affordance_match_pct"],
+      "rows": [
+        ["HAA-RAG (ours)", 91.7, 91.7, 0.917, 91.7],
+        ["CLIP-Only", 66.7, 66.7, 0.729, 63.3]
+      ]
+    },
+    {
+      "table": "V",
+      "tex_label": "tab:scene_graph",
+      "pdf_page": 7,
+      "columns": ["configuration", "success_pct", "constraint_satisfaction_pct"],
+      "rows": [
+        ["No Scene Graph", 25.0, 0.0],
+        ["+ Scene Graph", 58.3, 0.0],
+        ["+ Constraints", 58.3, 75.0]
+      ]
+    }
+  ],
+  "prose_results_as_reported": {
+    "V-A": {
+      "inference_tokens_per_second": 155.5,
+      "throughput_ratio_vs_fp16": 1.78,
+      "complete_trial_approx_seconds": {"SG": 21, "IT": 25, "LH": 37}
+    },
+    "V-B": {
+      "full_5_run_mean_pct": 78.7,
+      "full_5_run_reported_plus_minus_pp": 1.8,
+      "full_5_run_ci95_pct": [76.4, 81.0],
+      "individual_SG_success_pct_reported": {"banana": 100.0, "cube": 100.0, "apple": 60.0, "cup": 90.0}
+    },
+    "V-C": {
+      "full_average_attempts": 2.48,
+      "recovery_rate_pct": 53.3
+    },
+    "V-F": {
+      "in_distribution_success_pct": 84.4,
+      "near_ood_success_pct": null,
+      "far_ood_success_pct": 54.4
+    }
+  }
+}

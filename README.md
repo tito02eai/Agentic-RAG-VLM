@@ -22,6 +22,7 @@ Observe -> HAA-RAG + scene constraints -> Plan -> VLM review -> Execute
 | Start here | Scope |
 | --- | --- |
 | [Thesis source review and offline archive](reproducibility/thesis-review-20261204/) | Browse the historical code and trial records, download the verified ZIP, or check each paper table against its implementation. |
+| [Recovered image, RGB-D and camera inputs](reproducibility/iros2026/recovered_inputs_20261205/) | Historical image bindings and existing later reconstruction data, with source fingerprints and offline checks. |
 | [Paper PDF and LaTeX](paper/) | The published manuscript and figures. |
 | [Recovered experiment source and trial records](historical_source/4f88288/) | The archived analytical Franka experiments used to recount the paper's main table. |
 | [Result checks and reconstruction](reproducibility/iros2026/) | Table II and IV verification, the downloadable 116-entry analytical experience bank, and separate CLIP/Qwen entry points. The checks need no model weights. |

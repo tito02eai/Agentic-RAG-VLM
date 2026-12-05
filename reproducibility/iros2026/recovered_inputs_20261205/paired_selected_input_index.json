@@ -1,0 +1,490 @@
+{
+  "assembled_on": "2026-12-06",
+  "scope": "Selected existing later reconstruction inputs; complete JSON metadata, selected image attachments",
+  "model": {
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "precision": "bnb NF4, double quant, bf16 compute, default KV not FP8"
+  },
+  "original_paper_trial": false,
+  "stored_initial_states": 450,
+  "stored_observation_records": 570,
+  "selected_observations": 20,
+  "covered_main_tasks": [
+    "IT_ball_box",
+    "IT_cup_vase",
+    "IT_phone_glass",
+    "IT_tool",
+    "LH_clear",
+    "LH_sort",
+    "SG_apple",
+    "SG_banana",
+    "SG_bottle",
+    "SG_bowl",
+    "SG_cube",
+    "SG_cup"
+  ],
+  "coverage_note": "Images outside these selected observations remain on the source workstation; their original hashes are retained in observations.json",
+  "records": [
+    {
+      "observation_id": "IT_ball_box_00_0",
+      "initial_state_id": "IT_ball_box_00",
+      "task": "IT_ball_box",
+      "trial": 0,
+      "target": "tennis_ball",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0.png",
+      "image_sha256": "dbef165ec8026c45f47a1984c73f3d19e9f301be3f06f53a0d1eacf7bea1f765",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0_crop.png",
+      "crop_sha256": "9ef5015a523c10ec8d4971180e24aad8e9947fa667ad386bb875cae947d5d2f4",
+      "bbox": [
+        107,
+        122,
+        139,
+        154
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "IT_cup_vase_00_0",
+      "initial_state_id": "IT_cup_vase_00",
+      "task": "IT_cup_vase",
+      "trial": 0,
+      "target": "ceramic_cup",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0.png",
+      "image_sha256": "fc202d21672ee28221f2ad9f272807f60a2370c73b61b4816ad108e0cc3b1436",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0_crop.png",
+      "crop_sha256": "3549ec806c5f68ec0e4ea78bb0a7f25a577863c0e957b521eaaaa5809265b10f",
+      "bbox": [
+        114,
+        101,
+        151,
+        146
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "IT_phone_glass_00_0",
+      "initial_state_id": "IT_phone_glass_00",
+      "task": "IT_phone_glass",
+      "trial": 0,
+      "target": "smartphone",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0.png",
+      "image_sha256": "510c2ae235d8d72de59816e6a10d5cf8dabd4937b0667000b1c0ff795aac9caf",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0_crop.png",
+      "crop_sha256": "620e988ccd368a04f03294902cc73194afc1a0f2729001648e33aaf261731b47",
+      "bbox": [
+        104,
+        114,
+        158,
+        163
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "IT_tool_00_0",
+      "initial_state_id": "IT_tool_00",
+      "task": "IT_tool",
+      "trial": 0,
+      "target": "screwdriver",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0.png",
+      "image_sha256": "6b3141c8c704fb9da73a2df93c7ce5ce64ade25314ab8044f63026160db4e396",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0_crop.png",
+      "crop_sha256": "3c38bb08565fdbbffbfec61d4bb7d8d8f394e49f91e6836041adacb65781b08f",
+      "bbox": [
+        94,
+        116,
+        161,
+        161
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_clear_00_0",
+      "initial_state_id": "LH_clear_00",
+      "task": "LH_clear",
+      "trial": 0,
+      "target": "ceramic_cup",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0.png",
+      "image_sha256": "8ff780721cca5f54d2acd531f02532c88b01ce7451561a3b8dd826cc0b39d494",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0_crop.png",
+      "crop_sha256": "7d5dee519862a1d51570aee5d79f98869909efcc61fb77aeb2172684651f9068",
+      "bbox": [
+        60,
+        139,
+        105,
+        198
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_clear_00_1",
+      "initial_state_id": "LH_clear_00",
+      "task": "LH_clear",
+      "trial": 0,
+      "target": "apple",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1.png",
+      "image_sha256": "8fea282fb41dc16345fe46a50df48302f52e155c34edcb98a47a64b669c4191c",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1_crop.png",
+      "crop_sha256": "6005d72ec9fdb63d84d846a9064771606e0d35b95d55c38af684fe5bbfa071f2",
+      "bbox": [
+        126,
+        119,
+        163,
+        155
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_clear_00_2",
+      "initial_state_id": "LH_clear_00",
+      "task": "LH_clear",
+      "trial": 0,
+      "target": "wood_cube",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2.png",
+      "image_sha256": "331a8a3557cfbc4f83f2cedceedcf96fd0a386f94b63f2327ab76ca2944ec3b1",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2_crop.png",
+      "crop_sha256": "69370f35b9114830bff3c49efd5819a7b0685328dda543ca1692fd47f05b4977",
+      "bbox": [
+        124,
+        86,
+        155,
+        121
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_sort_00_0",
+      "initial_state_id": "LH_sort_00",
+      "task": "LH_sort",
+      "trial": 0,
+      "target": "plastic_bottle",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0.png",
+      "image_sha256": "527ba8f33b003b22791028adf74356bfdfa6c6cbc426e2e2f13a9ac543c7aaf2",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0_crop.png",
+      "crop_sha256": "e1cee245acbb911a08d370cfc5cf4660d4b3093ef007eecf359dead3dcde6269",
+      "bbox": [
+        64,
+        96,
+        108,
+        188
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_sort_00_1",
+      "initial_state_id": "LH_sort_00",
+      "task": "LH_sort",
+      "trial": 0,
+      "target": "toy_block",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1.png",
+      "image_sha256": "1812c62d6a28dddfbde517e055661924be3c00c36a4927c29198d2944b8c570c",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1_crop.png",
+      "crop_sha256": "e9b1d3bb267617292583dd8d17e8c39d0ff44ccf022fbc16617af513c782c1bf",
+      "bbox": [
+        131,
+        125,
+        155,
+        154
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "LH_sort_00_2",
+      "initial_state_id": "LH_sort_00",
+      "task": "LH_sort",
+      "trial": 0,
+      "target": "wood_cube",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2.png",
+      "image_sha256": "03bfc23cfbf667ff80acbeee74c6dca9271ef1bce9a558999e94e6d8eddc716c",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2_crop.png",
+      "crop_sha256": "68b45f16eb48ac0d48e050ee5c7161793471ab68eb2e5b831d4e16e7d50ad0da",
+      "bbox": [
+        133,
+        85,
+        158,
+        117
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "OOD_far_00_0",
+      "initial_state_id": "OOD_far_00",
+      "task": "OOD_far",
+      "trial": 0,
+      "target": "puck",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0.png",
+      "image_sha256": "bb9e90cc68327a7651b2ffc051a5b61b38d0a1e11f472275a48513b9e2b11efa",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0_crop.png",
+      "crop_sha256": "603ec995b9cf7b819348608f76008b34b97b2846eefa2a7d58575e34ef8fb896",
+      "bbox": [
+        109,
+        126,
+        139,
+        154
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "OOD_id_00_0",
+      "initial_state_id": "OOD_id_00",
+      "task": "OOD_id",
+      "trial": 0,
+      "target": "wood_cube",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0.png",
+      "image_sha256": "159ddc7a9768ab011b8e255314b2f3b8275343ad0c69affd9a797dafdc6d64d4",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0_crop.png",
+      "crop_sha256": "aeece3c903267ab1811dfa3bc68906d54a432beefe9d1691857bffa6eb35eba1",
+      "bbox": [
+        117,
+        118,
+        150,
+        157
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "OOD_near_00_0",
+      "initial_state_id": "OOD_near_00",
+      "task": "OOD_near",
+      "trial": 0,
+      "target": "wood_cube",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0.png",
+      "image_sha256": "a8565e357dd4c0737b9b26c8604ebd143a0bbe77de150870f6744de1555ff6d9",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0_crop.png",
+      "crop_sha256": "f3094bb7ec4362056c13858fab779d114653a6d1a73e90f086c9f90ba74f2bcb",
+      "bbox": [
+        108,
+        118,
+        142,
+        160
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_apple_00_0",
+      "initial_state_id": "SG_apple_00",
+      "task": "SG_apple",
+      "trial": 0,
+      "target": "apple",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0.png",
+      "image_sha256": "e6d7753957203b90ca8538fc957c84eeb3aa9b80a160901235e6ae6e293fdc6d",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0_crop.png",
+      "crop_sha256": "f10b91416bf1ff3ed3c612959ae784abd88d0d691fda4960228e0edab41883aa",
+      "bbox": [
+        122,
+        117,
+        157,
+        152
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_banana_00_0",
+      "initial_state_id": "SG_banana_00",
+      "task": "SG_banana",
+      "trial": 0,
+      "target": "banana",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0.png",
+      "image_sha256": "47476b7dff7fc13d5e7f9c4693d74eefea4da254915393920a10ce32725c9aaa",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0_crop.png",
+      "crop_sha256": "07ddc07566dc16c2c4d730cb60f8fb6e54f42918b1b041d13cad27a277668b00",
+      "bbox": [
+        94,
+        127,
+        166,
+        160
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_bottle_00_0",
+      "initial_state_id": "SG_bottle_00",
+      "task": "SG_bottle",
+      "trial": 0,
+      "target": "plastic_bottle",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0.png",
+      "image_sha256": "5457d9aad1b3835ad7fb9a036ab82e2281e406c98b0d22aa24ea3800cafeb851",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0_crop.png",
+      "crop_sha256": "d8028f57705a8b46f595814ef0700765f9f2ba76bfd053e8f1784eb336252cf0",
+      "bbox": [
+        111,
+        69,
+        148,
+        155
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_bowl_00_0",
+      "initial_state_id": "SG_bowl_00",
+      "task": "SG_bowl",
+      "trial": 0,
+      "target": "ceramic_bowl",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0.png",
+      "image_sha256": "07a320a71a2e00deb471011f8e1f02b3fea417adc92a6fd6bfe8a9c99be48f1e",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0_crop.png",
+      "crop_sha256": "1e183a64beed8f7d239dc808665268d3fcfd5fe53dab5da1ed1fc1b462393bf6",
+      "bbox": [
+        111,
+        111,
+        164,
+        164
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_cube_00_0",
+      "initial_state_id": "SG_cube_00",
+      "task": "SG_cube",
+      "trial": 0,
+      "target": "wood_cube",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0.png",
+      "image_sha256": "e2185fa2f156e3470570f0b65f1f4715fb94b9a271841aa758e79d440c050361",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0_crop.png",
+      "crop_sha256": "6db1f2bae89fcb5d7c4c0998adb0044a2b950208534cec9779ab0758ac95cdda",
+      "bbox": [
+        120,
+        123,
+        155,
+        162
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_cup_00_0",
+      "initial_state_id": "SG_cup_00",
+      "task": "SG_cup",
+      "trial": 0,
+      "target": "ceramic_cup",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0.png",
+      "image_sha256": "29d3c1a2b478300de54665fb3f80eae46aa0b6505f77686d39c1077b1d7f8a90",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0_crop.png",
+      "crop_sha256": "0a10ab69555213da6fdad182b9f6528c0f1736bfac469cb7ea3b01fcd40b762c",
+      "bbox": [
+        111,
+        100,
+        151,
+        153
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    },
+    {
+      "observation_id": "SG_cup_01_0",
+      "initial_state_id": "SG_cup_01",
+      "task": "SG_cup",
+      "trial": 1,
+      "target": "ceramic_cup",
+      "image": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0.png",
+      "image_sha256": "316855c413ffa422cfcb4ef80775df02d90d4329edcb41f3c0597d6126c7234b",
+      "crop": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0_crop.png",
+      "crop_sha256": "333fdce8804286be9c407e34adcb97cbc21f7a99327477994e0f86334b3c008b",
+      "bbox": [
+        120,
+        101,
+        163,
+        154
+      ],
+      "recorded_model_variants": [
+        "bare",
+        "graph",
+        "rag",
+        "both"
+      ]
+    }
+  ]
+}

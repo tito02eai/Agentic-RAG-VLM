@@ -1,0 +1,123 @@
+{
+  "assembled_on": "2026-12-05",
+  "scope": "Existing YAM rendered RGB-D, recorded result, camera source and calibration candidate",
+  "source_repository": "Agentic-Policy/Agentic RAG-VLM (nested project)",
+  "recorded_repository_head": "0a3d391d2ad51358c7a47c5afceb41405d64aea4",
+  "identity_basis": "Per-file SHA-256 from the working tree",
+  "file_count": 16,
+  "total_bytes": 1681075,
+  "files": [
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/top.png",
+      "bytes": 171969,
+      "sha256": "38da9aaf3c43a2da1dc4dc7854109959321b724af78c9bef5c5a88f7487bc424",
+      "remote_relative_path": "local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/top.png",
+      "recorded_mtime_utc": "2026-11-17T02:27:07.663143+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/depth_m.npy",
+      "bytes": 1228928,
+      "sha256": "586e14c8e0fb44d5c9d05786279c06eeec28db032bc7164bc7486813da08b34b",
+      "remote_relative_path": "local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/depth_m.npy",
+      "recorded_mtime_utc": "2026-11-17T02:27:07.664732+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/vlm_response.json",
+      "bytes": 1353,
+      "sha256": "7c129273af42861e6ce109215d9628b8f63a70112f64bc5106c6de1ac9cbaff1",
+      "remote_relative_path": "local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/vlm_response.json",
+      "recorded_mtime_utc": "2026-11-17T02:27:09.620154+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/grounding_decision.json",
+      "bytes": 630,
+      "sha256": "db9effc743f329c5efaa5ba3dbe76875e5085df0dd4d63357b4626f9d4267090",
+      "remote_relative_path": "local/output/closure_20261117/pilot/recovery_disabled_seed_600/observation_001/grounding_decision.json",
+      "recorded_mtime_utc": "2026-11-17T02:27:09.621207+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/frozen_config.json",
+      "bytes": 1476,
+      "sha256": "5cffb98ffe13aa0b2807f2e5242ced7ed7ab8191d1f9921006555b3718ecffa5",
+      "remote_relative_path": "local/output/closure_20261117/pilot/frozen_config.json",
+      "recorded_mtime_utc": "2026-11-17T02:25:36.327952+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/summary.json",
+      "bytes": 4155,
+      "sha256": "58fa672fe8d7c117c9ab1551739297b2a5c0667b08cedc85fff1b9349cf9a57d",
+      "remote_relative_path": "local/output/closure_20261117/pilot/summary.json",
+      "recorded_mtime_utc": "2026-11-17T02:27:17.798346+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/model_health.json",
+      "bytes": 715,
+      "sha256": "c6d2aea71b2e5ade789cc5fab0680824e2515a6b37b370f5b275702e767cf443",
+      "remote_relative_path": "local/output/closure_20261117/pilot/model_health.json",
+      "recorded_mtime_utc": "2026-11-17T02:25:36.328167+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/recovery_disabled_seed_600/result.json",
+      "bytes": 155491,
+      "sha256": "d28311acb991e1e32cc1d0cb76bd31d7f25b36b321583ce2fb7aabfd22c0cdba",
+      "remote_relative_path": "local/output/closure_20261117/pilot/recovery_disabled_seed_600/result.json",
+      "recorded_mtime_utc": "2026-11-17T02:27:16.906496+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/scripts/run_yam_physics.py",
+      "bytes": 16467,
+      "sha256": "2b0496c3c79768ec69e29c6e43d25d75d699d3c9a27a27769e2100cf96b7dfcb",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/scripts/run_yam_physics.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.108330+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/yam.py",
+      "bytes": 18116,
+      "sha256": "9dd90e1039eb0912c48c871d8fd25ab61929f3ab5f75c4a99bbe56e2b160c2d7",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/yam.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035814+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/geometry.py",
+      "bytes": 3565,
+      "sha256": "64cb635a06f8a09b6d3e8b60c178631f5dd304513d06b65e6489120e371cec55",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/geometry.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035311+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/extended.py",
+      "bytes": 21204,
+      "sha256": "b48fe3383ed13d57df14ba5ac1cce1a3e0c8b9bf5259a6c1e96598a377bf1b01",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/extended.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035257+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/guarded.py",
+      "bytes": 17674,
+      "sha256": "4725bd0786de2c8fcc10bb6a7bf0cdda756b38dd947f8a3f9594d01d0914e76c",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/guarded.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035400+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/robust.py",
+      "bytes": 15174,
+      "sha256": "0e788ac5ae3e9d6331c3ae092adfadb6de43753d4720a5ccb904f69af68224da",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/robust.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035712+00:00"
+    },
+    {
+      "path": "later_source/local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/protocol_gateway.py",
+      "bytes": 21022,
+      "sha256": "82d4f4495b0ad3bd6033105d3e9033ef85a1bf418c43c98db62e98eced9fa9ed",
+      "remote_relative_path": "local/output/closure_20261117/pilot/source/agentic_rag_vlm/simulation/protocol_gateway.py",
+      "recorded_mtime_utc": "2026-11-17T02:25:37.035616+00:00"
+    },
+    {
+      "path": "later_source/local/output/organized_first_grasp/calibration.json",
+      "bytes": 3136,
+      "sha256": "97209787c72eef77c89e09ff53eb047c80bc7689b967d71bfe65a8293c725ab1",
+      "remote_relative_path": "local/output/organized_first_grasp/calibration.json",
+      "recorded_mtime_utc": "2026-11-08T12:09:21.007523+00:00"
+    }
+  ]
+}

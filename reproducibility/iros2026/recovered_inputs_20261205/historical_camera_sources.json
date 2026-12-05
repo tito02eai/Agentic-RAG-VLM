@@ -1,0 +1,56 @@
+{
+  "assembled_on": "2026-12-05",
+  "scope": "Camera settings recovered from source; matched saved trial RGB-D remains unlocated",
+  "candidates": [
+    {
+      "role": "RGB demonstration camera",
+      "source": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/scripts/record_demo_video.py",
+      "sha256": "10f0e7f773fdb9c0cd70f066f58c417c01a8c66152774c691699ece09730040a",
+      "configuration": {
+        "distance": 1.2,
+        "yaw_degrees": 45,
+        "pitch_degrees": -30,
+        "target": [
+          0.45,
+          0,
+          0.625
+        ],
+        "vertical_fov_degrees": 60,
+        "near_m": 0.01,
+        "far_m": 10
+      },
+      "interpretation": "The archived capture call retains RGB and discards the depth return."
+    },
+    {
+      "role": "Legacy PyBullet camera default",
+      "source": "historical_source/4f88288/robot_grasp_rag/simulation/pybullet_env.py",
+      "sha256": "007d85d1bcb9baa513b719ae910ae623c5e332e46213235e7420121a13c182d3",
+      "configuration": {
+        "width": 640,
+        "height": 480,
+        "vertical_fov_degrees": 60,
+        "near_m": 0.01,
+        "far_m": 10,
+        "eye": [
+          0.5,
+          0,
+          0.8
+        ],
+        "target": [
+          0.5,
+          0,
+          0.2
+        ],
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "interpretation": "Default view direction is collinear with up. Returned depth is the unconverted OpenGL depth buffer.",
+      "original_git_blob": "1134bac334242de070d25c8875246bea71fae27f",
+      "original_path": "robot_grasp_rag/simulation/pybullet_env.py",
+      "original_commit": "eaf968f60d38e2525b375afb24ade25b0f53d39e"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "protocol": "table_iv_independent_geometry_proxy_v1",
+  "paper_result_used_as_target": false,
+  "scope": "New Table IV-style conditional strategy retrieval; not original results or full Agent evaluation.",
+  "robot": "PyBullet bundled Franka Panda, parallel gripper, DIRECT CPU",
+  "table_xy_m": [0.6, 0.8],
+  "table_z_m": 0.62,
+  "physics_hz": 240,
+  "gravity_m_s2": 9.81,
+  "solver_iterations": 100,
+  "force_limit_n_per_finger": 22,
+  "full_aperture_m": 0.08,
+  "object_friction": 0.85,
+  "finger_friction": 1.3,
+  "retention": {
+    "lift_command_m": 0.15,
+    "minimum_final_object_rise_m": 0.09,
+    "minimum_consecutive_bilateral_hold_steps": 72,
+    "hold_steps": 96,
+    "max_pick_tcp_residual_m": 0.012
+  },
+  "variants": {
+    "bank_a": {"xyzh_scale": [0.96, 1.04, 0.96], "yaw_deg": -15, "xy_m": [0.50, -0.02], "color_scale": 0.87},
+    "bank_b": {"xyzh_scale": [1.04, 0.96, 1.04], "yaw_deg": 22, "xy_m": [0.54, 0.025], "color_scale": 1.08},
+    "query": {"xyzh_scale": [1.0, 1.0, 1.0], "yaw_deg": 37, "xy_m": [0.52, 0.0], "color_scale": 1.0}
+  },
+  "skills": {
+    "center_x": {"offset_x_width": 0.0, "z_height": 0.55, "yaw_deg": 90},
+    "center_y": {"offset_x_width": 0.0, "z_height": 0.55, "yaw_deg": 0},
+    "edge_x": {"offset_x_width": 0.46, "z_height": 0.78, "yaw_deg": 90},
+    "edge_y": {"offset_x_width": 0.62, "z_height": 0.64, "yaw_deg": 0}
+  },
+  "objects": [
+    {"id":"ceramic_cup","category":"cup","superclass":"vessel","type":"graspable_handle","material":"ceramic","fragility":0.3,"region":"handle","shape":"cup","xyz_cm":[8,8,9],"mass_kg":0.19,"rgb":[0.61,0.26,0.19]},
+    {"id":"apple","category":"apple","superclass":"produce","type":"wrappable","material":"organic","fragility":0.1,"region":"body","shape":"sphere","xyz_cm":[8,8,8],"mass_kg":0.13,"rgb":[0.62,0.14,0.18]},
+    {"id":"plastic_bottle","category":"bottle","superclass":"vessel","type":"graspable_body","material":"plastic","fragility":0.1,"region":"body","shape":"bottle","xyz_cm":[7,7,22],"mass_kg":0.11,"rgb":[0.31,0.58,0.58]},
+    {"id":"banana","category":"banana","superclass":"produce","type":"wrappable","material":"organic","fragility":0.2,"region":"body","shape":"capsule","xyz_cm":[18,4,4],"mass_kg":0.12,"rgb":[0.78,0.61,0.14]},
+    {"id":"ceramic_bowl","category":"bowl","superclass":"vessel","type":"graspable_edge","material":"ceramic","fragility":0.3,"region":"rim","shape":"bowl","xyz_cm":[12,12,6],"mass_kg":0.20,"rgb":[0.38,0.47,0.31]},
+    {"id":"wood_cube","category":"block","superclass":"rigid_body","type":"graspable_body","material":"wood","fragility":0.0,"region":"body","shape":"box","xyz_cm":[5,5,5],"mass_kg":0.07,"rgb":[0.57,0.43,0.27]},
+    {"id":"glass_vase","category":"vase","superclass":"vessel","type":"fragile","material":"glass","fragility":0.8,"region":"body","shape":"cylinder","xyz_cm":[8,8,15],"mass_kg":0.18,"rgb":[0.36,0.54,0.34]},
+    {"id":"wine_glass","category":"wine_glass","superclass":"vessel","type":"fragile","material":"glass","fragility":0.9,"region":"stem","shape":"stemware","xyz_cm":[7,7,20],"mass_kg":0.11,"rgb":[0.53,0.64,0.70]},
+    {"id":"screwdriver","category":"screwdriver","superclass":"tool","type":"tool_handle","material":"metal","fragility":0.0,"region":"handle","shape":"screwdriver","xyz_cm":[20,3,3],"mass_kg":0.13,"rgb":[0.25,0.29,0.57]},
+    {"id":"smartphone","category":"phone","superclass":"tool","type":"clampable","material":"mixed","fragility":0.5,"region":"edge","shape":"box","xyz_cm":[7,15,1],"mass_kg":0.15,"rgb":[0.17,0.20,0.24]},
+    {"id":"tennis_ball","category":"ball","superclass":"rigid_body","type":"wrappable","material":"fabric","fragility":0.0,"region":"body","shape":"sphere","xyz_cm":[6.5,6.5,6.5],"mass_kg":0.057,"rgb":[0.58,0.73,0.24]},
+    {"id":"toy_block","category":"block","superclass":"rigid_body","type":"graspable_body","material":"plastic","fragility":0.0,"region":"body","shape":"box","xyz_cm":[4,4,4],"mass_kg":0.032,"rgb":[0.24,0.38,0.69]}
+  ],
+  "retrieval": {
+    "category_gate_exact": 1.0,
+    "category_gate_same_superclass": 0.5,
+    "k1": 30,
+    "affordance_weights": [0.5, 0.2, 0.15, 0.15],
+    "affordance_threshold": 0.3,
+    "fusion_weights": [0.2, 0.4, 0.4],
+    "failure_score_multiplier": 0.7,
+    "k": 3,
+    "clip": "openai/clip-vit-large-patch14",
+    "primary_baseline": "CLIP: identical category eligibility, ranked by cosine only",
+    "control_baseline": "CLIP+outcome: identical category eligibility, cosine multiplied by 0.7 for failed source grasps",
+    "tie_break": "lexical SHA256 of protocol ID and record ID; independent of measured outcomes",
+    "relevant": "A strategy independently passed the lift/hold test on the query. Source outcome is a ranking input, not part of this query label.",
+    "zero_relevant_policy": "Retain in primary all-query metrics with zero. Also report on eligible queries explicitly."
+  }
+}

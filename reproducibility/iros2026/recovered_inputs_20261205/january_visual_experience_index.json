@@ -1,0 +1,205 @@
+{
+  "schema": "agentic-rag-vlm.recovered-visual-input-inventory.v1",
+  "assembled_on": "2026-12-05",
+  "scope": "Preserved January visual experience records and their image attachments",
+  "image_origin": "PIL-generated tabletop illustrations from the archived build_knowledge_base.py",
+  "source_export": {
+    "path": "historical_source/lama-vlm-recovery/data_exports/chroma_db.json",
+    "sha256": "f887d330ac3c6c51bbca29fb521d7b4f70a03d1b250ef0fe0468bf17ca186601",
+    "original_database_sha256": "6a254ac190e87e0b8d6acdaa9c140a4b3f222a17831b66e82a54f60c99169308"
+  },
+  "collections": {
+    "grasp_experiences": {
+      "records": 12,
+      "nonzero_visual_embeddings": 12,
+      "text_embedding_dimension": 1024
+    },
+    "grasp_experiences_expanded": {
+      "records": 120,
+      "zero_visual_embeddings": 120
+    }
+  },
+  "paper_116_mapping": "No established per-experience mapping to the February analytical 116-entry bank",
+  "records": [
+    {
+      "experience_id": "exp_20260113_0000",
+      "object_name": "红色马克杯",
+      "category": "cup",
+      "stored_timestamp": "2026-01-13T14:38:16.998402",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0000.jpg",
+      "image_sha256": "0509c4a1bcfeefc9c59f6e8cff49255bba503362c51c7f3ff6fdb20ddbb42c86",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/0",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000610849407
+    },
+    {
+      "experience_id": "exp_20260113_0001",
+      "object_name": "白色咖啡杯",
+      "category": "cup",
+      "stored_timestamp": "2026-01-13T14:38:17.064087",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0001.jpg",
+      "image_sha256": "763793b4a1a9853a1010c61a13f5c28d70a268b0347615a91ef74b997d524efe",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/1",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000396391833
+    },
+    {
+      "experience_id": "exp_20260113_0002",
+      "object_name": "玻璃水杯",
+      "category": "cup",
+      "stored_timestamp": "2026-01-13T14:38:17.124274",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0002.jpg",
+      "image_sha256": "216452041a8536ae8ca84a6f882aeb2de0c8ab7b805e8892c672423f611e7b16",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/2",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000486398035
+    },
+    {
+      "experience_id": "exp_20260113_0003",
+      "object_name": "螺丝刀",
+      "category": "tool",
+      "stored_timestamp": "2026-01-13T14:38:17.163440",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0003.jpg",
+      "image_sha256": "83b215a9ad903662ab283ea7997058c4c5029f238ac860da95f12bc0dc4cd91e",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/3",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 0.999999985323245
+    },
+    {
+      "experience_id": "exp_20260113_0004",
+      "object_name": "钳子",
+      "category": "tool",
+      "stored_timestamp": "2026-01-13T14:38:17.204324",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0004.jpg",
+      "image_sha256": "8725f083efa2a620fe6b5a9e375230b359b0ef90b79b395a65af08f3853a910c",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/4",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 0.9999999986126136
+    },
+    {
+      "experience_id": "exp_20260113_0005",
+      "object_name": "扳手",
+      "category": "tool",
+      "stored_timestamp": "2026-01-13T14:38:17.240960",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0005.jpg",
+      "image_sha256": "5b73eaf71704c0557d07026b62f35ec398424d085a502c74862c3b3e6d36dfa1",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/5",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000674044809
+    },
+    {
+      "experience_id": "exp_20260113_0006",
+      "object_name": "塑料瓶",
+      "category": "container",
+      "stored_timestamp": "2026-01-13T14:38:17.277319",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0006.jpg",
+      "image_sha256": "ba3e84bcf3c579111f8aec9989fffc37482a5784aee7e28128ca616f70cdadeb",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/6",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 0.9999999779228235
+    },
+    {
+      "experience_id": "exp_20260113_0007",
+      "object_name": "金属罐",
+      "category": "container",
+      "stored_timestamp": "2026-01-13T14:38:17.315225",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0007.jpg",
+      "image_sha256": "93e2b9a1515aa662403ae0e213becc1ac396ac8643b27abef0c4a2cbbc48c212",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/7",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000674044809
+    },
+    {
+      "experience_id": "exp_20260113_0008",
+      "object_name": "苹果",
+      "category": "food",
+      "stored_timestamp": "2026-01-13T14:38:17.356018",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0008.jpg",
+      "image_sha256": "d3871be801200ad9d7ed7e3c5710e8cf8fa392ee5e108c38097999fdee6be7c5",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/8",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000610849407
+    },
+    {
+      "experience_id": "exp_20260113_0009",
+      "object_name": "香蕉",
+      "category": "food",
+      "stored_timestamp": "2026-01-13T14:38:17.399723",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0009.jpg",
+      "image_sha256": "a24d98110ba0b77725ef581e0bb3bd22f658b3b227e03bff015afd3dd8625e55",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/9",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 1.0000000445059356
+    },
+    {
+      "experience_id": "exp_20260113_0010",
+      "object_name": "手机",
+      "category": "electronics",
+      "stored_timestamp": "2026-01-13T14:38:17.451897",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0010.jpg",
+      "image_sha256": "8dfe1343e83000dc8f1116dfb2a9726c1d8169987ca88623ed3e761bd8703535",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/10",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 0.999999992807854
+    },
+    {
+      "experience_id": "exp_20260113_0011",
+      "object_name": "遥控器",
+      "category": "electronics",
+      "stored_timestamp": "2026-01-13T14:38:17.496359",
+      "image": "historical_source/lama-vlm-recovery/worktree/robot_grasp_rag/data/grasp_images/exp_20260113_0011.jpg",
+      "image_sha256": "607ae8ceee30509becbb2157f63b6f8b4c5e4d8a5a2b4a7fd6989b6595133c3b",
+      "image_size": [
+        640,
+        480
+      ],
+      "source_export_record_pointer": "/collections/0/records/11",
+      "visual_embedding_dimension": 768,
+      "visual_embedding_l2_norm": 0.999999992807854
+    }
+  ]
+}

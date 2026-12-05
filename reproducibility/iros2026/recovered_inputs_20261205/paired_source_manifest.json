@@ -1,0 +1,382 @@
+{
+  "assembled_on": "2026-12-05",
+  "scope": "Existing paired-run JSON and logs with selected representative RGB/crops; full image set remains on source workstation",
+  "source_repository": "Agentic-Policy/Agentic RAG-VLM (nested project)",
+  "recorded_repository_head": "0a3d391d2ad51358c7a47c5afceb41405d64aea4",
+  "identity_basis": "Per-file SHA-256 from the working tree",
+  "file_count": 53,
+  "total_bytes": 9450090,
+  "files": [
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/episodes.json",
+      "bytes": 3777575,
+      "sha256": "1f43eb90158106c63a6805d7458dbca74336677093d81bfaea68e2888f3fa99e",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/episodes.json",
+      "recorded_mtime_utc": "2026-11-30T01:17:11.015307+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/evaluator_geometry.json",
+      "bytes": 1786106,
+      "sha256": "6da75004029e371ea652e27a10dedc800f93e996e185e0fffd4b495ba2cf9d64",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/evaluator_geometry.json",
+      "recorded_mtime_utc": "2026-11-30T01:02:29.301174+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/freeze.json",
+      "bytes": 2848,
+      "sha256": "9d46fd172d1f54d4d237f1473d370372c49530d028b406d0727d52d87d8ff73d",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/freeze.json",
+      "recorded_mtime_utc": "2026-11-30T01:01:41.741622+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/graph_episodes.json",
+      "bytes": 592487,
+      "sha256": "28e20371079d6b01894c73fccf89f9d8a7c512a3084678b6bab64bdfb12be988",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/graph_episodes.json",
+      "recorded_mtime_utc": "2026-11-30T01:17:11.036307+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0.png",
+      "bytes": 2148,
+      "sha256": "dbef165ec8026c45f47a1984c73f3d19e9f301be3f06f53a0d1eacf7bea1f765",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:01.230061+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0_crop.png",
+      "bytes": 619,
+      "sha256": "9ef5015a523c10ec8d4971180e24aad8e9947fa667ad386bb875cae947d5d2f4",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_ball_box_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:01.231655+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0.png",
+      "bytes": 2897,
+      "sha256": "fc202d21672ee28221f2ad9f272807f60a2370c73b61b4816ad108e0cc3b1436",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:58.406150+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0_crop.png",
+      "bytes": 901,
+      "sha256": "3549ec806c5f68ec0e4ea78bb0a7f25a577863c0e957b521eaaaa5809265b10f",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_cup_vase_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:58.422150+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0.png",
+      "bytes": 3300,
+      "sha256": "510c2ae235d8d72de59816e6a10d5cf8dabd4937b0667000b1c0ff795aac9caf",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:03.991974+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0_crop.png",
+      "bytes": 538,
+      "sha256": "620e988ccd368a04f03294902cc73194afc1a0f2729001648e33aaf261731b47",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_phone_glass_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:03.992547+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0.png",
+      "bytes": 2078,
+      "sha256": "6b3141c8c704fb9da73a2df93c7ce5ce64ade25314ab8044f63026160db4e396",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:06.811885+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0_crop.png",
+      "bytes": 821,
+      "sha256": "3c38bb08565fdbbffbfec61d4bb7d8d8f394e49f91e6836041adacb65781b08f",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/IT_tool_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:06.812736+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0.png",
+      "bytes": 2598,
+      "sha256": "8ff780721cca5f54d2acd531f02532c88b01ce7451561a3b8dd826cc0b39d494",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.590797+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0_crop.png",
+      "bytes": 543,
+      "sha256": "7d5dee519862a1d51570aee5d79f98869909efcc61fb77aeb2172684651f9068",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.592046+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1.png",
+      "bytes": 2172,
+      "sha256": "8fea282fb41dc16345fe46a50df48302f52e155c34edcb98a47a64b669c4191c",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.640795+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1_crop.png",
+      "bytes": 665,
+      "sha256": "6005d72ec9fdb63d84d846a9064771606e0d35b95d55c38af684fe5bbfa071f2",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_1_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.641971+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2.png",
+      "bytes": 1467,
+      "sha256": "331a8a3557cfbc4f83f2cedceedcf96fd0a386f94b63f2327ab76ca2944ec3b1",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.689794+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2_crop.png",
+      "bytes": 278,
+      "sha256": "69370f35b9114830bff3c49efd5819a7b0685328dda543ca1692fd47f05b4977",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_clear_00_2_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:09.690794+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0.png",
+      "bytes": 3153,
+      "sha256": "527ba8f33b003b22791028adf74356bfdfa6c6cbc426e2e2f13a9ac543c7aaf2",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.434612+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0_crop.png",
+      "bytes": 1534,
+      "sha256": "e1cee245acbb911a08d370cfc5cf4660d4b3093ef007eecf359dead3dcde6269",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.436588+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1.png",
+      "bytes": 1464,
+      "sha256": "1812c62d6a28dddfbde517e055661924be3c00c36a4927c29198d2944b8c570c",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.484611+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1_crop.png",
+      "bytes": 164,
+      "sha256": "e9b1d3bb267617292583dd8d17e8c39d0ff44ccf022fbc16617af513c782c1bf",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_1_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.485807+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2.png",
+      "bytes": 1386,
+      "sha256": "03bfc23cfbf667ff80acbeee74c6dca9271ef1bce9a558999e94e6d8eddc716c",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.533609+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2_crop.png",
+      "bytes": 177,
+      "sha256": "68b45f16eb48ac0d48e050ee5c7161793471ab68eb2e5b831d4e16e7d50ad0da",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/LH_sort_00_2_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:15.534702+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0.png",
+      "bytes": 1895,
+      "sha256": "bb9e90cc68327a7651b2ffc051a5b61b38d0a1e11f472275a48513b9e2b11efa",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:26.604259+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0_crop.png",
+      "bytes": 559,
+      "sha256": "603ec995b9cf7b819348608f76008b34b97b2846eefa2a7d58575e34ef8fb896",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_far_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:26.605259+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0.png",
+      "bytes": 1494,
+      "sha256": "159ddc7a9768ab011b8e255314b2f3b8275343ad0c69affd9a797dafdc6d64d4",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:21.244428+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0_crop.png",
+      "bytes": 297,
+      "sha256": "aeece3c903267ab1811dfa3bc68906d54a432beefe9d1691857bffa6eb35eba1",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_id_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:21.245740+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0.png",
+      "bytes": 1515,
+      "sha256": "a8565e357dd4c0737b9b26c8604ebd143a0bbe77de150870f6744de1555ff6d9",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:23.933343+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0_crop.png",
+      "bytes": 319,
+      "sha256": "f3094bb7ec4362056c13858fab779d114653a6d1a73e90f086c9f90ba74f2bcb",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/OOD_near_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:02:23.934558+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0.png",
+      "bytes": 1975,
+      "sha256": "e6d7753957203b90ca8538fc957c84eeb3aa9b80a160901235e6ae6e293fdc6d",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:44.702583+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0_crop.png",
+      "bytes": 647,
+      "sha256": "f10b91416bf1ff3ed3c612959ae784abd88d0d691fda4960228e0edab41883aa",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_apple_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:44.703464+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0.png",
+      "bytes": 2222,
+      "sha256": "47476b7dff7fc13d5e7f9c4693d74eefea4da254915393920a10ce32725c9aaa",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:50.184410+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0_crop.png",
+      "bytes": 902,
+      "sha256": "07ddc07566dc16c2c4d730cb60f8fb6e54f42918b1b041d13cad27a277668b00",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_banana_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:50.185955+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0.png",
+      "bytes": 2744,
+      "sha256": "5457d9aad1b3835ad7fb9a036ab82e2281e406c98b0d22aa24ea3800cafeb851",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:47.427497+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0_crop.png",
+      "bytes": 1215,
+      "sha256": "d8028f57705a8b46f595814ef0700765f9f2ba76bfd053e8f1784eb336252cf0",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bottle_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:47.428497+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0.png",
+      "bytes": 2231,
+      "sha256": "07a320a71a2e00deb471011f8e1f02b3fea417adc92a6fd6bfe8a9c99be48f1e",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:52.935323+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0_crop.png",
+      "bytes": 959,
+      "sha256": "1e183a64beed8f7d239dc808665268d3fcfd5fe53dab5da1ed1fc1b462393bf6",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_bowl_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:52.936975+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0.png",
+      "bytes": 1527,
+      "sha256": "e2185fa2f156e3470570f0b65f1f4715fb94b9a271841aa758e79d440c050361",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:55.684236+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0_crop.png",
+      "bytes": 341,
+      "sha256": "6db1f2bae89fcb5d7c4c0998adb0044a2b950208534cec9779ab0758ac95cdda",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cube_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:55.685236+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0.png",
+      "bytes": 1679,
+      "sha256": "29d3c1a2b478300de54665fb3f80eae46aa0b6505f77686d39c1077b1d7f8a90",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:41.950670+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0_crop.png",
+      "bytes": 478,
+      "sha256": "0a10ab69555213da6fdad182b9f6528c0f1736bfac469cb7ea3b01fcd40b762c",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_00_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:41.951670+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0.png",
+      "bytes": 1696,
+      "sha256": "316855c413ffa422cfcb4ef80775df02d90d4329edcb41f3c0597d6126c7234b",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:42.046667+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0_crop.png",
+      "bytes": 502,
+      "sha256": "333fdce8804286be9c407e34adcb97cbc21f7a99327477994e0f86334b3c008b",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/images/SG_cup_01_0_crop.png",
+      "recorded_mtime_utc": "2026-11-30T01:01:42.048298+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/observations.json",
+      "bytes": 173478,
+      "sha256": "76298d440ad4d4502fffd4a8e7e41bb1e6f6d58029bf689bf87a62dcead9f26b",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/observations.json",
+      "recorded_mtime_utc": "2026-11-30T01:02:29.234176+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/ood_episodes.json",
+      "bytes": 67490,
+      "sha256": "52b20db1a7820b6e27d6e6105dabd0d8cf2800dfe4b55edcf157ffd17c8642aa",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/ood_episodes.json",
+      "recorded_mtime_utc": "2026-11-30T01:17:11.038306+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/retrieval.json",
+      "bytes": 180730,
+      "sha256": "a454c353beb0eb52f7fda17d779a2786984182c8a104cfcc8e074d11f97cdf43",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/retrieval.json",
+      "recorded_mtime_utc": "2026-11-30T01:07:27.084762+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/states.json",
+      "bytes": 167674,
+      "sha256": "719824e02276a8859dc3a80c24b6e6a48d9cd3eeda591fe7994c6626925eb047",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/states.json",
+      "recorded_mtime_utc": "2026-11-30T01:02:29.230176+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/summary.json",
+      "bytes": 3313,
+      "sha256": "cc17d25425bac59a85ab7973ca10271c2f5b1e962609433287d59ec62fdde915",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/summary.json",
+      "recorded_mtime_utc": "2026-11-30T01:17:11.041337+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/vlm.json",
+      "bytes": 1564218,
+      "sha256": "860ddeecf02403c3d9b62944c0ec914c41b04b0a5ad82bc3d35f150deec6dd8a",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/vlm.json",
+      "recorded_mtime_utc": "2026-11-30T01:17:09.159366+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/vlm_run.log",
+      "bytes": 4979,
+      "sha256": "4a90f382116e33d6a6cb37846bbd35ba7ee08f34c3ea8b88d7550a0673a98271",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/vlm_run.log",
+      "recorded_mtime_utc": "2026-11-30T01:16:56.035781+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/warm_online_30_per_task.json",
+      "bytes": 1074896,
+      "sha256": "2e17e60efa9a15928901b13cb2673932d1d3d543addfdabae84b7f3babc1fd13",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/warm_online_30_per_task.json",
+      "recorded_mtime_utc": "2026-11-30T01:32:03.203110+00:00"
+    },
+    {
+      "path": "later_source/paper/published_experiments/rebuild_system/evidence/paired_v1/warm_online_audit.json",
+      "bytes": 196,
+      "sha256": "f5d33d727f14b32a2920dc36700b4bbe938ae06b4f497d2ce719a6581d301673",
+      "remote_relative_path": "paper/published_experiments/rebuild_system/evidence/paired_v1/warm_online_audit.json",
+      "recorded_mtime_utc": "2026-11-30T01:32:19.268147+00:00"
+    }
+  ]
+}

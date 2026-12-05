@@ -1,0 +1,7 @@
+{
+  "gpu": {"name":"NVIDIA GeForce RTX 4090","total_mib":24564,"driver":"580.173.02","exclusive_latency_claim":false},
+  "geometry":{"python":"3.11.6","pybullet":"3.2.5","numpy":"1.26.4","Pillow":"12.1.1","renderer":"ER_TINY_RENDERER, CPU DIRECT"},
+  "retrieval":{"python":"3.11.16","torch":"2.7.0+cu128","torchvision":"0.22.0+cu128","transformers":"4.57.6","numpy":"1.26.0","Pillow":"11.3.0","huggingface-hub":"0.36.2","safetensors":"0.8.0","device":"cpu","model":"openai/clip-vit-large-patch14","identity":"SHA-256-identified embedding space in retrieval.json; must match source experience store"},
+  "planner":{"python":"3.12.13","torch":"2.11.0+cu129","torchvision":"0.26.0+cu129","transformers":"5.13.1","numpy":"2.4.4","Pillow":"11.3.0","bitsandbytes":"0.49.2","accelerate":"1.14.0","huggingface-hub":"1.23.0","safetensors":"0.8.0","weight_source":"Qwen/Qwen3-VL-8B-Instruct","revision":"0c351dd01ed87e9c1b53cbc748cba10e6187ff3b","identity_check":"check_weights.py; 4 official LFS SHA-256 digests","mode":"NF4 double-quant, BF16 compute; no FP8 KV; batched full-image single-forward letter scoring"},
+  "installation_note":"Use separate Python environments for geometry, CPU CLIP and CUDA Qwen (different torch/transformers versions); binary distribution availability depends on platform. These are the direct runtime versions actually read from the host, not a complete cross-platform solver lock."
+}

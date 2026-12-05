@@ -1,0 +1,135 @@
+{
+  "expected_cases": 2,
+  "completed_cases": 2,
+  "dataset_complete": true,
+  "source_sha256": "a5ad4bd2d719ce45b49ae5436c772181a2f8055841a7ef125308eb7c8aae2234",
+  "knowledge_store": "knowledge_base/yam_retention_observed.json",
+  "knowledge_store_sha256": "70ee757127a65b46053398e382ffa7bdd23b0a1f7f6ff90729932c8f332def60",
+  "config_sha256": "5cffb98ffe13aa0b2807f2e5242ced7ed7ab8191d1f9921006555b3718ecffa5",
+  "embedding_space": "openai/clip-vit-large-patch14@sha256:a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+  "evidence_kind": "mujoco_contact_dynamics",
+  "inference_count_contract": "saved_responses_v2",
+  "elapsed_wall_s": 100.68668556213379,
+  "cases": [
+    {
+      "condition": "recovery_enabled",
+      "seed": 600,
+      "physical_success": true,
+      "mode": "stacked_sort",
+      "controller_profile": "robust",
+      "recovery_policy": "force_ladder",
+      "scene_variation": "mixed_contact",
+      "mixed_shapes": true,
+      "planning_policy": "agentic",
+      "retrieval_profile": "haa",
+      "upper_half_width_m": null,
+      "wall_elapsed_s": 89.76737451553345,
+      "outcome": "complete",
+      "exit_code": 0,
+      "attempts": 4,
+      "failed_attempts": 1,
+      "completed_targets": [
+        "cube2",
+        "cube",
+        "cube3"
+      ],
+      "memory_hits": 1,
+      "perception_calls": 11,
+      "reasoner_calls": 5,
+      "identity_review_calls": 0,
+      "vlm_calls": 16,
+      "simulated_time_s": 127.4799999998843,
+      "final_objects": {
+        "cube": {
+          "xyz": [
+            0.2675815723510188,
+            0.16091956629245924,
+            0.017877596863970727
+          ],
+          "destination_error_m": 0.0011207944336871025,
+          "bilateral_lift_seconds": 11.356000000000462,
+          "supported": true
+        },
+        "cube2": {
+          "xyz": [
+            0.17922479101854685,
+            0.12940301426663067,
+            0.01387759686397074
+          ],
+          "destination_error_m": 0.0003611705512790065,
+          "bilateral_lift_seconds": 10.8720000000003,
+          "supported": true
+        },
+        "cube3": {
+          "xyz": [
+            0.31902792836858973,
+            0.03495173468204963,
+            0.016760447239458662
+          ],
+          "destination_error_m": 0.0013127061901926907,
+          "bilateral_lift_seconds": 11.376000000000468,
+          "supported": true
+        }
+      },
+      "directory": "recovery_enabled_seed_600"
+    },
+    {
+      "condition": "recovery_disabled",
+      "seed": 600,
+      "physical_success": false,
+      "mode": "stacked_sort",
+      "controller_profile": "robust",
+      "recovery_policy": "force_ladder",
+      "scene_variation": "mixed_contact",
+      "mixed_shapes": true,
+      "planning_policy": "agentic",
+      "retrieval_profile": "haa",
+      "upper_half_width_m": null,
+      "wall_elapsed_s": 10.863940715789795,
+      "outcome": "safe_stop",
+      "exit_code": 1,
+      "attempts": 1,
+      "failed_attempts": 1,
+      "completed_targets": [],
+      "memory_hits": 0,
+      "perception_calls": 1,
+      "reasoner_calls": 1,
+      "identity_review_calls": 0,
+      "vlm_calls": 2,
+      "simulated_time_s": 19.300000000000182,
+      "final_objects": {
+        "cube": {
+          "xyz": [
+            0.2612857047725768,
+            -0.050708817571002256,
+            0.01776182130815688
+          ],
+          "destination_error_m": 0.21208083346046736,
+          "bilateral_lift_seconds": 0.0,
+          "supported": true
+        },
+        "cube2": {
+          "xyz": [
+            0.26158446273651104,
+            -0.050640236181070344,
+            0.049654448022188435
+          ],
+          "destination_error_m": 0.20148393312867982,
+          "bilateral_lift_seconds": 0.0,
+          "supported": false
+        },
+        "cube3": {
+          "xyz": [
+            0.30088247319212746,
+            -0.15212564131091008,
+            0.016760912359462775
+          ],
+          "destination_error_m": 0.18793734379445765,
+          "bilateral_lift_seconds": 0.0,
+          "supported": true
+        }
+      },
+      "directory": "recovery_disabled_seed_600"
+    }
+  ]
+}

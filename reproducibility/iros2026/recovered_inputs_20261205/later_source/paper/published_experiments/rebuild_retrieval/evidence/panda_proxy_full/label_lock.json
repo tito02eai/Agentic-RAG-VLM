@@ -1,0 +1,51 @@
+{
+  "frozen_protocol_sha256": "88ba245619ea0b7f795b18c8bcc71348592f30b3dd4d1640899e11d65c01731e",
+  "samples_sha256": "873beb20705cbcd06c167246be571a471d34ab1e4a33e6f1f953b996e75989a0",
+  "trials_sha256": "0cddd6e87141b5a8eaef3bd767d35957c0d7383cfb18ee5d6af4ed85ea87592d",
+  "whole_exhaustive_grid": true,
+  "label_scope": "Panda successful lift/hold; no place or fracture model",
+  "acquired_before_any_retrieval_ranking": true,
+  "relevant_skills": {
+    "ceramic_cup/query": [
+      "center_y",
+      "edge_x",
+      "edge_y"
+    ],
+    "apple/query": [
+      "center_x",
+      "center_y"
+    ],
+    "plastic_bottle/query": [],
+    "banana/query": [
+      "center_y"
+    ],
+    "ceramic_bowl/query": [
+      "edge_x"
+    ],
+    "wood_cube/query": [
+      "center_x",
+      "center_y",
+      "edge_x",
+      "edge_y"
+    ],
+    "glass_vase/query": [],
+    "wine_glass/query": [],
+    "screwdriver/query": [
+      "center_y"
+    ],
+    "smartphone/query": [
+      "center_x",
+      "edge_x"
+    ],
+    "tennis_ball/query": [
+      "center_x",
+      "center_y"
+    ],
+    "toy_block/query": [
+      "center_x",
+      "center_y",
+      "edge_x",
+      "edge_y"
+    ]
+  }
+}

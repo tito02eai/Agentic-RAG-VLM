@@ -1,0 +1,25 @@
+{
+  "id": "analytical_panda_new_scenes_v1",
+  "historical_trials": false, "historical_rates_used_to_set_parameters": false,
+  "base_seed": 30112026, "trials_per_task": 30,
+  "modes": ["full", "no_recovery", "no_memory", "no_graph", "heuristic", "no_retrieval", "vlm_only"],
+  "tasks": {
+    "SG_cup": ["ceramic_cup"], "SG_apple": ["apple"], "SG_bottle": ["plastic_bottle"],
+    "SG_banana": ["banana"], "SG_bowl": ["ceramic_bowl"], "SG_cube": ["wood_cube"],
+    "IT_cup_vase": ["ceramic_cup"], "IT_ball_box": ["tennis_ball"],
+    "IT_phone_glass": ["smartphone"], "IT_tool": ["screwdriver"],
+    "LH_clear": ["ceramic_cup", "apple", "wood_cube"],
+    "LH_sort": ["plastic_bottle", "toy_block", "wood_cube"]
+  },
+  "neighbors": {"IT_cup_vase":"glass_vase","IT_ball_box":"wood_cube","IT_phone_glass":"wine_glass"},
+  "sort": "descending nominal fragility, ties lexical; common prescribed order. Both zero-fragility blocks share one destination.",
+  "model_id":"Qwen/Qwen3-VL-8B-Instruct","model_revision":"0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "model_protocol":"one multiple-choice visual decision per target/prompt with greedy next-token A-D choice. Not free-form ReAct.",
+  "skills":["center_x","center_y","edge_x","edge_y"],
+  "max_attempts":4, "aperture_m":0.08, "force_n":15.0, "max_force_n":30.0,
+  "quality_factor_min":0.4,"quality_min":0.65,
+  "minimum_clearance_m":0.002, "force_safety_factor":2.0, "friction":0.65,
+  "development_controls":"reachable wood block vs empty jaw chord; approach clearance with and without a neighbor; LH requires every destination, not partial credit",
+  "ood":"auxiliary SG wood cube: bank_a size/yaw nominal (ID geometry), novel same-family perturbed cube (near), unseen puck category+superclass (far); not the original OOD split",
+  "original_gpu_throughput":"not reproducible on the available RTX 4090; do not compare timing to historical RTX 5090"
+}

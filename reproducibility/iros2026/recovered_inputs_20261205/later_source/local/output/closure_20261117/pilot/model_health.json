@@ -1,0 +1,15 @@
+{
+  "model": "Qwen3.5-4B@sha256:567f466171b6a997:nf4",
+  "requested_model": "/home/admin1/g2_multimodal_agent/models/Qwen3.5-4B",
+  "weights_sha256": "567f466171b6a99777fa363ef65415c4b8c99b1d1eaf3bfc9f26f0d994ba1699",
+  "weight_files": {
+    "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+    "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188"
+  },
+  "quantization": "nf4",
+  "torch": "2.11.0+cu129",
+  "transformers": "5.13.1",
+  "enable_thinking": false,
+  "server_host": "127.0.0.1",
+  "server_source_sha256": "b7b71c714f3b11b8a6d40dd2f15719d4856907920c61842d0cd16fa2270fe82b"
+}

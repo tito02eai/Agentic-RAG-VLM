@@ -1,0 +1,19 @@
+{
+  "prompt": "These are object candidate crops in order candidate_0, candidate_1, candidate_2, candidate_3. Classify each using these exact IDs: cube (red block; may be partly under yellow), cube2 (yellow block), cube3 (magenta cylinder), vase (green vessel), unknown. Reply with exactly one flat JSON object mapping candidate IDs to labels. Example format: {\"candidate_0\":\"cube\",\"candidate_1\":\"vase\"}. Only include IDs that were provided. No array, no coordinates, no explanation. The images are visible FOREGROUND masks on a uniform gray background. Gray is excluded background, not an object. Classify the colored foreground; a partially occluded but identifiable visible rim is still a valid candidate. Use unknown only when the visible foreground identity is ambiguous.",
+  "parsed": {
+    "candidate_0": "cube",
+    "candidate_1": "vase",
+    "candidate_2": "cube2",
+    "candidate_3": "cube3"
+  },
+  "raw_text": "{\n  \"candidate_0\": \"cube\",\n  \"candidate_1\": \"vase\",\n  \"candidate_2\": \"cube2\",\n  \"candidate_3\": \"cube3\"\n}\n",
+  "latency_ms": 1904.6553749940358,
+  "requested_model": "/home/admin1/g2_multimodal_agent/models/Qwen3.5-4B",
+  "response_model": "Qwen3.5-4B@sha256:567f466171b6a997:nf4",
+  "usage": {
+    "prompt_tokens": 438,
+    "completion_tokens": 49,
+    "total_tokens": 487
+  },
+  "parse_error": null
+}
